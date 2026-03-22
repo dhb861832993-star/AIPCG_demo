@@ -1,0 +1,7731 @@
+{
+  "generated_at": "2026-03-22",
+  "total_assets": 374,
+  "tag_statistics": {
+    "staticmesh": 331,
+    "prop": 178,
+    "medium": 136,
+    "large": 120,
+    "small": 92,
+    "building": 85,
+    "environment": 67,
+    "signage": 57,
+    "road": 40,
+    "vehicle": 34,
+    "indoor": 32,
+    "shop": 31,
+    "sidewalk": 29,
+    "office": 29,
+    "xlarge": 26,
+    "floor": 26,
+    "outdoor": 25,
+    "apartment": 25,
+    "corner": 23,
+    "character": 19,
+    "vegetation": 17,
+    "physicsasset": 17,
+    "skeletal": 17,
+    "skeletalmesh": 17,
+    "window": 16,
+    "roof": 16,
+    "rooftop": 16,
+    "lighting": 14,
+    "glass": 13,
+    "transparent": 13,
+    "utility": 13,
+    "door": 10,
+    "station": 9,
+    "furniture": 9,
+    "straight": 9,
+    "skeleton": 9,
+    "barrier": 7,
+    "stackable": 6,
+    "stairs": 6,
+    "cityhall": 1,
+    "wall": 1
+  },
+  "tag_index": {
+    "glass": [
+      "SM_Prop_Skylight_01_Glass",
+      "SM_Prop_BusStop_01_Glass",
+      "SM_Bld_OfficeOctagon_Base_01_Glass",
+      "SM_Bld_OfficeRound_Base_01_Glass",
+      "SM_Bld_OfficeSquare_Base_01_Glass",
+      "SM_Bld_Shop_01_Glass",
+      "SM_Bld_Shop_02_Glass",
+      "SM_Bld_Shop_03_Glass",
+      "SM_Bld_Shop_04_Glass",
+      "SM_Bld_Shop_05_Glass",
+      "SM_Bld_Shop_Corner_01_Glass",
+      "SM_Bld_Shop_Corner_02_Glass",
+      "SM_Env_SubwayEntrance_01_Glass"
+    ],
+    "lighting": [
+      "SM_Prop_Skylight_01_Glass",
+      "SM_Prop_LightPole_Arm_01",
+      "SM_Prop_LightPole_Base_01",
+      "SM_Prop_LightPole_Base_02",
+      "SM_Prop_LightPole_Box_01",
+      "SM_Prop_LightPole_CrossButton_01",
+      "SM_Prop_LightPole_CrossLights_01",
+      "SM_Prop_LightPole_Lights_01",
+      "SM_Prop_LightPole_Lights_02",
+      "SM_Prop_Skylight_01",
+      "SM_Prop_TrafficLight_02",
+      "SM_Prop_Light_Attachment_01",
+      "SM_Prop_TrafficLight_01",
+      "SM_Prop_TrafficLight_03"
+    ],
+    "medium": [
+      "SM_Prop_Skylight_01_Glass",
+      "SM_Prop_ATM_01",
+      "SM_Prop_Barrier_01",
+      "SM_Prop_Billboard_01",
+      "SM_Prop_Billboard_Roof_01",
+      "SM_Prop_BusStop_01",
+      "SM_Prop_CarboardBox_03",
+      "SM_Prop_CarboardBox_04",
+      "SM_Prop_Couch_01",
+      "SM_Prop_HotdogStand_01",
+      "SM_Prop_Hydrant_01",
+      "SM_Prop_LargeSign_BowlingBall_01",
+      "SM_Prop_LargeSign_Burger_01",
+      "SM_Prop_LargeSign_Coffee_01",
+      "SM_Prop_LargeSign_Hotdog_01",
+      "SM_Prop_LargeSign_Milkshake_01",
+      "SM_Prop_LargeSign_Noodles_01",
+      "SM_Prop_LargeSign_Pizza_01",
+      "SM_Prop_LargeSign_Popcorn_01",
+      "SM_Prop_LargeSign_Taco_01",
+      "SM_Prop_LightPole_Base_02",
+      "SM_Prop_Mailbox_01",
+      "SM_Prop_Manhole_01",
+      "SM_Prop_Manhole_02",
+      "SM_Prop_Newspaper_02",
+      "SM_Prop_ParkBench_01",
+      "SM_Prop_ParkingMeter_02",
+      "SM_Prop_Phones_01",
+      "SM_Prop_PicnicTable_01",
+      "SM_Prop_Planter_01",
+      "SM_Prop_PowerBox_01",
+      "SM_Prop_Roof_Aircon_02",
+      "SM_Prop_Roof_Aircon_03",
+      "SM_Prop_SatDish_01",
+      "SM_Prop_ShopInterior_Table_01",
+      "SM_Prop_SidewalkPoles_01",
+      "SM_Prop_Sign_Attachment_03",
+      "SM_Prop_Sign_BusStop_01",
+      "SM_Prop_Sign_GiveWay_03",
+      "SM_Prop_Sign_Hospital_01",
+      "SM_Prop_Sign_Hotel_01",
+      "SM_Prop_Sign_Parking_01",
+      "SM_Prop_Sign_Pizza_01",
+      "SM_Prop_Sign_Police_01",
+      "SM_Prop_Sign_Stop_01",
+      "SM_Prop_Skip_01",
+      "SM_Prop_Skip_02",
+      "SM_Prop_Skylight_01",
+      "SM_Prop_Table_02",
+      "SM_Prop_Trashbin_01",
+      "SM_Prop_Vents_Corner_01",
+      "SM_Prop_Vents_Corner_02",
+      "SM_Prop_Vents_End_01",
+      "SM_Prop_Vents_Exhaust_01",
+      "SM_Prop_Vents_Straight_01",
+      "SM_Prop_Vents_Transition_01",
+      "SM_Prop_Billboard_Sign_01",
+      "SM_Prop_Billboard_Sign_02",
+      "SM_Prop_Billboard_Sign_03",
+      "SM_Prop_Billboard_Sign_04",
+      "SM_Prop_Billboard_Sign_05",
+      "SM_Prop_Billboard_Sign_06",
+      "SM_Prop_Billboard_Sign_07",
+      "SM_Prop_Sign_FireDepartment_01",
+      "SM_Prop_Sign_Street_02",
+      "SM_Prop_Pallet_01",
+      "SM_Prop_Sign_GiveWay_02",
+      "SM_Prop_ShopInterior_Shelf_04",
+      "SM_Prop_Sign_Arrow_01",
+      "SM_Prop_Sign_Attachment_01",
+      "SM_Prop_Cone_02",
+      "SM_Prop_TrafficLight_02",
+      "SM_Prop_Pipe_Part_T_01",
+      "SM_Prop_Sign_Entrance_01",
+      "SM_Prop_SidewalkPoles_02",
+      "SM_Prop_Door_02",
+      "SM_Prop_Pipe_Present_03",
+      "SM_Prop_Pipe_Small_01",
+      "SM_Prop_ParkingMeter_01",
+      "SM_Prop_Light_Attachment_01",
+      "SM_Prop_ShopInterior_Shelf_02",
+      "SM_Prop_Window_01",
+      "SM_Prop_Sign_Cafe_01",
+      "SM_Prop_ShopInterior_Display_01",
+      "SM_Prop_ShopInterior_Desk_01",
+      "SM_Prop_Sign_XXX_01",
+      "SM_Prop_LargeSign_Donut_01",
+      "SM_Prop_Sign_Bar_01",
+      "SM_Prop_Sign_Pub_01",
+      "SM_Prop_Poster_Frame_01",
+      "SM_Prop_Trashbin_02",
+      "SM_Prop_Deckchair_01",
+      "SM_Prop_Vents_Wide_01",
+      "SM_Prop_Sign_DeliPizza_01",
+      "SM_Prop_Door_01",
+      "SM_Prop_Sign_GiveWay_01",
+      "SM_Prop_Sign_Street_01",
+      "SM_Prop_BusStop_01_Glass",
+      "SM_Prop_Planter_02",
+      "SM_Prop_TrafficLight_03",
+      "SM_Prop_Pipe_Part_Straight_01",
+      "SM_Prop_LargeSign_Beer_01",
+      "SM_Prop_ShopInterior_Shelf_03",
+      "SM_Prop_PotPlant_02",
+      "SM_Prop_Pipe_Small_02",
+      "SM_Prop_Umbrella_01",
+      "SM_Prop_ShopInterior_Chair_01",
+      "SM_Prop_ShopInterior_Desk_02",
+      "SM_Prop_ShopInterior_Display_02",
+      "SM_Prop_ShopInterior_Shelf_01",
+      "SM_Bld_Shop_01_Glass",
+      "SM_Bld_Shop_02_Glass",
+      "SM_Bld_Shop_04_Glass",
+      "SM_Bld_Shop_05_Glass",
+      "SM_Bld_Shop_Corner_01_Glass",
+      "SM_Bld_Shop_Corner_02_Glass",
+      "SM_Bld_Apartment_Stairs_Planter_01",
+      "SM_Bld_Apartment_Stairs_Planter_02",
+      "SM_Bld_FireEscape_01",
+      "SM_Bld_FireEscape_02",
+      "SM_Bld_FireEscape_03",
+      "SM_Bld_Roof_Access_01",
+      "SM_Bld_Shop_Cover_01",
+      "SM_Bld_Cover_01",
+      "SM_Bld_Cover_02",
+      "SM_Bld_Shop_Cover_02",
+      "SM_Env_Bridge_Pillar_01",
+      "SM_Env_Fence_End_01",
+      "SM_Env_Street_Divider_02",
+      "SM_Env_Tree_01",
+      "SM_Env_Tree_02",
+      "SM_Env_Tree_03",
+      "SM_Env_WaterEdge_Pipe_01",
+      "SM_Env_Path_Corner_01",
+      "SM_Diagnostic_Plane_01",
+      "SM_Env_Road_Patch_01"
+    ],
+    "prop": [
+      "SM_Prop_Skylight_01_Glass",
+      "SM_Prop_Aircon_01",
+      "SM_Prop_ATM_01",
+      "SM_Prop_Barrier_01",
+      "SM_Prop_Billboard_01",
+      "SM_Prop_Billboard_Pole_01",
+      "SM_Prop_Billboard_Roof_01",
+      "SM_Prop_BusStop_01",
+      "SM_Prop_CarboardBox_01",
+      "SM_Prop_CarboardBox_03",
+      "SM_Prop_CarboardBox_04",
+      "SM_Prop_Cone_01",
+      "SM_Prop_Couch_01",
+      "SM_Prop_HotdogStand_01",
+      "SM_Prop_Hydrant_01",
+      "SM_Prop_LargeSign_Bottle_01",
+      "SM_Prop_LargeSign_BowlingBall_01",
+      "SM_Prop_LargeSign_BowlingPin_01",
+      "SM_Prop_LargeSign_Burger_01",
+      "SM_Prop_LargeSign_Coffee_01",
+      "SM_Prop_LargeSign_Guitar_01",
+      "SM_Prop_LargeSign_Hotdog_01",
+      "SM_Prop_LargeSign_Lollypop_01",
+      "SM_Prop_LargeSign_Milkshake_01",
+      "SM_Prop_LargeSign_Noodles_01",
+      "SM_Prop_LargeSign_Pizza_01",
+      "SM_Prop_LargeSign_Popcorn_01",
+      "SM_Prop_LargeSign_Taco_01",
+      "SM_Prop_LightPole_Arm_01",
+      "SM_Prop_LightPole_Base_01",
+      "SM_Prop_LightPole_Base_02",
+      "SM_Prop_LightPole_Box_01",
+      "SM_Prop_LightPole_CrossButton_01",
+      "SM_Prop_LightPole_CrossLights_01",
+      "SM_Prop_LightPole_Lights_01",
+      "SM_Prop_LightPole_Lights_02",
+      "SM_Prop_Mailbox_01",
+      "SM_Prop_Manhole_01",
+      "SM_Prop_Manhole_02",
+      "SM_Prop_Newspaper_02",
+      "SM_Prop_ParkBench_01",
+      "SM_Prop_ParkingMeter_02",
+      "SM_Prop_Phones_01",
+      "SM_Prop_PicnicTable_01",
+      "SM_Prop_Planter_01",
+      "SM_Prop_PlanterWindow_01",
+      "SM_Prop_PlanterWindow_02",
+      "SM_Prop_PotPlant_01",
+      "SM_Prop_Power_Cables_01",
+      "SM_Prop_Power_Cables_03",
+      "SM_Prop_PowerBox_01",
+      "SM_Prop_Roof_Aircon_01",
+      "SM_Prop_Roof_Aircon_02",
+      "SM_Prop_Roof_Aircon_03",
+      "SM_Prop_SatDish_01",
+      "SM_Prop_SecurityCamera_Arm_01",
+      "SM_Prop_SecurityCamera_Head_01",
+      "SM_Prop_ShopInterior_Table_01",
+      "SM_Prop_SidewalkPoles_01",
+      "SM_Prop_Sign_Attachment_03",
+      "SM_Prop_Sign_BusStop_01",
+      "SM_Prop_Sign_Chinese_Noodles_01",
+      "SM_Prop_Sign_GiveWay_03",
+      "SM_Prop_Sign_Hospital_01",
+      "SM_Prop_Sign_Hotel_01",
+      "SM_Prop_Sign_Parking_01",
+      "SM_Prop_Sign_Pizza_01",
+      "SM_Prop_Sign_Police_01",
+      "SM_Prop_Sign_Stop_01",
+      "SM_Prop_Sign_Warning_01",
+      "SM_Prop_Skip_01",
+      "SM_Prop_Skip_02",
+      "SM_Prop_Skylight_01",
+      "SM_Prop_Table_02",
+      "SM_Prop_TrashBag_01",
+      "SM_Prop_TrashBag_02",
+      "SM_Prop_TrashBag_03",
+      "SM_Prop_Trashbin_01",
+      "SM_Prop_TrashCan_01",
+      "SM_Prop_TrashCan_Lid_01",
+      "SM_Prop_Vents_Corner_01",
+      "SM_Prop_Vents_Corner_02",
+      "SM_Prop_Vents_End_01",
+      "SM_Prop_Vents_Exhaust_01",
+      "SM_Prop_Vents_Straight_01",
+      "SM_Prop_Vents_Transition_01",
+      "SM_Prop_Washingline_01",
+      "SM_Prop_Washingline_02",
+      "SM_Prop_Washingline_03",
+      "SM_Prop_Billboard_Sign_01",
+      "SM_Prop_Billboard_Sign_02",
+      "SM_Prop_Billboard_Sign_03",
+      "SM_Prop_Billboard_Sign_04",
+      "SM_Prop_Billboard_Sign_05",
+      "SM_Prop_Billboard_Sign_06",
+      "SM_Prop_Billboard_Sign_07",
+      "SM_Prop_Sign_FireDepartment_01",
+      "SM_Prop_Sign_Street_02",
+      "SM_Prop_Pallet_01",
+      "SM_Prop_Sign_GiveWay_02",
+      "SM_Prop_ShopInterior_Shelf_04",
+      "SM_Prop_Sidewalk_Panel_05",
+      "SM_Prop_Sign_Arrow_01",
+      "SM_Prop_Paper_02",
+      "SM_Prop_LargeSign_Icecream_01",
+      "SM_Prop_Poster_02",
+      "SM_Prop_Sign_Attachment_01",
+      "SM_Prop_Cone_02",
+      "SM_Prop_TrafficLight_02",
+      "SM_Prop_SmartPhone_01",
+      "SM_Prop_Pipe_Part_T_01",
+      "SM_Prop_Sign_Entrance_01",
+      "SM_Prop_SidewalkPoles_02",
+      "SM_Prop_Door_02",
+      "SM_Prop_Pipe_Present_03",
+      "SM_Prop_Pipe_Small_01",
+      "SM_Prop_ParkingMeter_01",
+      "SM_Prop_Light_Attachment_01",
+      "SM_Prop_Sidewalk_Panel_03",
+      "SM_Prop_ShopInterior_Shelf_02",
+      "SM_Prop_Window_01",
+      "SM_Prop_Sign_Cafe_01",
+      "SM_Prop_Paper_04",
+      "SM_Prop_ShopInterior_Display_01",
+      "SM_Prop_ShopInterior_Desk_01",
+      "SM_Prop_Sign_XXX_01",
+      "SM_Prop_Soda_02",
+      "SM_Prop_Pipe_Part_Connect_01",
+      "SM_Prop_Police_Baton_01",
+      "SM_Prop_Buger_01",
+      "SM_Prop_Sidewalk_Panel_01",
+      "SM_Prop_LargeSign_Donut_01",
+      "SM_Prop_Sign_Bar_01",
+      "SM_Prop_Sign_Pub_01",
+      "SM_Prop_Pipe_Present_01",
+      "SM_Prop_Poster_Frame_01",
+      "SM_Prop_SecurityCamera_01",
+      "SM_Prop_Trashbin_02",
+      "SM_Prop_Deckchair_01",
+      "SM_Prop_Vents_Wide_01",
+      "SM_Prop_Poster_03",
+      "SM_Prop_TrafficLight_01",
+      "SM_Prop_LargeSign_Soda_01",
+      "SM_Prop_Sidewalk_Panel_04",
+      "SM_Prop_Sign_DeliPizza_01",
+      "SM_Prop_Washingline_04",
+      "SM_Prop_Paper_03",
+      "SM_Prop_Door_01",
+      "SM_Prop_Paper_01",
+      "SM_Prop_Sign_GiveWay_01",
+      "SM_Prop_Sign_Street_01",
+      "SM_Prop_BusStop_01_Glass",
+      "SM_Prop_Planter_02",
+      "SM_Prop_TrafficLight_03",
+      "SM_Prop_Poster_01",
+      "SM_Prop_Sign_Attachment_02",
+      "SM_Prop_Pipe_Part_Straight_01",
+      "SM_Prop_Soda_03",
+      "SM_Prop_ShopInterior_Cafe_01",
+      "SM_Prop_LargeSign_Beer_01",
+      "SM_Prop_Water_Tower_01",
+      "SM_Prop_ShopInterior_Shelf_03",
+      "SM_Prop_PotPlant_02",
+      "SM_Prop_Sidewalk_Panel_02",
+      "SM_Prop_Paper_05",
+      "SM_Prop_CarboardBox_02",
+      "SM_Prop_Power_Cables_02",
+      "SM_Prop_Pipe_Present_02",
+      "SM_Prop_Pipe_Small_02",
+      "SM_Prop_Umbrella_01",
+      "SM_Prop_Pipe_Part_Corner_01",
+      "SM_Prop_Soda_01",
+      "SM_Prop_ShopInterior_Chair_01",
+      "SM_Prop_ShopInterior_Desk_02",
+      "SM_Prop_ShopInterior_Display_02",
+      "SM_Prop_Sign_Barber_01",
+      "SM_Prop_ShopInterior_Shelf_01",
+      "SM_Prop_Newspaper_01"
+    ],
+    "staticmesh": [
+      "SM_Prop_Skylight_01_Glass",
+      "SM_Prop_Aircon_01",
+      "SM_Prop_ATM_01",
+      "SM_Prop_Barrier_01",
+      "SM_Prop_Billboard_01",
+      "SM_Prop_Billboard_Pole_01",
+      "SM_Prop_Billboard_Roof_01",
+      "SM_Prop_BusStop_01",
+      "SM_Prop_CarboardBox_01",
+      "SM_Prop_CarboardBox_03",
+      "SM_Prop_CarboardBox_04",
+      "SM_Prop_Cone_01",
+      "SM_Prop_Couch_01",
+      "SM_Prop_HotdogStand_01",
+      "SM_Prop_Hydrant_01",
+      "SM_Prop_LargeSign_Bottle_01",
+      "SM_Prop_LargeSign_BowlingBall_01",
+      "SM_Prop_LargeSign_BowlingPin_01",
+      "SM_Prop_LargeSign_Burger_01",
+      "SM_Prop_LargeSign_Coffee_01",
+      "SM_Prop_LargeSign_Guitar_01",
+      "SM_Prop_LargeSign_Hotdog_01",
+      "SM_Prop_LargeSign_Lollypop_01",
+      "SM_Prop_LargeSign_Milkshake_01",
+      "SM_Prop_LargeSign_Noodles_01",
+      "SM_Prop_LargeSign_Pizza_01",
+      "SM_Prop_LargeSign_Popcorn_01",
+      "SM_Prop_LargeSign_Taco_01",
+      "SM_Prop_LightPole_Arm_01",
+      "SM_Prop_LightPole_Base_01",
+      "SM_Prop_LightPole_Base_02",
+      "SM_Prop_LightPole_Box_01",
+      "SM_Prop_LightPole_CrossButton_01",
+      "SM_Prop_LightPole_CrossLights_01",
+      "SM_Prop_LightPole_Lights_01",
+      "SM_Prop_LightPole_Lights_02",
+      "SM_Prop_Mailbox_01",
+      "SM_Prop_Manhole_01",
+      "SM_Prop_Manhole_02",
+      "SM_Prop_Newspaper_02",
+      "SM_Prop_ParkBench_01",
+      "SM_Prop_ParkingMeter_02",
+      "SM_Prop_Phones_01",
+      "SM_Prop_PicnicTable_01",
+      "SM_Prop_Planter_01",
+      "SM_Prop_PlanterWindow_01",
+      "SM_Prop_PlanterWindow_02",
+      "SM_Prop_PotPlant_01",
+      "SM_Prop_Power_Cables_01",
+      "SM_Prop_Power_Cables_03",
+      "SM_Prop_PowerBox_01",
+      "SM_Prop_Roof_Aircon_01",
+      "SM_Prop_Roof_Aircon_02",
+      "SM_Prop_Roof_Aircon_03",
+      "SM_Prop_SatDish_01",
+      "SM_Prop_SecurityCamera_Arm_01",
+      "SM_Prop_SecurityCamera_Head_01",
+      "SM_Prop_ShopInterior_Table_01",
+      "SM_Prop_SidewalkPoles_01",
+      "SM_Prop_Sign_Attachment_03",
+      "SM_Prop_Sign_BusStop_01",
+      "SM_Prop_Sign_Chinese_Noodles_01",
+      "SM_Prop_Sign_GiveWay_03",
+      "SM_Prop_Sign_Hospital_01",
+      "SM_Prop_Sign_Hotel_01",
+      "SM_Prop_Sign_Parking_01",
+      "SM_Prop_Sign_Pizza_01",
+      "SM_Prop_Sign_Police_01",
+      "SM_Prop_Sign_Stop_01",
+      "SM_Prop_Sign_Warning_01",
+      "SM_Prop_Skip_01",
+      "SM_Prop_Skip_02",
+      "SM_Prop_Skylight_01",
+      "SM_Prop_Table_02",
+      "SM_Prop_TrashBag_01",
+      "SM_Prop_TrashBag_02",
+      "SM_Prop_TrashBag_03",
+      "SM_Prop_Trashbin_01",
+      "SM_Prop_TrashCan_01",
+      "SM_Prop_TrashCan_Lid_01",
+      "SM_Prop_Vents_Corner_01",
+      "SM_Prop_Vents_Corner_02",
+      "SM_Prop_Vents_End_01",
+      "SM_Prop_Vents_Exhaust_01",
+      "SM_Prop_Vents_Straight_01",
+      "SM_Prop_Vents_Transition_01",
+      "SM_Prop_Washingline_01",
+      "SM_Prop_Washingline_02",
+      "SM_Prop_Washingline_03",
+      "SM_Prop_Billboard_Sign_01",
+      "SM_Prop_Billboard_Sign_02",
+      "SM_Prop_Billboard_Sign_03",
+      "SM_Prop_Billboard_Sign_04",
+      "SM_Prop_Billboard_Sign_05",
+      "SM_Prop_Billboard_Sign_06",
+      "SM_Prop_Billboard_Sign_07",
+      "SM_Prop_Sign_FireDepartment_01",
+      "SM_Prop_Sign_Street_02",
+      "SM_Prop_Pallet_01",
+      "SM_Prop_Sign_GiveWay_02",
+      "SM_Prop_ShopInterior_Shelf_04",
+      "SM_Prop_Sidewalk_Panel_05",
+      "SM_Prop_Sign_Arrow_01",
+      "SM_Prop_Paper_02",
+      "SM_Prop_LargeSign_Icecream_01",
+      "SM_Prop_Poster_02",
+      "SM_Prop_Sign_Attachment_01",
+      "SM_Prop_Cone_02",
+      "SM_Prop_TrafficLight_02",
+      "SM_Prop_SmartPhone_01",
+      "SM_Prop_Pipe_Part_T_01",
+      "SM_Prop_Sign_Entrance_01",
+      "SM_Prop_SidewalkPoles_02",
+      "SM_Prop_Door_02",
+      "SM_Prop_Pipe_Present_03",
+      "SM_Prop_Pipe_Small_01",
+      "SM_Prop_ParkingMeter_01",
+      "SM_Prop_Light_Attachment_01",
+      "SM_Prop_Sidewalk_Panel_03",
+      "SM_Prop_ShopInterior_Shelf_02",
+      "SM_Prop_Window_01",
+      "SM_Prop_Sign_Cafe_01",
+      "SM_Prop_Paper_04",
+      "SM_Prop_ShopInterior_Display_01",
+      "SM_Prop_ShopInterior_Desk_01",
+      "SM_Prop_Sign_XXX_01",
+      "SM_Prop_Soda_02",
+      "SM_Prop_Pipe_Part_Connect_01",
+      "SM_Prop_Police_Baton_01",
+      "SM_Prop_Buger_01",
+      "SM_Prop_Sidewalk_Panel_01",
+      "SM_Prop_LargeSign_Donut_01",
+      "SM_Prop_Sign_Bar_01",
+      "SM_Prop_Sign_Pub_01",
+      "SM_Prop_Pipe_Present_01",
+      "SM_Prop_Poster_Frame_01",
+      "SM_Prop_SecurityCamera_01",
+      "SM_Prop_Trashbin_02",
+      "SM_Prop_Deckchair_01",
+      "SM_Prop_Vents_Wide_01",
+      "SM_Prop_Poster_03",
+      "SM_Prop_TrafficLight_01",
+      "SM_Prop_LargeSign_Soda_01",
+      "SM_Prop_Sidewalk_Panel_04",
+      "SM_Prop_Sign_DeliPizza_01",
+      "SM_Prop_Washingline_04",
+      "SM_Prop_Paper_03",
+      "SM_Prop_Door_01",
+      "SM_Prop_Paper_01",
+      "SM_Prop_Sign_GiveWay_01",
+      "SM_Prop_Sign_Street_01",
+      "SM_Prop_BusStop_01_Glass",
+      "SM_Prop_Planter_02",
+      "SM_Prop_TrafficLight_03",
+      "SM_Prop_Poster_01",
+      "SM_Prop_Sign_Attachment_02",
+      "SM_Prop_Pipe_Part_Straight_01",
+      "SM_Prop_Soda_03",
+      "SM_Prop_ShopInterior_Cafe_01",
+      "SM_Prop_LargeSign_Beer_01",
+      "SM_Prop_Water_Tower_01",
+      "SM_Prop_ShopInterior_Shelf_03",
+      "SM_Prop_PotPlant_02",
+      "SM_Prop_Sidewalk_Panel_02",
+      "SM_Prop_Paper_05",
+      "SM_Prop_CarboardBox_02",
+      "SM_Prop_Power_Cables_02",
+      "SM_Prop_Pipe_Present_02",
+      "SM_Prop_Pipe_Small_02",
+      "SM_Prop_Umbrella_01",
+      "SM_Prop_Pipe_Part_Corner_01",
+      "SM_Prop_Soda_01",
+      "SM_Prop_ShopInterior_Chair_01",
+      "SM_Prop_ShopInterior_Desk_02",
+      "SM_Prop_ShopInterior_Display_02",
+      "SM_Prop_Sign_Barber_01",
+      "SM_Prop_ShopInterior_Shelf_01",
+      "SM_Prop_Newspaper_01",
+      "SM_Bld_OfficeOctagon_Base_01_Glass",
+      "SM_Bld_OfficeRound_Base_01_Glass",
+      "SM_Bld_OfficeSquare_Base_01_Glass",
+      "SM_Bld_Shop_01_Glass",
+      "SM_Bld_Shop_02_Glass",
+      "SM_Bld_Shop_03_Glass",
+      "SM_Bld_Shop_04_Glass",
+      "SM_Bld_Shop_05_Glass",
+      "SM_Bld_Shop_Corner_01_Glass",
+      "SM_Bld_Shop_Corner_02_Glass",
+      "SM_Bld_Apartment_01",
+      "SM_Bld_Apartment_02",
+      "SM_Bld_Apartment_03",
+      "SM_Bld_Apartment_Corner_01",
+      "SM_Bld_Apartment_Corner_02",
+      "SM_Bld_Apartment_Corner_03",
+      "SM_Bld_Apartment_Door_01",
+      "SM_Bld_Apartment_Door_02",
+      "SM_Bld_Apartment_Door_Corner_01",
+      "SM_Bld_Apartment_Door_Corner_02",
+      "SM_Bld_Apartment_Roof_01",
+      "SM_Bld_Apartment_Roof_02",
+      "SM_Bld_Apartment_Roof_03",
+      "SM_Bld_Apartment_Roof_Corner_01",
+      "SM_Bld_Apartment_Roof_Corner_02",
+      "SM_Bld_Apartment_Roof_Corner_03",
+      "SM_Bld_Apartment_Stack_01",
+      "SM_Bld_Apartment_Stack_02",
+      "SM_Bld_Apartment_Stack_03",
+      "SM_Bld_Apartment_Stairs_01",
+      "SM_Bld_Apartment_Stairs_02",
+      "SM_Bld_Apartment_Stairs_03",
+      "SM_Bld_Apartment_Stairs_Corner_01",
+      "SM_Bld_Apartment_Stairs_Planter_01",
+      "SM_Bld_Apartment_Stairs_Planter_02",
+      "SM_Bld_CityHall_01",
+      "SM_Bld_FireEscape_01",
+      "SM_Bld_FireEscape_02",
+      "SM_Bld_FireEscape_03",
+      "SM_Bld_OfficeOctagon_Base_01",
+      "SM_Bld_OfficeOctagon_Floor_01",
+      "SM_Bld_OfficeOctagon_Roof_01",
+      "SM_Bld_OfficeOld_Large_01",
+      "SM_Bld_OfficeOld_Large_02",
+      "SM_Bld_OfficeOld_Large_Base_01",
+      "SM_Bld_OfficeOld_Large_Floor_01",
+      "SM_Bld_OfficeOld_Large_Roof_01",
+      "SM_Bld_OfficeOld_Small_01",
+      "SM_Bld_OfficeOld_Small_Base_01",
+      "SM_Bld_OfficeOld_Small_Floor_01",
+      "SM_Bld_OfficeOld_Small_Roof_01",
+      "SM_Bld_OfficeRound_02",
+      "SM_Bld_OfficeRound_Base_01",
+      "SM_Bld_OfficeRound_Roof_01",
+      "SM_Bld_OfficeSquare_01",
+      "SM_Bld_OfficeSquare_02",
+      "SM_Bld_OfficeSquare_Base_01",
+      "SM_Bld_OfficeSquare_Roof_01",
+      "SM_Bld_Roof_Access_01",
+      "SM_Bld_Shop_01",
+      "SM_Bld_Shop_02",
+      "SM_Bld_Shop_03",
+      "SM_Bld_Shop_04",
+      "SM_Bld_Shop_05",
+      "SM_Bld_Shop_06",
+      "SM_Bld_Shop_Corner_01",
+      "SM_Bld_Shop_Corner_02",
+      "SM_Bld_Shop_Cover_05",
+      "SM_Bld_Station_01",
+      "SM_Bld_Station_02",
+      "SM_Bld_Station_03",
+      "SM_Bld_Shop_Cover_01",
+      "SM_Bld_OfficeRound_01",
+      "SM_Bld_OfficeRound_03",
+      "SM_Bld_Shop_Cover_03",
+      "SM_Bld_Cover_01",
+      "SM_Bld_OfficeSquare_04",
+      "SM_Bld_OfficeOctagon_01",
+      "SM_Bld_Cover_02",
+      "SM_Bld_Shop_Cover_02",
+      "SM_Bld_OfficeSquare_03",
+      "SM_Bld_OfficeOld_Small_02",
+      "SM_Bld_Spire_01",
+      "SM_Bld_OfficeRound_04",
+      "SM_Bld_Shop_Cover_04",
+      "SM_Env_Unreal_Water",
+      "SM_Env_Bridge_Edge_01",
+      "SM_Env_Bridge_Pillar_01",
+      "SM_Env_Bridge_Support_01",
+      "SM_Env_Bridge_Underside_01",
+      "SM_Env_Bridge_Wall_01",
+      "SM_Env_Fence_01",
+      "SM_Env_Fence_End_01",
+      "SM_Env_Flower_01",
+      "SM_Env_Grass_01",
+      "SM_Env_GrassPath_Corner_01",
+      "SM_Env_GrassPath_Straight_01",
+      "SM_Env_GrassPath_T_01",
+      "SM_Env_Road_02",
+      "SM_Env_Road_03",
+      "SM_Env_Road_Arrow_01",
+      "SM_Env_Road_Arrow_02",
+      "SM_Env_Road_Bare_01",
+      "SM_Env_Road_Crossing_01",
+      "SM_Env_Road_Lines_01",
+      "SM_Env_Road_Lines_02",
+      "SM_Env_Road_ParkingLines_01",
+      "SM_Env_Road_YellowLines_01",
+      "SM_Env_Road_YellowLines_02",
+      "SM_Env_Sidewalk_01",
+      "SM_Env_Sidewalk_Construction_01",
+      "SM_Env_Sidewalk_Corner_01",
+      "SM_Env_Sidewalk_Corner_02",
+      "SM_Env_Sidewalk_Dip_01",
+      "SM_Env_Sidewalk_Dip_Corner_01",
+      "SM_Env_Sidewalk_Grate_01",
+      "SM_Env_Sidewalk_Grate_02",
+      "SM_Env_Sidewalk_Gutter_01",
+      "SM_Env_Sidewalk_Merger_01",
+      "SM_Env_Sidewalk_Panel_01",
+      "SM_Env_Sidewalk_Panel_02",
+      "SM_Env_Sidewalk_Straight_01",
+      "SM_Env_Street_Divider_01",
+      "SM_Env_Street_Divider_02",
+      "SM_Env_SubwayEntrance_01",
+      "SM_Env_SubwayEntrance_01_Glass",
+      "SM_Env_SubwayEntrance_02",
+      "SM_Env_Tree_01",
+      "SM_Env_Tree_02",
+      "SM_Env_Tree_03",
+      "SM_Env_WaterEdge_Corner_01",
+      "SM_Env_WaterEdge_Corner_02",
+      "SM_Env_WaterEdge_Pipe_01",
+      "SM_Env_WaterEdge_Rock_01",
+      "SM_Env_WaterEdge_Straight_01",
+      "SM_Env_WaterEdge_Straight_02",
+      "SM_Env_WaterEdge_Straight_03",
+      "SM_Env_Skyline_01",
+      "SM_Env_Skyline_02",
+      "SM_Env_Skyline_03",
+      "SM_Env_Skyline_04",
+      "SM_Env_Path_Corner_01",
+      "SM_Diagnostic_Plane_01",
+      "SM_Env_GrassPath_Junction_01",
+      "SM_Env_Sidewalk_Straight_02",
+      "SM_Env_Road_Median_01",
+      "SM_Env_Path_Junction_01",
+      "SM_Env_Path_Straight_01",
+      "SM_Env_Cloud_01",
+      "SM_Env_Road_Patch_01",
+      "SM_Env_Road_01",
+      "SM_Env_Road_Median_02",
+      "SM_Env_Path_T_01"
+    ],
+    "transparent": [
+      "SM_Prop_Skylight_01_Glass",
+      "SM_Prop_BusStop_01_Glass",
+      "SM_Bld_OfficeOctagon_Base_01_Glass",
+      "SM_Bld_OfficeRound_Base_01_Glass",
+      "SM_Bld_OfficeSquare_Base_01_Glass",
+      "SM_Bld_Shop_01_Glass",
+      "SM_Bld_Shop_02_Glass",
+      "SM_Bld_Shop_03_Glass",
+      "SM_Bld_Shop_04_Glass",
+      "SM_Bld_Shop_05_Glass",
+      "SM_Bld_Shop_Corner_01_Glass",
+      "SM_Bld_Shop_Corner_02_Glass",
+      "SM_Env_SubwayEntrance_01_Glass"
+    ],
+    "window": [
+      "SM_Prop_Skylight_01_Glass",
+      "SM_Prop_PlanterWindow_01",
+      "SM_Prop_PlanterWindow_02",
+      "SM_Prop_Window_01",
+      "SM_Prop_BusStop_01_Glass",
+      "SM_Bld_OfficeOctagon_Base_01_Glass",
+      "SM_Bld_OfficeRound_Base_01_Glass",
+      "SM_Bld_OfficeSquare_Base_01_Glass",
+      "SM_Bld_Shop_01_Glass",
+      "SM_Bld_Shop_02_Glass",
+      "SM_Bld_Shop_03_Glass",
+      "SM_Bld_Shop_04_Glass",
+      "SM_Bld_Shop_05_Glass",
+      "SM_Bld_Shop_Corner_01_Glass",
+      "SM_Bld_Shop_Corner_02_Glass",
+      "SM_Env_SubwayEntrance_01_Glass"
+    ],
+    "small": [
+      "SM_Prop_Aircon_01",
+      "SM_Prop_CarboardBox_01",
+      "SM_Prop_Cone_01",
+      "SM_Prop_LightPole_Box_01",
+      "SM_Prop_LightPole_CrossButton_01",
+      "SM_Prop_LightPole_CrossLights_01",
+      "SM_Prop_LightPole_Lights_01",
+      "SM_Prop_LightPole_Lights_02",
+      "SM_Prop_PlanterWindow_01",
+      "SM_Prop_PlanterWindow_02",
+      "SM_Prop_PotPlant_01",
+      "SM_Prop_Roof_Aircon_01",
+      "SM_Prop_SecurityCamera_Arm_01",
+      "SM_Prop_SecurityCamera_Head_01",
+      "SM_Prop_Sign_Chinese_Noodles_01",
+      "SM_Prop_Sign_Warning_01",
+      "SM_Prop_TrashBag_01",
+      "SM_Prop_TrashBag_02",
+      "SM_Prop_TrashBag_03",
+      "SM_Prop_TrashCan_01",
+      "SM_Prop_TrashCan_Lid_01",
+      "SM_Prop_Sidewalk_Panel_05",
+      "SM_Prop_Paper_02",
+      "SM_Prop_Poster_02",
+      "SM_Prop_SmartPhone_01",
+      "SM_Prop_Sidewalk_Panel_03",
+      "SM_Prop_Paper_04",
+      "SM_Prop_Soda_02",
+      "SM_Prop_Pipe_Part_Connect_01",
+      "SM_Prop_Police_Baton_01",
+      "SM_Prop_Buger_01",
+      "SM_Prop_Sidewalk_Panel_01",
+      "SM_Prop_SecurityCamera_01",
+      "SM_Prop_Poster_03",
+      "SM_Prop_TrafficLight_01",
+      "SM_Prop_Sidewalk_Panel_04",
+      "SM_Prop_Paper_03",
+      "SM_Prop_Paper_01",
+      "SM_Prop_Poster_01",
+      "SM_Prop_Sign_Attachment_02",
+      "SM_Prop_Soda_03",
+      "SM_Prop_Sidewalk_Panel_02",
+      "SM_Prop_Paper_05",
+      "SM_Prop_CarboardBox_02",
+      "SM_Prop_Pipe_Part_Corner_01",
+      "SM_Prop_Soda_01",
+      "SM_Prop_Sign_Barber_01",
+      "SM_Prop_Newspaper_01",
+      "SM_Env_Flower_01",
+      "PHYS_Veh_Car_Medium_01",
+      "SKEL_Veh_Car_Medium_01",
+      "SK_Veh_Car_Medium_01",
+      "PHYS_Veh_Car_Muscle_01",
+      "SKEL_Veh_Car_Muscle_01",
+      "SK_Veh_Car_Muscle_01",
+      "PHYS_Veh_Car_Police_01",
+      "SKEL_Veh_Car_Police_01",
+      "SK_Veh_Car_Police_01",
+      "PHYS_Veh_Car_Sedan_01",
+      "SKEL_Veh_Car_Sedan_01",
+      "SK_Veh_Car_Sedan_01",
+      "PHYS_Veh_Car_Small_01",
+      "SKEL_Veh_Car_SmalL_01",
+      "SK_Veh_Car_Small_01",
+      "PHYS_Veh_Car_Taxi_01",
+      "SKEL_Veh_Car_Taxi_01",
+      "SK_Veh_Car_Taxi_01",
+      "PHYS_Veh_Car_Van_01",
+      "SKEL_Veh_Car_Van_01",
+      "SK_Veh_Car_Van_01",
+      "SKEL_Veh_Car_Ambo_01",
+      "PHYS_Veh_Car_Ambo_01",
+      "SK_Veh_Car_Ambo_01",
+      "PHYS_Character_Female_Police",
+      "SKEL_Character_City",
+      "PHYS_Character_BusinessMan_Suit",
+      "PHYS_Character_Male_Hoodie",
+      "PHYS_Character_Male_Police",
+      "PHYS_Character_Female_Coat",
+      "PHYS_Character_Female_Jacket",
+      "PHYS_Character_BusinessMan_Shirt",
+      "PHYS_Character_BusinessWoman",
+      "PHYS_Character_Male_Jacket",
+      "SK_Character_BusinessWoman",
+      "SK_Character_BusinessMan_Suit",
+      "SK_Character_Female_Coat",
+      "SK_Character_Female_Jacket",
+      "SK_Character_BusinessMan_Shirt",
+      "SK_Character_Male_Jacket",
+      "SK_Character_Male_Hoodie",
+      "SK_Character_Male_Police",
+      "SK_Character_Female_Police"
+    ],
+    "utility": [
+      "SM_Prop_ATM_01",
+      "SM_Prop_Hydrant_01",
+      "SM_Prop_Mailbox_01",
+      "SM_Prop_ParkBench_01",
+      "SM_Prop_Phones_01",
+      "SM_Prop_TrashBag_01",
+      "SM_Prop_TrashBag_02",
+      "SM_Prop_TrashBag_03",
+      "SM_Prop_Trashbin_01",
+      "SM_Prop_TrashCan_01",
+      "SM_Prop_TrashCan_Lid_01",
+      "SM_Prop_SmartPhone_01",
+      "SM_Prop_Trashbin_02"
+    ],
+    "barrier": [
+      "SM_Prop_Barrier_01",
+      "SM_Prop_Cone_01",
+      "SM_Prop_Skip_01",
+      "SM_Prop_Skip_02",
+      "SM_Prop_Cone_02",
+      "SM_Env_Fence_01",
+      "SM_Env_Fence_End_01"
+    ],
+    "signage": [
+      "SM_Prop_Billboard_01",
+      "SM_Prop_Billboard_Pole_01",
+      "SM_Prop_Billboard_Roof_01",
+      "SM_Prop_LargeSign_Bottle_01",
+      "SM_Prop_LargeSign_BowlingBall_01",
+      "SM_Prop_LargeSign_BowlingPin_01",
+      "SM_Prop_LargeSign_Burger_01",
+      "SM_Prop_LargeSign_Coffee_01",
+      "SM_Prop_LargeSign_Guitar_01",
+      "SM_Prop_LargeSign_Hotdog_01",
+      "SM_Prop_LargeSign_Lollypop_01",
+      "SM_Prop_LargeSign_Milkshake_01",
+      "SM_Prop_LargeSign_Noodles_01",
+      "SM_Prop_LargeSign_Pizza_01",
+      "SM_Prop_LargeSign_Popcorn_01",
+      "SM_Prop_LargeSign_Taco_01",
+      "SM_Prop_Sign_Attachment_03",
+      "SM_Prop_Sign_BusStop_01",
+      "SM_Prop_Sign_Chinese_Noodles_01",
+      "SM_Prop_Sign_GiveWay_03",
+      "SM_Prop_Sign_Hospital_01",
+      "SM_Prop_Sign_Hotel_01",
+      "SM_Prop_Sign_Parking_01",
+      "SM_Prop_Sign_Pizza_01",
+      "SM_Prop_Sign_Police_01",
+      "SM_Prop_Sign_Stop_01",
+      "SM_Prop_Sign_Warning_01",
+      "SM_Prop_Billboard_Sign_01",
+      "SM_Prop_Billboard_Sign_02",
+      "SM_Prop_Billboard_Sign_03",
+      "SM_Prop_Billboard_Sign_04",
+      "SM_Prop_Billboard_Sign_05",
+      "SM_Prop_Billboard_Sign_06",
+      "SM_Prop_Billboard_Sign_07",
+      "SM_Prop_Sign_FireDepartment_01",
+      "SM_Prop_Sign_Street_02",
+      "SM_Prop_Sign_GiveWay_02",
+      "SM_Prop_Sign_Arrow_01",
+      "SM_Prop_LargeSign_Icecream_01",
+      "SM_Prop_Poster_02",
+      "SM_Prop_Sign_Attachment_01",
+      "SM_Prop_Sign_Entrance_01",
+      "SM_Prop_Sign_Cafe_01",
+      "SM_Prop_Sign_XXX_01",
+      "SM_Prop_LargeSign_Donut_01",
+      "SM_Prop_Sign_Bar_01",
+      "SM_Prop_Sign_Pub_01",
+      "SM_Prop_Poster_Frame_01",
+      "SM_Prop_Poster_03",
+      "SM_Prop_LargeSign_Soda_01",
+      "SM_Prop_Sign_DeliPizza_01",
+      "SM_Prop_Sign_GiveWay_01",
+      "SM_Prop_Sign_Street_01",
+      "SM_Prop_Poster_01",
+      "SM_Prop_Sign_Attachment_02",
+      "SM_Prop_LargeSign_Beer_01",
+      "SM_Prop_Sign_Barber_01"
+    ],
+    "large": [
+      "SM_Prop_Billboard_Pole_01",
+      "SM_Prop_LargeSign_Bottle_01",
+      "SM_Prop_LargeSign_BowlingPin_01",
+      "SM_Prop_LargeSign_Guitar_01",
+      "SM_Prop_LargeSign_Lollypop_01",
+      "SM_Prop_LightPole_Arm_01",
+      "SM_Prop_LightPole_Base_01",
+      "SM_Prop_Power_Cables_01",
+      "SM_Prop_Power_Cables_03",
+      "SM_Prop_Washingline_01",
+      "SM_Prop_Washingline_02",
+      "SM_Prop_Washingline_03",
+      "SM_Prop_LargeSign_Icecream_01",
+      "SM_Prop_Pipe_Present_01",
+      "SM_Prop_LargeSign_Soda_01",
+      "SM_Prop_Washingline_04",
+      "SM_Prop_ShopInterior_Cafe_01",
+      "SM_Prop_Water_Tower_01",
+      "SM_Prop_Power_Cables_02",
+      "SM_Prop_Pipe_Present_02",
+      "SM_Bld_OfficeOctagon_Base_01_Glass",
+      "SM_Bld_OfficeSquare_Base_01_Glass",
+      "SM_Bld_Shop_03_Glass",
+      "SM_Bld_Apartment_01",
+      "SM_Bld_Apartment_02",
+      "SM_Bld_Apartment_03",
+      "SM_Bld_Apartment_Corner_01",
+      "SM_Bld_Apartment_Corner_02",
+      "SM_Bld_Apartment_Corner_03",
+      "SM_Bld_Apartment_Door_01",
+      "SM_Bld_Apartment_Door_02",
+      "SM_Bld_Apartment_Door_Corner_01",
+      "SM_Bld_Apartment_Door_Corner_02",
+      "SM_Bld_Apartment_Roof_01",
+      "SM_Bld_Apartment_Roof_02",
+      "SM_Bld_Apartment_Roof_03",
+      "SM_Bld_Apartment_Roof_Corner_01",
+      "SM_Bld_Apartment_Roof_Corner_02",
+      "SM_Bld_Apartment_Roof_Corner_03",
+      "SM_Bld_Apartment_Stack_01",
+      "SM_Bld_Apartment_Stack_02",
+      "SM_Bld_Apartment_Stack_03",
+      "SM_Bld_Apartment_Stairs_01",
+      "SM_Bld_Apartment_Stairs_02",
+      "SM_Bld_Apartment_Stairs_03",
+      "SM_Bld_Apartment_Stairs_Corner_01",
+      "SM_Bld_OfficeOld_Large_Base_01",
+      "SM_Bld_OfficeOld_Large_Floor_01",
+      "SM_Bld_OfficeOld_Large_Roof_01",
+      "SM_Bld_OfficeOld_Small_Base_01",
+      "SM_Bld_OfficeOld_Small_Floor_01",
+      "SM_Bld_OfficeOld_Small_Roof_01",
+      "SM_Bld_OfficeSquare_02",
+      "SM_Bld_OfficeSquare_Base_01",
+      "SM_Bld_OfficeSquare_Roof_01",
+      "SM_Bld_Shop_01",
+      "SM_Bld_Shop_02",
+      "SM_Bld_Shop_03",
+      "SM_Bld_Shop_04",
+      "SM_Bld_Shop_05",
+      "SM_Bld_Shop_06",
+      "SM_Bld_Shop_Corner_01",
+      "SM_Bld_Shop_Corner_02",
+      "SM_Bld_Shop_Cover_05",
+      "SM_Bld_Station_01",
+      "SM_Bld_Station_02",
+      "SM_Bld_Station_03",
+      "SM_Bld_Shop_Cover_03",
+      "SM_Bld_OfficeSquare_04",
+      "SM_Bld_Shop_Cover_04",
+      "SM_Env_Bridge_Edge_01",
+      "SM_Env_Bridge_Underside_01",
+      "SM_Env_Bridge_Wall_01",
+      "SM_Env_Fence_01",
+      "SM_Env_Grass_01",
+      "SM_Env_GrassPath_Corner_01",
+      "SM_Env_GrassPath_Straight_01",
+      "SM_Env_GrassPath_T_01",
+      "SM_Env_Road_02",
+      "SM_Env_Road_03",
+      "SM_Env_Road_Arrow_01",
+      "SM_Env_Road_Arrow_02",
+      "SM_Env_Road_Bare_01",
+      "SM_Env_Road_Crossing_01",
+      "SM_Env_Road_Lines_01",
+      "SM_Env_Road_Lines_02",
+      "SM_Env_Road_ParkingLines_01",
+      "SM_Env_Road_YellowLines_01",
+      "SM_Env_Road_YellowLines_02",
+      "SM_Env_Sidewalk_01",
+      "SM_Env_Sidewalk_Construction_01",
+      "SM_Env_Sidewalk_Corner_01",
+      "SM_Env_Sidewalk_Corner_02",
+      "SM_Env_Sidewalk_Dip_01",
+      "SM_Env_Sidewalk_Dip_Corner_01",
+      "SM_Env_Sidewalk_Grate_01",
+      "SM_Env_Sidewalk_Grate_02",
+      "SM_Env_Sidewalk_Gutter_01",
+      "SM_Env_Sidewalk_Merger_01",
+      "SM_Env_Sidewalk_Panel_01",
+      "SM_Env_Sidewalk_Panel_02",
+      "SM_Env_Sidewalk_Straight_01",
+      "SM_Env_Street_Divider_01",
+      "SM_Env_SubwayEntrance_01",
+      "SM_Env_SubwayEntrance_01_Glass",
+      "SM_Env_SubwayEntrance_02",
+      "SM_Env_WaterEdge_Corner_01",
+      "SM_Env_WaterEdge_Corner_02",
+      "SM_Env_WaterEdge_Rock_01",
+      "SM_Env_WaterEdge_Straight_01",
+      "SM_Env_WaterEdge_Straight_02",
+      "SM_Env_WaterEdge_Straight_03",
+      "SM_Env_GrassPath_Junction_01",
+      "SM_Env_Sidewalk_Straight_02",
+      "SM_Env_Road_Median_01",
+      "SM_Env_Path_Junction_01",
+      "SM_Env_Path_Straight_01",
+      "SM_Env_Road_01",
+      "SM_Env_Road_Median_02",
+      "SM_Env_Path_T_01"
+    ],
+    "roof": [
+      "SM_Prop_Billboard_Roof_01",
+      "SM_Prop_Roof_Aircon_01",
+      "SM_Prop_Roof_Aircon_02",
+      "SM_Prop_Roof_Aircon_03",
+      "SM_Bld_Apartment_Roof_01",
+      "SM_Bld_Apartment_Roof_02",
+      "SM_Bld_Apartment_Roof_03",
+      "SM_Bld_Apartment_Roof_Corner_01",
+      "SM_Bld_Apartment_Roof_Corner_02",
+      "SM_Bld_Apartment_Roof_Corner_03",
+      "SM_Bld_OfficeOctagon_Roof_01",
+      "SM_Bld_OfficeOld_Large_Roof_01",
+      "SM_Bld_OfficeOld_Small_Roof_01",
+      "SM_Bld_OfficeRound_Roof_01",
+      "SM_Bld_OfficeSquare_Roof_01",
+      "SM_Bld_Roof_Access_01"
+    ],
+    "rooftop": [
+      "SM_Prop_Billboard_Roof_01",
+      "SM_Prop_Roof_Aircon_01",
+      "SM_Prop_Roof_Aircon_02",
+      "SM_Prop_Roof_Aircon_03",
+      "SM_Bld_Apartment_Roof_01",
+      "SM_Bld_Apartment_Roof_02",
+      "SM_Bld_Apartment_Roof_03",
+      "SM_Bld_Apartment_Roof_Corner_01",
+      "SM_Bld_Apartment_Roof_Corner_02",
+      "SM_Bld_Apartment_Roof_Corner_03",
+      "SM_Bld_OfficeOctagon_Roof_01",
+      "SM_Bld_OfficeOld_Large_Roof_01",
+      "SM_Bld_OfficeOld_Small_Roof_01",
+      "SM_Bld_OfficeRound_Roof_01",
+      "SM_Bld_OfficeSquare_Roof_01",
+      "SM_Bld_Roof_Access_01"
+    ],
+    "station": [
+      "SM_Prop_BusStop_01",
+      "SM_Prop_Sign_BusStop_01",
+      "SM_Prop_BusStop_01_Glass",
+      "SM_Bld_Station_01",
+      "SM_Bld_Station_02",
+      "SM_Bld_Station_03",
+      "SM_Env_SubwayEntrance_01",
+      "SM_Env_SubwayEntrance_01_Glass",
+      "SM_Env_SubwayEntrance_02"
+    ],
+    "vehicle": [
+      "SM_Prop_CarboardBox_01",
+      "SM_Prop_CarboardBox_03",
+      "SM_Prop_CarboardBox_04",
+      "SM_Prop_Sign_Police_01",
+      "SM_Prop_Police_Baton_01",
+      "SM_Prop_CarboardBox_02",
+      "PHYS_Veh_Car_Medium_01",
+      "SKEL_Veh_Car_Medium_01",
+      "SK_Veh_Car_Medium_01",
+      "PHYS_Veh_Car_Muscle_01",
+      "SKEL_Veh_Car_Muscle_01",
+      "SK_Veh_Car_Muscle_01",
+      "PHYS_Veh_Car_Police_01",
+      "SKEL_Veh_Car_Police_01",
+      "SK_Veh_Car_Police_01",
+      "PHYS_Veh_Car_Sedan_01",
+      "SKEL_Veh_Car_Sedan_01",
+      "SK_Veh_Car_Sedan_01",
+      "PHYS_Veh_Car_Small_01",
+      "SKEL_Veh_Car_SmalL_01",
+      "SK_Veh_Car_Small_01",
+      "PHYS_Veh_Car_Taxi_01",
+      "SKEL_Veh_Car_Taxi_01",
+      "SK_Veh_Car_Taxi_01",
+      "PHYS_Veh_Car_Van_01",
+      "SKEL_Veh_Car_Van_01",
+      "SK_Veh_Car_Van_01",
+      "SKEL_Veh_Car_Ambo_01",
+      "PHYS_Veh_Car_Ambo_01",
+      "SK_Veh_Car_Ambo_01",
+      "PHYS_Character_Female_Police",
+      "PHYS_Character_Male_Police",
+      "SK_Character_Male_Police",
+      "SK_Character_Female_Police"
+    ],
+    "furniture": [
+      "SM_Prop_Couch_01",
+      "SM_Prop_ParkBench_01",
+      "SM_Prop_PicnicTable_01",
+      "SM_Prop_ShopInterior_Table_01",
+      "SM_Prop_Table_02",
+      "SM_Prop_ShopInterior_Desk_01",
+      "SM_Prop_Deckchair_01",
+      "SM_Prop_ShopInterior_Chair_01",
+      "SM_Prop_ShopInterior_Desk_02"
+    ],
+    "vegetation": [
+      "SM_Prop_Planter_01",
+      "SM_Prop_PlanterWindow_01",
+      "SM_Prop_PlanterWindow_02",
+      "SM_Prop_PotPlant_01",
+      "SM_Prop_Planter_02",
+      "SM_Prop_PotPlant_02",
+      "SM_Bld_Apartment_Stairs_Planter_01",
+      "SM_Bld_Apartment_Stairs_Planter_02",
+      "SM_Env_Flower_01",
+      "SM_Env_Grass_01",
+      "SM_Env_GrassPath_Corner_01",
+      "SM_Env_GrassPath_Straight_01",
+      "SM_Env_GrassPath_T_01",
+      "SM_Env_Tree_01",
+      "SM_Env_Tree_02",
+      "SM_Env_Tree_03",
+      "SM_Env_GrassPath_Junction_01"
+    ],
+    "indoor": [
+      "SM_Prop_ShopInterior_Table_01",
+      "SM_Prop_ShopInterior_Shelf_04",
+      "SM_Prop_ShopInterior_Shelf_02",
+      "SM_Prop_Sign_Cafe_01",
+      "SM_Prop_ShopInterior_Display_01",
+      "SM_Prop_ShopInterior_Desk_01",
+      "SM_Prop_ShopInterior_Cafe_01",
+      "SM_Prop_ShopInterior_Shelf_03",
+      "SM_Prop_ShopInterior_Chair_01",
+      "SM_Prop_ShopInterior_Desk_02",
+      "SM_Prop_ShopInterior_Display_02",
+      "SM_Prop_ShopInterior_Shelf_01",
+      "SM_Bld_Shop_01_Glass",
+      "SM_Bld_Shop_02_Glass",
+      "SM_Bld_Shop_03_Glass",
+      "SM_Bld_Shop_04_Glass",
+      "SM_Bld_Shop_05_Glass",
+      "SM_Bld_Shop_Corner_01_Glass",
+      "SM_Bld_Shop_Corner_02_Glass",
+      "SM_Bld_Shop_01",
+      "SM_Bld_Shop_02",
+      "SM_Bld_Shop_03",
+      "SM_Bld_Shop_04",
+      "SM_Bld_Shop_05",
+      "SM_Bld_Shop_06",
+      "SM_Bld_Shop_Corner_01",
+      "SM_Bld_Shop_Corner_02",
+      "SM_Bld_Shop_Cover_05",
+      "SM_Bld_Shop_Cover_01",
+      "SM_Bld_Shop_Cover_03",
+      "SM_Bld_Shop_Cover_02",
+      "SM_Bld_Shop_Cover_04"
+    ],
+    "shop": [
+      "SM_Prop_ShopInterior_Table_01",
+      "SM_Prop_ShopInterior_Shelf_04",
+      "SM_Prop_ShopInterior_Shelf_02",
+      "SM_Prop_ShopInterior_Display_01",
+      "SM_Prop_ShopInterior_Desk_01",
+      "SM_Prop_ShopInterior_Cafe_01",
+      "SM_Prop_ShopInterior_Shelf_03",
+      "SM_Prop_ShopInterior_Chair_01",
+      "SM_Prop_ShopInterior_Desk_02",
+      "SM_Prop_ShopInterior_Display_02",
+      "SM_Prop_ShopInterior_Shelf_01",
+      "SM_Bld_Shop_01_Glass",
+      "SM_Bld_Shop_02_Glass",
+      "SM_Bld_Shop_03_Glass",
+      "SM_Bld_Shop_04_Glass",
+      "SM_Bld_Shop_05_Glass",
+      "SM_Bld_Shop_Corner_01_Glass",
+      "SM_Bld_Shop_Corner_02_Glass",
+      "SM_Bld_Shop_01",
+      "SM_Bld_Shop_02",
+      "SM_Bld_Shop_03",
+      "SM_Bld_Shop_04",
+      "SM_Bld_Shop_05",
+      "SM_Bld_Shop_06",
+      "SM_Bld_Shop_Corner_01",
+      "SM_Bld_Shop_Corner_02",
+      "SM_Bld_Shop_Cover_05",
+      "SM_Bld_Shop_Cover_01",
+      "SM_Bld_Shop_Cover_03",
+      "SM_Bld_Shop_Cover_02",
+      "SM_Bld_Shop_Cover_04"
+    ],
+    "outdoor": [
+      "SM_Prop_SidewalkPoles_01",
+      "SM_Prop_Sign_Street_02",
+      "SM_Prop_Sidewalk_Panel_05",
+      "SM_Prop_SidewalkPoles_02",
+      "SM_Prop_Sidewalk_Panel_03",
+      "SM_Prop_Sidewalk_Panel_01",
+      "SM_Prop_Sidewalk_Panel_04",
+      "SM_Prop_Sign_Street_01",
+      "SM_Prop_Sidewalk_Panel_02",
+      "SM_Env_Sidewalk_01",
+      "SM_Env_Sidewalk_Construction_01",
+      "SM_Env_Sidewalk_Corner_01",
+      "SM_Env_Sidewalk_Corner_02",
+      "SM_Env_Sidewalk_Dip_01",
+      "SM_Env_Sidewalk_Dip_Corner_01",
+      "SM_Env_Sidewalk_Grate_01",
+      "SM_Env_Sidewalk_Grate_02",
+      "SM_Env_Sidewalk_Gutter_01",
+      "SM_Env_Sidewalk_Merger_01",
+      "SM_Env_Sidewalk_Panel_01",
+      "SM_Env_Sidewalk_Panel_02",
+      "SM_Env_Sidewalk_Straight_01",
+      "SM_Env_Street_Divider_01",
+      "SM_Env_Street_Divider_02",
+      "SM_Env_Sidewalk_Straight_02"
+    ],
+    "road": [
+      "SM_Prop_SidewalkPoles_01",
+      "SM_Prop_Sign_Street_02",
+      "SM_Prop_Sidewalk_Panel_05",
+      "SM_Prop_SidewalkPoles_02",
+      "SM_Prop_Sidewalk_Panel_03",
+      "SM_Prop_Sidewalk_Panel_01",
+      "SM_Prop_Sidewalk_Panel_04",
+      "SM_Prop_Sign_Street_01",
+      "SM_Prop_Sidewalk_Panel_02",
+      "SM_Env_Road_02",
+      "SM_Env_Road_03",
+      "SM_Env_Road_Arrow_01",
+      "SM_Env_Road_Arrow_02",
+      "SM_Env_Road_Bare_01",
+      "SM_Env_Road_Crossing_01",
+      "SM_Env_Road_Lines_01",
+      "SM_Env_Road_Lines_02",
+      "SM_Env_Road_ParkingLines_01",
+      "SM_Env_Road_YellowLines_01",
+      "SM_Env_Road_YellowLines_02",
+      "SM_Env_Sidewalk_01",
+      "SM_Env_Sidewalk_Construction_01",
+      "SM_Env_Sidewalk_Corner_01",
+      "SM_Env_Sidewalk_Corner_02",
+      "SM_Env_Sidewalk_Dip_01",
+      "SM_Env_Sidewalk_Dip_Corner_01",
+      "SM_Env_Sidewalk_Grate_01",
+      "SM_Env_Sidewalk_Grate_02",
+      "SM_Env_Sidewalk_Gutter_01",
+      "SM_Env_Sidewalk_Merger_01",
+      "SM_Env_Sidewalk_Panel_01",
+      "SM_Env_Sidewalk_Panel_02",
+      "SM_Env_Sidewalk_Straight_01",
+      "SM_Env_Street_Divider_01",
+      "SM_Env_Street_Divider_02",
+      "SM_Env_Sidewalk_Straight_02",
+      "SM_Env_Road_Median_01",
+      "SM_Env_Road_Patch_01",
+      "SM_Env_Road_01",
+      "SM_Env_Road_Median_02"
+    ],
+    "sidewalk": [
+      "SM_Prop_SidewalkPoles_01",
+      "SM_Prop_Sidewalk_Panel_05",
+      "SM_Prop_SidewalkPoles_02",
+      "SM_Prop_Sidewalk_Panel_03",
+      "SM_Prop_Sidewalk_Panel_01",
+      "SM_Prop_Sidewalk_Panel_04",
+      "SM_Prop_Sidewalk_Panel_02",
+      "SM_Env_GrassPath_Corner_01",
+      "SM_Env_GrassPath_Straight_01",
+      "SM_Env_GrassPath_T_01",
+      "SM_Env_Sidewalk_01",
+      "SM_Env_Sidewalk_Construction_01",
+      "SM_Env_Sidewalk_Corner_01",
+      "SM_Env_Sidewalk_Corner_02",
+      "SM_Env_Sidewalk_Dip_01",
+      "SM_Env_Sidewalk_Dip_Corner_01",
+      "SM_Env_Sidewalk_Grate_01",
+      "SM_Env_Sidewalk_Grate_02",
+      "SM_Env_Sidewalk_Gutter_01",
+      "SM_Env_Sidewalk_Merger_01",
+      "SM_Env_Sidewalk_Panel_01",
+      "SM_Env_Sidewalk_Panel_02",
+      "SM_Env_Sidewalk_Straight_01",
+      "SM_Env_Path_Corner_01",
+      "SM_Env_GrassPath_Junction_01",
+      "SM_Env_Sidewalk_Straight_02",
+      "SM_Env_Path_Junction_01",
+      "SM_Env_Path_Straight_01",
+      "SM_Env_Path_T_01"
+    ],
+    "corner": [
+      "SM_Prop_Vents_Corner_01",
+      "SM_Prop_Vents_Corner_02",
+      "SM_Prop_Pipe_Part_Corner_01",
+      "SM_Bld_Shop_Corner_01_Glass",
+      "SM_Bld_Shop_Corner_02_Glass",
+      "SM_Bld_Apartment_Corner_01",
+      "SM_Bld_Apartment_Corner_02",
+      "SM_Bld_Apartment_Corner_03",
+      "SM_Bld_Apartment_Door_Corner_01",
+      "SM_Bld_Apartment_Door_Corner_02",
+      "SM_Bld_Apartment_Roof_Corner_01",
+      "SM_Bld_Apartment_Roof_Corner_02",
+      "SM_Bld_Apartment_Roof_Corner_03",
+      "SM_Bld_Apartment_Stairs_Corner_01",
+      "SM_Bld_Shop_Corner_01",
+      "SM_Bld_Shop_Corner_02",
+      "SM_Env_GrassPath_Corner_01",
+      "SM_Env_Sidewalk_Corner_01",
+      "SM_Env_Sidewalk_Corner_02",
+      "SM_Env_Sidewalk_Dip_Corner_01",
+      "SM_Env_WaterEdge_Corner_01",
+      "SM_Env_WaterEdge_Corner_02",
+      "SM_Env_Path_Corner_01"
+    ],
+    "straight": [
+      "SM_Prop_Vents_Straight_01",
+      "SM_Prop_Pipe_Part_Straight_01",
+      "SM_Env_GrassPath_Straight_01",
+      "SM_Env_Sidewalk_Straight_01",
+      "SM_Env_WaterEdge_Straight_01",
+      "SM_Env_WaterEdge_Straight_02",
+      "SM_Env_WaterEdge_Straight_03",
+      "SM_Env_Sidewalk_Straight_02",
+      "SM_Env_Path_Straight_01"
+    ],
+    "door": [
+      "SM_Prop_Sign_Entrance_01",
+      "SM_Prop_Door_02",
+      "SM_Prop_Door_01",
+      "SM_Bld_Apartment_Door_01",
+      "SM_Bld_Apartment_Door_02",
+      "SM_Bld_Apartment_Door_Corner_01",
+      "SM_Bld_Apartment_Door_Corner_02",
+      "SM_Env_SubwayEntrance_01",
+      "SM_Env_SubwayEntrance_01_Glass",
+      "SM_Env_SubwayEntrance_02"
+    ],
+    "building": [
+      "SM_Bld_OfficeOctagon_Base_01_Glass",
+      "SM_Bld_OfficeRound_Base_01_Glass",
+      "SM_Bld_OfficeSquare_Base_01_Glass",
+      "SM_Bld_Shop_01_Glass",
+      "SM_Bld_Shop_02_Glass",
+      "SM_Bld_Shop_03_Glass",
+      "SM_Bld_Shop_04_Glass",
+      "SM_Bld_Shop_05_Glass",
+      "SM_Bld_Shop_Corner_01_Glass",
+      "SM_Bld_Shop_Corner_02_Glass",
+      "SM_Bld_Apartment_01",
+      "SM_Bld_Apartment_02",
+      "SM_Bld_Apartment_03",
+      "SM_Bld_Apartment_Corner_01",
+      "SM_Bld_Apartment_Corner_02",
+      "SM_Bld_Apartment_Corner_03",
+      "SM_Bld_Apartment_Door_01",
+      "SM_Bld_Apartment_Door_02",
+      "SM_Bld_Apartment_Door_Corner_01",
+      "SM_Bld_Apartment_Door_Corner_02",
+      "SM_Bld_Apartment_Roof_01",
+      "SM_Bld_Apartment_Roof_02",
+      "SM_Bld_Apartment_Roof_03",
+      "SM_Bld_Apartment_Roof_Corner_01",
+      "SM_Bld_Apartment_Roof_Corner_02",
+      "SM_Bld_Apartment_Roof_Corner_03",
+      "SM_Bld_Apartment_Stack_01",
+      "SM_Bld_Apartment_Stack_02",
+      "SM_Bld_Apartment_Stack_03",
+      "SM_Bld_Apartment_Stairs_01",
+      "SM_Bld_Apartment_Stairs_02",
+      "SM_Bld_Apartment_Stairs_03",
+      "SM_Bld_Apartment_Stairs_Corner_01",
+      "SM_Bld_Apartment_Stairs_Planter_01",
+      "SM_Bld_Apartment_Stairs_Planter_02",
+      "SM_Bld_CityHall_01",
+      "SM_Bld_FireEscape_01",
+      "SM_Bld_FireEscape_02",
+      "SM_Bld_FireEscape_03",
+      "SM_Bld_OfficeOctagon_Base_01",
+      "SM_Bld_OfficeOctagon_Floor_01",
+      "SM_Bld_OfficeOctagon_Roof_01",
+      "SM_Bld_OfficeOld_Large_01",
+      "SM_Bld_OfficeOld_Large_02",
+      "SM_Bld_OfficeOld_Large_Base_01",
+      "SM_Bld_OfficeOld_Large_Floor_01",
+      "SM_Bld_OfficeOld_Large_Roof_01",
+      "SM_Bld_OfficeOld_Small_01",
+      "SM_Bld_OfficeOld_Small_Base_01",
+      "SM_Bld_OfficeOld_Small_Floor_01",
+      "SM_Bld_OfficeOld_Small_Roof_01",
+      "SM_Bld_OfficeRound_02",
+      "SM_Bld_OfficeRound_Base_01",
+      "SM_Bld_OfficeRound_Roof_01",
+      "SM_Bld_OfficeSquare_01",
+      "SM_Bld_OfficeSquare_02",
+      "SM_Bld_OfficeSquare_Base_01",
+      "SM_Bld_OfficeSquare_Roof_01",
+      "SM_Bld_Roof_Access_01",
+      "SM_Bld_Shop_01",
+      "SM_Bld_Shop_02",
+      "SM_Bld_Shop_03",
+      "SM_Bld_Shop_04",
+      "SM_Bld_Shop_05",
+      "SM_Bld_Shop_06",
+      "SM_Bld_Shop_Corner_01",
+      "SM_Bld_Shop_Corner_02",
+      "SM_Bld_Shop_Cover_05",
+      "SM_Bld_Station_01",
+      "SM_Bld_Station_02",
+      "SM_Bld_Station_03",
+      "SM_Bld_Shop_Cover_01",
+      "SM_Bld_OfficeRound_01",
+      "SM_Bld_OfficeRound_03",
+      "SM_Bld_Shop_Cover_03",
+      "SM_Bld_Cover_01",
+      "SM_Bld_OfficeSquare_04",
+      "SM_Bld_OfficeOctagon_01",
+      "SM_Bld_Cover_02",
+      "SM_Bld_Shop_Cover_02",
+      "SM_Bld_OfficeSquare_03",
+      "SM_Bld_OfficeOld_Small_02",
+      "SM_Bld_Spire_01",
+      "SM_Bld_OfficeRound_04",
+      "SM_Bld_Shop_Cover_04"
+    ],
+    "office": [
+      "SM_Bld_OfficeOctagon_Base_01_Glass",
+      "SM_Bld_OfficeRound_Base_01_Glass",
+      "SM_Bld_OfficeSquare_Base_01_Glass",
+      "SM_Bld_OfficeOctagon_Base_01",
+      "SM_Bld_OfficeOctagon_Floor_01",
+      "SM_Bld_OfficeOctagon_Roof_01",
+      "SM_Bld_OfficeOld_Large_01",
+      "SM_Bld_OfficeOld_Large_02",
+      "SM_Bld_OfficeOld_Large_Base_01",
+      "SM_Bld_OfficeOld_Large_Floor_01",
+      "SM_Bld_OfficeOld_Large_Roof_01",
+      "SM_Bld_OfficeOld_Small_01",
+      "SM_Bld_OfficeOld_Small_Base_01",
+      "SM_Bld_OfficeOld_Small_Floor_01",
+      "SM_Bld_OfficeOld_Small_Roof_01",
+      "SM_Bld_OfficeRound_02",
+      "SM_Bld_OfficeRound_Base_01",
+      "SM_Bld_OfficeRound_Roof_01",
+      "SM_Bld_OfficeSquare_01",
+      "SM_Bld_OfficeSquare_02",
+      "SM_Bld_OfficeSquare_Base_01",
+      "SM_Bld_OfficeSquare_Roof_01",
+      "SM_Bld_OfficeRound_01",
+      "SM_Bld_OfficeRound_03",
+      "SM_Bld_OfficeSquare_04",
+      "SM_Bld_OfficeOctagon_01",
+      "SM_Bld_OfficeSquare_03",
+      "SM_Bld_OfficeOld_Small_02",
+      "SM_Bld_OfficeRound_04"
+    ],
+    "xlarge": [
+      "SM_Bld_OfficeRound_Base_01_Glass",
+      "SM_Bld_CityHall_01",
+      "SM_Bld_OfficeOctagon_Base_01",
+      "SM_Bld_OfficeOctagon_Floor_01",
+      "SM_Bld_OfficeOctagon_Roof_01",
+      "SM_Bld_OfficeOld_Large_01",
+      "SM_Bld_OfficeOld_Large_02",
+      "SM_Bld_OfficeOld_Small_01",
+      "SM_Bld_OfficeRound_02",
+      "SM_Bld_OfficeRound_Base_01",
+      "SM_Bld_OfficeRound_Roof_01",
+      "SM_Bld_OfficeSquare_01",
+      "SM_Bld_OfficeRound_01",
+      "SM_Bld_OfficeRound_03",
+      "SM_Bld_OfficeOctagon_01",
+      "SM_Bld_OfficeSquare_03",
+      "SM_Bld_OfficeOld_Small_02",
+      "SM_Bld_Spire_01",
+      "SM_Bld_OfficeRound_04",
+      "SM_Env_Unreal_Water",
+      "SM_Env_Bridge_Support_01",
+      "SM_Env_Skyline_01",
+      "SM_Env_Skyline_02",
+      "SM_Env_Skyline_03",
+      "SM_Env_Skyline_04",
+      "SM_Env_Cloud_01"
+    ],
+    "apartment": [
+      "SM_Bld_Apartment_01",
+      "SM_Bld_Apartment_02",
+      "SM_Bld_Apartment_03",
+      "SM_Bld_Apartment_Corner_01",
+      "SM_Bld_Apartment_Corner_02",
+      "SM_Bld_Apartment_Corner_03",
+      "SM_Bld_Apartment_Door_01",
+      "SM_Bld_Apartment_Door_02",
+      "SM_Bld_Apartment_Door_Corner_01",
+      "SM_Bld_Apartment_Door_Corner_02",
+      "SM_Bld_Apartment_Roof_01",
+      "SM_Bld_Apartment_Roof_02",
+      "SM_Bld_Apartment_Roof_03",
+      "SM_Bld_Apartment_Roof_Corner_01",
+      "SM_Bld_Apartment_Roof_Corner_02",
+      "SM_Bld_Apartment_Roof_Corner_03",
+      "SM_Bld_Apartment_Stack_01",
+      "SM_Bld_Apartment_Stack_02",
+      "SM_Bld_Apartment_Stack_03",
+      "SM_Bld_Apartment_Stairs_01",
+      "SM_Bld_Apartment_Stairs_02",
+      "SM_Bld_Apartment_Stairs_03",
+      "SM_Bld_Apartment_Stairs_Corner_01",
+      "SM_Bld_Apartment_Stairs_Planter_01",
+      "SM_Bld_Apartment_Stairs_Planter_02"
+    ],
+    "stackable": [
+      "SM_Bld_Apartment_Stack_01",
+      "SM_Bld_Apartment_Stack_02",
+      "SM_Bld_Apartment_Stack_03",
+      "SM_Bld_OfficeOctagon_Floor_01",
+      "SM_Bld_OfficeOld_Large_Floor_01",
+      "SM_Bld_OfficeOld_Small_Floor_01"
+    ],
+    "stairs": [
+      "SM_Bld_Apartment_Stairs_01",
+      "SM_Bld_Apartment_Stairs_02",
+      "SM_Bld_Apartment_Stairs_03",
+      "SM_Bld_Apartment_Stairs_Corner_01",
+      "SM_Bld_Apartment_Stairs_Planter_01",
+      "SM_Bld_Apartment_Stairs_Planter_02"
+    ],
+    "cityhall": [
+      "SM_Bld_CityHall_01"
+    ],
+    "floor": [
+      "SM_Bld_OfficeOctagon_Floor_01",
+      "SM_Bld_OfficeOld_Large_Floor_01",
+      "SM_Bld_OfficeOld_Small_Floor_01",
+      "SM_Env_GrassPath_Corner_01",
+      "SM_Env_GrassPath_Straight_01",
+      "SM_Env_GrassPath_T_01",
+      "SM_Env_Road_02",
+      "SM_Env_Road_03",
+      "SM_Env_Road_Arrow_01",
+      "SM_Env_Road_Arrow_02",
+      "SM_Env_Road_Bare_01",
+      "SM_Env_Road_Crossing_01",
+      "SM_Env_Road_Lines_01",
+      "SM_Env_Road_Lines_02",
+      "SM_Env_Road_ParkingLines_01",
+      "SM_Env_Road_YellowLines_01",
+      "SM_Env_Road_YellowLines_02",
+      "SM_Env_Path_Corner_01",
+      "SM_Env_GrassPath_Junction_01",
+      "SM_Env_Road_Median_01",
+      "SM_Env_Path_Junction_01",
+      "SM_Env_Path_Straight_01",
+      "SM_Env_Road_Patch_01",
+      "SM_Env_Road_01",
+      "SM_Env_Road_Median_02",
+      "SM_Env_Path_T_01"
+    ],
+    "environment": [
+      "SM_Env_Unreal_Water",
+      "SM_Env_Bridge_Edge_01",
+      "SM_Env_Bridge_Pillar_01",
+      "SM_Env_Bridge_Support_01",
+      "SM_Env_Bridge_Underside_01",
+      "SM_Env_Bridge_Wall_01",
+      "SM_Env_Fence_01",
+      "SM_Env_Fence_End_01",
+      "SM_Env_Flower_01",
+      "SM_Env_Grass_01",
+      "SM_Env_GrassPath_Corner_01",
+      "SM_Env_GrassPath_Straight_01",
+      "SM_Env_GrassPath_T_01",
+      "SM_Env_Road_02",
+      "SM_Env_Road_03",
+      "SM_Env_Road_Arrow_01",
+      "SM_Env_Road_Arrow_02",
+      "SM_Env_Road_Bare_01",
+      "SM_Env_Road_Crossing_01",
+      "SM_Env_Road_Lines_01",
+      "SM_Env_Road_Lines_02",
+      "SM_Env_Road_ParkingLines_01",
+      "SM_Env_Road_YellowLines_01",
+      "SM_Env_Road_YellowLines_02",
+      "SM_Env_Sidewalk_01",
+      "SM_Env_Sidewalk_Construction_01",
+      "SM_Env_Sidewalk_Corner_01",
+      "SM_Env_Sidewalk_Corner_02",
+      "SM_Env_Sidewalk_Dip_01",
+      "SM_Env_Sidewalk_Dip_Corner_01",
+      "SM_Env_Sidewalk_Grate_01",
+      "SM_Env_Sidewalk_Grate_02",
+      "SM_Env_Sidewalk_Gutter_01",
+      "SM_Env_Sidewalk_Merger_01",
+      "SM_Env_Sidewalk_Panel_01",
+      "SM_Env_Sidewalk_Panel_02",
+      "SM_Env_Sidewalk_Straight_01",
+      "SM_Env_Street_Divider_01",
+      "SM_Env_Street_Divider_02",
+      "SM_Env_SubwayEntrance_01",
+      "SM_Env_SubwayEntrance_01_Glass",
+      "SM_Env_SubwayEntrance_02",
+      "SM_Env_Tree_01",
+      "SM_Env_Tree_02",
+      "SM_Env_Tree_03",
+      "SM_Env_WaterEdge_Corner_01",
+      "SM_Env_WaterEdge_Corner_02",
+      "SM_Env_WaterEdge_Pipe_01",
+      "SM_Env_WaterEdge_Rock_01",
+      "SM_Env_WaterEdge_Straight_01",
+      "SM_Env_WaterEdge_Straight_02",
+      "SM_Env_WaterEdge_Straight_03",
+      "SM_Env_Skyline_01",
+      "SM_Env_Skyline_02",
+      "SM_Env_Skyline_03",
+      "SM_Env_Skyline_04",
+      "SM_Env_Path_Corner_01",
+      "SM_Env_GrassPath_Junction_01",
+      "SM_Env_Sidewalk_Straight_02",
+      "SM_Env_Road_Median_01",
+      "SM_Env_Path_Junction_01",
+      "SM_Env_Path_Straight_01",
+      "SM_Env_Cloud_01",
+      "SM_Env_Road_Patch_01",
+      "SM_Env_Road_01",
+      "SM_Env_Road_Median_02",
+      "SM_Env_Path_T_01"
+    ],
+    "wall": [
+      "SM_Env_Bridge_Wall_01"
+    ],
+    "physicsasset": [
+      "PHYS_Veh_Car_Medium_01",
+      "PHYS_Veh_Car_Muscle_01",
+      "PHYS_Veh_Car_Police_01",
+      "PHYS_Veh_Car_Sedan_01",
+      "PHYS_Veh_Car_Small_01",
+      "PHYS_Veh_Car_Taxi_01",
+      "PHYS_Veh_Car_Van_01",
+      "PHYS_Veh_Car_Ambo_01",
+      "PHYS_Character_Female_Police",
+      "PHYS_Character_BusinessMan_Suit",
+      "PHYS_Character_Male_Hoodie",
+      "PHYS_Character_Male_Police",
+      "PHYS_Character_Female_Coat",
+      "PHYS_Character_Female_Jacket",
+      "PHYS_Character_BusinessMan_Shirt",
+      "PHYS_Character_BusinessWoman",
+      "PHYS_Character_Male_Jacket"
+    ],
+    "skeleton": [
+      "SKEL_Veh_Car_Medium_01",
+      "SKEL_Veh_Car_Muscle_01",
+      "SKEL_Veh_Car_Police_01",
+      "SKEL_Veh_Car_Sedan_01",
+      "SKEL_Veh_Car_SmalL_01",
+      "SKEL_Veh_Car_Taxi_01",
+      "SKEL_Veh_Car_Van_01",
+      "SKEL_Veh_Car_Ambo_01",
+      "SKEL_Character_City"
+    ],
+    "skeletal": [
+      "SK_Veh_Car_Medium_01",
+      "SK_Veh_Car_Muscle_01",
+      "SK_Veh_Car_Police_01",
+      "SK_Veh_Car_Sedan_01",
+      "SK_Veh_Car_Small_01",
+      "SK_Veh_Car_Taxi_01",
+      "SK_Veh_Car_Van_01",
+      "SK_Veh_Car_Ambo_01",
+      "SK_Character_BusinessWoman",
+      "SK_Character_BusinessMan_Suit",
+      "SK_Character_Female_Coat",
+      "SK_Character_Female_Jacket",
+      "SK_Character_BusinessMan_Shirt",
+      "SK_Character_Male_Jacket",
+      "SK_Character_Male_Hoodie",
+      "SK_Character_Male_Police",
+      "SK_Character_Female_Police"
+    ],
+    "skeletalmesh": [
+      "SK_Veh_Car_Medium_01",
+      "SK_Veh_Car_Muscle_01",
+      "SK_Veh_Car_Police_01",
+      "SK_Veh_Car_Sedan_01",
+      "SK_Veh_Car_Small_01",
+      "SK_Veh_Car_Taxi_01",
+      "SK_Veh_Car_Van_01",
+      "SK_Veh_Car_Ambo_01",
+      "SK_Character_BusinessWoman",
+      "SK_Character_BusinessMan_Suit",
+      "SK_Character_Female_Coat",
+      "SK_Character_Female_Jacket",
+      "SK_Character_BusinessMan_Shirt",
+      "SK_Character_Male_Jacket",
+      "SK_Character_Male_Hoodie",
+      "SK_Character_Male_Police",
+      "SK_Character_Female_Police"
+    ],
+    "character": [
+      "PHYS_Character_Female_Police",
+      "SKEL_Character_City",
+      "PHYS_Character_BusinessMan_Suit",
+      "PHYS_Character_Male_Hoodie",
+      "PHYS_Character_Male_Police",
+      "PHYS_Character_Female_Coat",
+      "PHYS_Character_Female_Jacket",
+      "PHYS_Character_BusinessMan_Shirt",
+      "PHYS_Character_BusinessWoman",
+      "PHYS_Character_Male_Jacket",
+      "SK_Character_BusinessWoman",
+      "SK_Character_BusinessMan_Suit",
+      "SK_Character_Female_Coat",
+      "SK_Character_Female_Jacket",
+      "SK_Character_BusinessMan_Shirt",
+      "SK_Character_Male_Jacket",
+      "SK_Character_Male_Hoodie",
+      "SK_Character_Male_Police",
+      "SK_Character_Female_Police"
+    ]
+  },
+  "assets": [
+    {
+      "name": "SM_Prop_Skylight_01_Glass",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Skylight_01_Glass",
+      "type": "StaticMesh",
+      "tags": [
+        "glass",
+        "lighting",
+        "medium",
+        "prop",
+        "staticmesh",
+        "transparent",
+        "window"
+      ],
+      "dimensions": {
+        "x": 341.03,
+        "y": 149.65,
+        "z": 64.37
+      }
+    },
+    {
+      "name": "SM_Prop_Aircon_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Aircon_01",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 82.29,
+        "y": 65.14,
+        "z": 99.52
+      }
+    },
+    {
+      "name": "SM_Prop_ATM_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_ATM_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh",
+        "utility"
+      ],
+      "dimensions": {
+        "x": 112.78,
+        "y": 51.91,
+        "z": 153.68
+      }
+    },
+    {
+      "name": "SM_Prop_Barrier_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Barrier_01",
+      "type": "StaticMesh",
+      "tags": [
+        "barrier",
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 143.48,
+        "y": 66.4,
+        "z": 98.25
+      }
+    },
+    {
+      "name": "SM_Prop_Billboard_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Billboard_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 442.79,
+        "y": 82.03,
+        "z": 234.51
+      }
+    },
+    {
+      "name": "SM_Prop_Billboard_Pole_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Billboard_Pole_01",
+      "type": "StaticMesh",
+      "tags": [
+        "large",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 60.62,
+        "y": 60.62,
+        "z": 689.74
+      }
+    },
+    {
+      "name": "SM_Prop_Billboard_Roof_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Billboard_Roof_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "roof",
+        "rooftop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 442.79,
+        "y": 161.14,
+        "z": 306.26
+      }
+    },
+    {
+      "name": "SM_Prop_BusStop_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_BusStop_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh",
+        "station"
+      ],
+      "dimensions": {
+        "x": 451.13,
+        "y": 157.09,
+        "z": 307.31
+      }
+    },
+    {
+      "name": "SM_Prop_CarboardBox_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_CarboardBox_01",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "small",
+        "staticmesh",
+        "vehicle"
+      ],
+      "dimensions": {
+        "x": 59.75,
+        "y": 59.75,
+        "z": 50.53
+      }
+    },
+    {
+      "name": "SM_Prop_CarboardBox_03",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_CarboardBox_03",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh",
+        "vehicle"
+      ],
+      "dimensions": {
+        "x": 97.52,
+        "y": 107.12,
+        "z": 77.81
+      }
+    },
+    {
+      "name": "SM_Prop_CarboardBox_04",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_CarboardBox_04",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh",
+        "vehicle"
+      ],
+      "dimensions": {
+        "x": 83.64,
+        "y": 104.93,
+        "z": 70.19
+      }
+    },
+    {
+      "name": "SM_Prop_Cone_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Cone_01",
+      "type": "StaticMesh",
+      "tags": [
+        "barrier",
+        "prop",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 52.51,
+        "y": 52.51,
+        "z": 95.59
+      }
+    },
+    {
+      "name": "SM_Prop_Couch_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Couch_01",
+      "type": "StaticMesh",
+      "tags": [
+        "furniture",
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 182.78,
+        "y": 112.96,
+        "z": 106.02
+      }
+    },
+    {
+      "name": "SM_Prop_HotdogStand_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_HotdogStand_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 296.05,
+        "y": 239.35,
+        "z": 366.2
+      }
+    },
+    {
+      "name": "SM_Prop_Hydrant_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Hydrant_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh",
+        "utility"
+      ],
+      "dimensions": {
+        "x": 55.12,
+        "y": 54.04,
+        "z": 105.33
+      }
+    },
+    {
+      "name": "SM_Prop_LargeSign_Bottle_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_LargeSign_Bottle_01",
+      "type": "StaticMesh",
+      "tags": [
+        "large",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 179.98,
+        "y": 179.98,
+        "z": 581.84
+      }
+    },
+    {
+      "name": "SM_Prop_LargeSign_BowlingBall_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_LargeSign_BowlingBall_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 301.86,
+        "y": 317.4,
+        "z": 317.4
+      }
+    },
+    {
+      "name": "SM_Prop_LargeSign_BowlingPin_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_LargeSign_BowlingPin_01",
+      "type": "StaticMesh",
+      "tags": [
+        "large",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 163.12,
+        "y": 163.12,
+        "z": 515.56
+      }
+    },
+    {
+      "name": "SM_Prop_LargeSign_Burger_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_LargeSign_Burger_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 371.53,
+        "y": 371.68,
+        "z": 217.79
+      }
+    },
+    {
+      "name": "SM_Prop_LargeSign_Coffee_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_LargeSign_Coffee_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 219.4,
+        "y": 162.52,
+        "z": 134.57
+      }
+    },
+    {
+      "name": "SM_Prop_LargeSign_Guitar_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_LargeSign_Guitar_01",
+      "type": "StaticMesh",
+      "tags": [
+        "large",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 209.83,
+        "y": 37.67,
+        "z": 637.84
+      }
+    },
+    {
+      "name": "SM_Prop_LargeSign_Hotdog_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_LargeSign_Hotdog_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 141.1,
+        "y": 392.56,
+        "z": 114.3
+      }
+    },
+    {
+      "name": "SM_Prop_LargeSign_Lollypop_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_LargeSign_Lollypop_01",
+      "type": "StaticMesh",
+      "tags": [
+        "large",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 336.46,
+        "y": 51.18,
+        "z": 636.04
+      }
+    },
+    {
+      "name": "SM_Prop_LargeSign_Milkshake_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_LargeSign_Milkshake_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 223.78,
+        "y": 172.12,
+        "z": 469.85
+      }
+    },
+    {
+      "name": "SM_Prop_LargeSign_Noodles_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_LargeSign_Noodles_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 294.8,
+        "y": 251.52,
+        "z": 360.13
+      }
+    },
+    {
+      "name": "SM_Prop_LargeSign_Pizza_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_LargeSign_Pizza_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 336.82,
+        "y": 295.67,
+        "z": 56.19
+      }
+    },
+    {
+      "name": "SM_Prop_LargeSign_Popcorn_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_LargeSign_Popcorn_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 173.66,
+        "y": 173.66,
+        "z": 279.73
+      }
+    },
+    {
+      "name": "SM_Prop_LargeSign_Taco_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_LargeSign_Taco_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 121.54,
+        "y": 370.09,
+        "z": 222.3
+      }
+    },
+    {
+      "name": "SM_Prop_LightPole_Arm_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_LightPole_Arm_01",
+      "type": "StaticMesh",
+      "tags": [
+        "large",
+        "lighting",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 40.49,
+        "y": 627.89,
+        "z": 92.03
+      }
+    },
+    {
+      "name": "SM_Prop_LightPole_Base_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_LightPole_Base_01",
+      "type": "StaticMesh",
+      "tags": [
+        "large",
+        "lighting",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 34.57,
+        "y": 247.87,
+        "z": 648.3
+      }
+    },
+    {
+      "name": "SM_Prop_LightPole_Base_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_LightPole_Base_02",
+      "type": "StaticMesh",
+      "tags": [
+        "lighting",
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 109.96,
+        "y": 40.83,
+        "z": 494.73
+      }
+    },
+    {
+      "name": "SM_Prop_LightPole_Box_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_LightPole_Box_01",
+      "type": "StaticMesh",
+      "tags": [
+        "lighting",
+        "prop",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 22.8,
+        "y": 38.91,
+        "z": 52.69
+      }
+    },
+    {
+      "name": "SM_Prop_LightPole_CrossButton_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_LightPole_CrossButton_01",
+      "type": "StaticMesh",
+      "tags": [
+        "lighting",
+        "prop",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 16.26,
+        "y": 17.01,
+        "z": 29.89
+      }
+    },
+    {
+      "name": "SM_Prop_LightPole_CrossLights_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_LightPole_CrossLights_01",
+      "type": "StaticMesh",
+      "tags": [
+        "lighting",
+        "prop",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 45.26,
+        "y": 31.46,
+        "z": 39.75
+      }
+    },
+    {
+      "name": "SM_Prop_LightPole_Lights_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_LightPole_Lights_01",
+      "type": "StaticMesh",
+      "tags": [
+        "lighting",
+        "prop",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 52.61,
+        "y": 32.72,
+        "z": 90.49
+      }
+    },
+    {
+      "name": "SM_Prop_LightPole_Lights_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_LightPole_Lights_02",
+      "type": "StaticMesh",
+      "tags": [
+        "lighting",
+        "prop",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 32.72,
+        "y": 41.17,
+        "z": 90.49
+      }
+    },
+    {
+      "name": "SM_Prop_Mailbox_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Mailbox_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh",
+        "utility"
+      ],
+      "dimensions": {
+        "x": 66.56,
+        "y": 58.61,
+        "z": 121.61
+      }
+    },
+    {
+      "name": "SM_Prop_Manhole_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Manhole_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 101.67,
+        "y": 99.51,
+        "z": 5.83
+      }
+    },
+    {
+      "name": "SM_Prop_Manhole_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Manhole_02",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 110.53,
+        "y": 108.19,
+        "z": 4.23
+      }
+    },
+    {
+      "name": "SM_Prop_Newspaper_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Newspaper_02",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 61.27,
+        "y": 47.78,
+        "z": 117.2
+      }
+    },
+    {
+      "name": "SM_Prop_ParkBench_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_ParkBench_01",
+      "type": "StaticMesh",
+      "tags": [
+        "furniture",
+        "medium",
+        "prop",
+        "staticmesh",
+        "utility"
+      ],
+      "dimensions": {
+        "x": 207.95,
+        "y": 62.36,
+        "z": 104.83
+      }
+    },
+    {
+      "name": "SM_Prop_ParkingMeter_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_ParkingMeter_02",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 77.19,
+        "y": 52.58,
+        "z": 186.86
+      }
+    },
+    {
+      "name": "SM_Prop_Phones_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Phones_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh",
+        "utility"
+      ],
+      "dimensions": {
+        "x": 263.37,
+        "y": 104.64,
+        "z": 250.13
+      }
+    },
+    {
+      "name": "SM_Prop_PicnicTable_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_PicnicTable_01",
+      "type": "StaticMesh",
+      "tags": [
+        "furniture",
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 248.31,
+        "y": 168.73,
+        "z": 100.79
+      }
+    },
+    {
+      "name": "SM_Prop_Planter_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Planter_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh",
+        "vegetation"
+      ],
+      "dimensions": {
+        "x": 230.12,
+        "y": 70.07,
+        "z": 81.0
+      }
+    },
+    {
+      "name": "SM_Prop_PlanterWindow_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_PlanterWindow_01",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "small",
+        "staticmesh",
+        "vegetation",
+        "window"
+      ],
+      "dimensions": {
+        "x": 98.77,
+        "y": 36.97,
+        "z": 74.33
+      }
+    },
+    {
+      "name": "SM_Prop_PlanterWindow_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_PlanterWindow_02",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "small",
+        "staticmesh",
+        "vegetation",
+        "window"
+      ],
+      "dimensions": {
+        "x": 86.97,
+        "y": 33.19,
+        "z": 74.33
+      }
+    },
+    {
+      "name": "SM_Prop_PotPlant_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_PotPlant_01",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "small",
+        "staticmesh",
+        "vegetation"
+      ],
+      "dimensions": {
+        "x": 56.53,
+        "y": 57.84,
+        "z": 79.75
+      }
+    },
+    {
+      "name": "SM_Prop_Power_Cables_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Power_Cables_01",
+      "type": "StaticMesh",
+      "tags": [
+        "large",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 1244.56,
+        "y": 149.22,
+        "z": 73.81
+      }
+    },
+    {
+      "name": "SM_Prop_Power_Cables_03",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Power_Cables_03",
+      "type": "StaticMesh",
+      "tags": [
+        "large",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 6.36,
+        "y": 1348.74,
+        "z": 61.15
+      }
+    },
+    {
+      "name": "SM_Prop_PowerBox_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_PowerBox_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 197.22,
+        "y": 83.04,
+        "z": 190.33
+      }
+    },
+    {
+      "name": "SM_Prop_Roof_Aircon_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Roof_Aircon_01",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "roof",
+        "rooftop",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 94.8,
+        "y": 46.75,
+        "z": 59.21
+      }
+    },
+    {
+      "name": "SM_Prop_Roof_Aircon_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Roof_Aircon_02",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "roof",
+        "rooftop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 158.57,
+        "y": 79.82,
+        "z": 107.34
+      }
+    },
+    {
+      "name": "SM_Prop_Roof_Aircon_03",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Roof_Aircon_03",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "roof",
+        "rooftop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 154.61,
+        "y": 100.0,
+        "z": 105.04
+      }
+    },
+    {
+      "name": "SM_Prop_SatDish_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_SatDish_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 120.96,
+        "y": 68.23,
+        "z": 134.44
+      }
+    },
+    {
+      "name": "SM_Prop_SecurityCamera_Arm_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_SecurityCamera_Arm_01",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 27.87,
+        "y": 48.3,
+        "z": 25.9
+      }
+    },
+    {
+      "name": "SM_Prop_SecurityCamera_Head_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_SecurityCamera_Head_01",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 25.55,
+        "y": 62.57,
+        "z": 25.47
+      }
+    },
+    {
+      "name": "SM_Prop_ShopInterior_Table_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_ShopInterior_Table_01",
+      "type": "StaticMesh",
+      "tags": [
+        "furniture",
+        "indoor",
+        "medium",
+        "prop",
+        "shop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 118.32,
+        "y": 117.0,
+        "z": 94.78
+      }
+    },
+    {
+      "name": "SM_Prop_SidewalkPoles_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_SidewalkPoles_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "outdoor",
+        "prop",
+        "road",
+        "sidewalk",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 320.93,
+        "y": 20.93,
+        "z": 112.38
+      }
+    },
+    {
+      "name": "SM_Prop_Sign_Attachment_03",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sign_Attachment_03",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 62.31,
+        "y": 121.74,
+        "z": 57.91
+      }
+    },
+    {
+      "name": "SM_Prop_Sign_BusStop_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sign_BusStop_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh",
+        "station"
+      ],
+      "dimensions": {
+        "x": 56.64,
+        "y": 9.75,
+        "z": 375.23
+      }
+    },
+    {
+      "name": "SM_Prop_Sign_Chinese_Noodles_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sign_Chinese_Noodles_01",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "signage",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 85.32,
+        "y": 17.86,
+        "z": 50.66
+      }
+    },
+    {
+      "name": "SM_Prop_Sign_GiveWay_03",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sign_GiveWay_03",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 95.09,
+        "y": 12.74,
+        "z": 221.73
+      }
+    },
+    {
+      "name": "SM_Prop_Sign_Hospital_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sign_Hospital_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 333.78,
+        "y": 13.58,
+        "z": 65.86
+      }
+    },
+    {
+      "name": "SM_Prop_Sign_Hotel_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sign_Hotel_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 126.73,
+        "y": 30.0,
+        "z": 380.08
+      }
+    },
+    {
+      "name": "SM_Prop_Sign_Parking_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sign_Parking_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 44.28,
+        "y": 11.86,
+        "z": 171.73
+      }
+    },
+    {
+      "name": "SM_Prop_Sign_Pizza_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sign_Pizza_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 221.1,
+        "y": 14.43,
+        "z": 70.38
+      }
+    },
+    {
+      "name": "SM_Prop_Sign_Police_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sign_Police_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh",
+        "vehicle"
+      ],
+      "dimensions": {
+        "x": 194.05,
+        "y": 13.24,
+        "z": 55.08
+      }
+    },
+    {
+      "name": "SM_Prop_Sign_Stop_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sign_Stop_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 76.91,
+        "y": 12.49,
+        "z": 227.12
+      }
+    },
+    {
+      "name": "SM_Prop_Sign_Warning_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sign_Warning_01",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "signage",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 81.27,
+        "y": 5.43,
+        "z": 45.83
+      }
+    },
+    {
+      "name": "SM_Prop_Skip_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Skip_01",
+      "type": "StaticMesh",
+      "tags": [
+        "barrier",
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 242.88,
+        "y": 131.08,
+        "z": 291.64
+      }
+    },
+    {
+      "name": "SM_Prop_Skip_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Skip_02",
+      "type": "StaticMesh",
+      "tags": [
+        "barrier",
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 242.87,
+        "y": 131.87,
+        "z": 184.7
+      }
+    },
+    {
+      "name": "SM_Prop_Skylight_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Skylight_01",
+      "type": "StaticMesh",
+      "tags": [
+        "lighting",
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 386.03,
+        "y": 157.78,
+        "z": 77.87
+      }
+    },
+    {
+      "name": "SM_Prop_Table_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Table_02",
+      "type": "StaticMesh",
+      "tags": [
+        "furniture",
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 119.81,
+        "y": 119.81,
+        "z": 58.84
+      }
+    },
+    {
+      "name": "SM_Prop_TrashBag_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_TrashBag_01",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "small",
+        "staticmesh",
+        "utility"
+      ],
+      "dimensions": {
+        "x": 61.15,
+        "y": 82.91,
+        "z": 90.47
+      }
+    },
+    {
+      "name": "SM_Prop_TrashBag_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_TrashBag_02",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "small",
+        "staticmesh",
+        "utility"
+      ],
+      "dimensions": {
+        "x": 79.32,
+        "y": 80.82,
+        "z": 97.96
+      }
+    },
+    {
+      "name": "SM_Prop_TrashBag_03",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_TrashBag_03",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "small",
+        "staticmesh",
+        "utility"
+      ],
+      "dimensions": {
+        "x": 70.94,
+        "y": 85.06,
+        "z": 76.64
+      }
+    },
+    {
+      "name": "SM_Prop_Trashbin_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Trashbin_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh",
+        "utility"
+      ],
+      "dimensions": {
+        "x": 64.7,
+        "y": 64.7,
+        "z": 117.84
+      }
+    },
+    {
+      "name": "SM_Prop_TrashCan_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_TrashCan_01",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "small",
+        "staticmesh",
+        "utility"
+      ],
+      "dimensions": {
+        "x": 73.15,
+        "y": 73.15,
+        "z": 86.74
+      }
+    },
+    {
+      "name": "SM_Prop_TrashCan_Lid_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_TrashCan_Lid_01",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "small",
+        "staticmesh",
+        "utility"
+      ],
+      "dimensions": {
+        "x": 76.82,
+        "y": 76.02,
+        "z": 20.23
+      }
+    },
+    {
+      "name": "SM_Prop_Vents_Corner_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Vents_Corner_01",
+      "type": "StaticMesh",
+      "tags": [
+        "corner",
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 293.41,
+        "y": 293.4,
+        "z": 80.35
+      }
+    },
+    {
+      "name": "SM_Prop_Vents_Corner_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Vents_Corner_02",
+      "type": "StaticMesh",
+      "tags": [
+        "corner",
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 293.41,
+        "y": 293.4,
+        "z": 80.35
+      }
+    },
+    {
+      "name": "SM_Prop_Vents_End_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Vents_End_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 92.04,
+        "y": 108.77,
+        "z": 80.35
+      }
+    },
+    {
+      "name": "SM_Prop_Vents_Exhaust_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Vents_Exhaust_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 86.81,
+        "y": 272.66,
+        "z": 163.03
+      }
+    },
+    {
+      "name": "SM_Prop_Vents_Straight_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Vents_Straight_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh",
+        "straight"
+      ],
+      "dimensions": {
+        "x": 86.81,
+        "y": 250.0,
+        "z": 80.35
+      }
+    },
+    {
+      "name": "SM_Prop_Vents_Transition_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Vents_Transition_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 175.34,
+        "y": 250.0,
+        "z": 80.35
+      }
+    },
+    {
+      "name": "SM_Prop_Washingline_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Washingline_01",
+      "type": "StaticMesh",
+      "tags": [
+        "large",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 520.5,
+        "y": 15.58,
+        "z": 116.83
+      }
+    },
+    {
+      "name": "SM_Prop_Washingline_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Washingline_02",
+      "type": "StaticMesh",
+      "tags": [
+        "large",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 520.5,
+        "y": 18.81,
+        "z": 138.43
+      }
+    },
+    {
+      "name": "SM_Prop_Washingline_03",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Washingline_03",
+      "type": "StaticMesh",
+      "tags": [
+        "large",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 520.5,
+        "y": 19.28,
+        "z": 129.5
+      }
+    },
+    {
+      "name": "SM_Prop_Billboard_Sign_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Billboard_Sign_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 419.27,
+        "y": 11.81,
+        "z": 202.77
+      }
+    },
+    {
+      "name": "SM_Prop_Billboard_Sign_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Billboard_Sign_02",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 419.27,
+        "y": 11.81,
+        "z": 202.77
+      }
+    },
+    {
+      "name": "SM_Prop_Billboard_Sign_03",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Billboard_Sign_03",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 419.27,
+        "y": 11.81,
+        "z": 202.77
+      }
+    },
+    {
+      "name": "SM_Prop_Billboard_Sign_04",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Billboard_Sign_04",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 419.27,
+        "y": 11.81,
+        "z": 202.77
+      }
+    },
+    {
+      "name": "SM_Prop_Billboard_Sign_05",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Billboard_Sign_05",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 419.27,
+        "y": 11.81,
+        "z": 202.77
+      }
+    },
+    {
+      "name": "SM_Prop_Billboard_Sign_06",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Billboard_Sign_06",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 419.27,
+        "y": 11.81,
+        "z": 202.77
+      }
+    },
+    {
+      "name": "SM_Prop_Billboard_Sign_07",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Billboard_Sign_07",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 419.27,
+        "y": 11.81,
+        "z": 202.77
+      }
+    },
+    {
+      "name": "SM_Prop_Sign_FireDepartment_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sign_FireDepartment_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 420.27,
+        "y": 9.2,
+        "z": 44.96
+      }
+    },
+    {
+      "name": "SM_Prop_Sign_Street_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sign_Street_02",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "outdoor",
+        "prop",
+        "road",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 127.96,
+        "y": 36.62,
+        "z": 2.34
+      }
+    },
+    {
+      "name": "SM_Prop_Pallet_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Pallet_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 226.18,
+        "y": 205.92,
+        "z": 38.93
+      }
+    },
+    {
+      "name": "SM_Prop_Sign_GiveWay_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sign_GiveWay_02",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 86.46,
+        "y": 12.74,
+        "z": 218.12
+      }
+    },
+    {
+      "name": "SM_Prop_ShopInterior_Shelf_04",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_ShopInterior_Shelf_04",
+      "type": "StaticMesh",
+      "tags": [
+        "indoor",
+        "medium",
+        "prop",
+        "shop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 121.89,
+        "y": 41.72,
+        "z": 66.67
+      }
+    },
+    {
+      "name": "SM_Prop_Sidewalk_Panel_05",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sidewalk_Panel_05",
+      "type": "StaticMesh",
+      "tags": [
+        "outdoor",
+        "prop",
+        "road",
+        "sidewalk",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 74.45,
+        "y": 74.45,
+        "z": 5.81
+      }
+    },
+    {
+      "name": "SM_Prop_Sign_Arrow_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sign_Arrow_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 92.71,
+        "y": 8.23,
+        "z": 227.51
+      }
+    },
+    {
+      "name": "SM_Prop_Paper_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Paper_02",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 30.05,
+        "y": 45.87,
+        "z": 0.0
+      }
+    },
+    {
+      "name": "SM_Prop_LargeSign_Icecream_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_LargeSign_Icecream_01",
+      "type": "StaticMesh",
+      "tags": [
+        "large",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 192.96,
+        "y": 192.96,
+        "z": 503.96
+      }
+    },
+    {
+      "name": "SM_Prop_Poster_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Poster_02",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "signage",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 65.51,
+        "y": 3.78,
+        "z": 95.62
+      }
+    },
+    {
+      "name": "SM_Prop_Sign_Attachment_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sign_Attachment_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 250.62,
+        "y": 32.67,
+        "z": 86.18
+      }
+    },
+    {
+      "name": "SM_Prop_Cone_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Cone_02",
+      "type": "StaticMesh",
+      "tags": [
+        "barrier",
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 96.98,
+        "y": 92.24,
+        "z": 102.82
+      }
+    },
+    {
+      "name": "SM_Prop_TrafficLight_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_TrafficLight_02",
+      "type": "StaticMesh",
+      "tags": [
+        "lighting",
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 32.72,
+        "y": 36.74,
+        "z": 107.92
+      }
+    },
+    {
+      "name": "SM_Prop_SmartPhone_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_SmartPhone_01",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "small",
+        "staticmesh",
+        "utility"
+      ],
+      "dimensions": {
+        "x": 13.61,
+        "y": 26.39,
+        "z": 2.69
+      }
+    },
+    {
+      "name": "SM_Prop_Pipe_Part_T_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Pipe_Part_T_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 109.94,
+        "y": 41.36,
+        "z": 75.04
+      }
+    },
+    {
+      "name": "SM_Prop_Sign_Entrance_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sign_Entrance_01",
+      "type": "StaticMesh",
+      "tags": [
+        "door",
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 100.0,
+        "y": 6.3,
+        "z": 43.61
+      }
+    },
+    {
+      "name": "SM_Prop_SidewalkPoles_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_SidewalkPoles_02",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "outdoor",
+        "prop",
+        "road",
+        "sidewalk",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 20.93,
+        "y": 20.93,
+        "z": 112.38
+      }
+    },
+    {
+      "name": "SM_Prop_Door_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Door_02",
+      "type": "StaticMesh",
+      "tags": [
+        "door",
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 154.42,
+        "y": 46.11,
+        "z": 261.85
+      }
+    },
+    {
+      "name": "SM_Prop_Pipe_Present_03",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Pipe_Present_03",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 282.82,
+        "y": 49.84,
+        "z": 424.27
+      }
+    },
+    {
+      "name": "SM_Prop_Pipe_Small_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Pipe_Small_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 15.1,
+        "y": 39.47,
+        "z": 400.04
+      }
+    },
+    {
+      "name": "SM_Prop_ParkingMeter_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_ParkingMeter_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 22.54,
+        "y": 12.84,
+        "z": 145.45
+      }
+    },
+    {
+      "name": "SM_Prop_Light_Attachment_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Light_Attachment_01",
+      "type": "StaticMesh",
+      "tags": [
+        "lighting",
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 20.28,
+        "y": 265.83,
+        "z": 35.76
+      }
+    },
+    {
+      "name": "SM_Prop_Sidewalk_Panel_03",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sidewalk_Panel_03",
+      "type": "StaticMesh",
+      "tags": [
+        "outdoor",
+        "prop",
+        "road",
+        "sidewalk",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 51.52,
+        "y": 51.82,
+        "z": 5.81
+      }
+    },
+    {
+      "name": "SM_Prop_ShopInterior_Shelf_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_ShopInterior_Shelf_02",
+      "type": "StaticMesh",
+      "tags": [
+        "indoor",
+        "medium",
+        "prop",
+        "shop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 121.89,
+        "y": 26.51,
+        "z": 143.34
+      }
+    },
+    {
+      "name": "SM_Prop_Window_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Window_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh",
+        "window"
+      ],
+      "dimensions": {
+        "x": 130.33,
+        "y": 36.96,
+        "z": 231.27
+      }
+    },
+    {
+      "name": "SM_Prop_Sign_Cafe_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sign_Cafe_01",
+      "type": "StaticMesh",
+      "tags": [
+        "indoor",
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 134.73,
+        "y": 10.99,
+        "z": 55.32
+      }
+    },
+    {
+      "name": "SM_Prop_Paper_04",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Paper_04",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 32.21,
+        "y": 46.37,
+        "z": 0.0
+      }
+    },
+    {
+      "name": "SM_Prop_ShopInterior_Display_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_ShopInterior_Display_01",
+      "type": "StaticMesh",
+      "tags": [
+        "indoor",
+        "medium",
+        "prop",
+        "shop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 63.82,
+        "y": 63.82,
+        "z": 117.95
+      }
+    },
+    {
+      "name": "SM_Prop_ShopInterior_Desk_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_ShopInterior_Desk_01",
+      "type": "StaticMesh",
+      "tags": [
+        "furniture",
+        "indoor",
+        "medium",
+        "prop",
+        "shop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 160.77,
+        "y": 50.01,
+        "z": 107.99
+      }
+    },
+    {
+      "name": "SM_Prop_Sign_XXX_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sign_XXX_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 214.87,
+        "y": 20.91,
+        "z": 94.55
+      }
+    },
+    {
+      "name": "SM_Prop_Soda_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Soda_02",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 15.24,
+        "y": 13.2,
+        "z": 22.98
+      }
+    },
+    {
+      "name": "SM_Prop_Pipe_Part_Connect_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Pipe_Part_Connect_01",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 20.0,
+        "y": 41.36,
+        "z": 41.36
+      }
+    },
+    {
+      "name": "SM_Prop_Police_Baton_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Police_Baton_01",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "small",
+        "staticmesh",
+        "vehicle"
+      ],
+      "dimensions": {
+        "x": 4.16,
+        "y": 17.52,
+        "z": 60.53
+      }
+    },
+    {
+      "name": "SM_Prop_Buger_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Buger_01",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 33.16,
+        "y": 28.71,
+        "z": 20.21
+      }
+    },
+    {
+      "name": "SM_Prop_Sidewalk_Panel_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sidewalk_Panel_01",
+      "type": "StaticMesh",
+      "tags": [
+        "outdoor",
+        "prop",
+        "road",
+        "sidewalk",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 44.43,
+        "y": 43.78,
+        "z": 5.99
+      }
+    },
+    {
+      "name": "SM_Prop_LargeSign_Donut_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_LargeSign_Donut_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 381.79,
+        "y": 381.79,
+        "z": 135.45
+      }
+    },
+    {
+      "name": "SM_Prop_Sign_Bar_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sign_Bar_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 132.65,
+        "y": 13.81,
+        "z": 67.33
+      }
+    },
+    {
+      "name": "SM_Prop_Sign_Pub_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sign_Pub_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 113.03,
+        "y": 11.23,
+        "z": 54.74
+      }
+    },
+    {
+      "name": "SM_Prop_Pipe_Present_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Pipe_Present_01",
+      "type": "StaticMesh",
+      "tags": [
+        "large",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 445.9,
+        "y": 49.84,
+        "z": 704.57
+      }
+    },
+    {
+      "name": "SM_Prop_Poster_Frame_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Poster_Frame_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 83.69,
+        "y": 20.04,
+        "z": 118.99
+      }
+    },
+    {
+      "name": "SM_Prop_SecurityCamera_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_SecurityCamera_01",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 40.54,
+        "y": 64.07,
+        "z": 51.71
+      }
+    },
+    {
+      "name": "SM_Prop_Trashbin_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Trashbin_02",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh",
+        "utility"
+      ],
+      "dimensions": {
+        "x": 72.09,
+        "y": 58.23,
+        "z": 159.46
+      }
+    },
+    {
+      "name": "SM_Prop_Deckchair_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Deckchair_01",
+      "type": "StaticMesh",
+      "tags": [
+        "furniture",
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 85.58,
+        "y": 222.18,
+        "z": 102.64
+      }
+    },
+    {
+      "name": "SM_Prop_Vents_Wide_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Vents_Wide_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 175.34,
+        "y": 250.0,
+        "z": 80.35
+      }
+    },
+    {
+      "name": "SM_Prop_Poster_03",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Poster_03",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "signage",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 65.57,
+        "y": 3.78,
+        "z": 95.62
+      }
+    },
+    {
+      "name": "SM_Prop_TrafficLight_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_TrafficLight_01",
+      "type": "StaticMesh",
+      "tags": [
+        "lighting",
+        "prop",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 32.72,
+        "y": 30.31,
+        "z": 90.49
+      }
+    },
+    {
+      "name": "SM_Prop_LargeSign_Soda_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_LargeSign_Soda_01",
+      "type": "StaticMesh",
+      "tags": [
+        "large",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 191.49,
+        "y": 191.49,
+        "z": 559.5
+      }
+    },
+    {
+      "name": "SM_Prop_Sidewalk_Panel_04",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sidewalk_Panel_04",
+      "type": "StaticMesh",
+      "tags": [
+        "outdoor",
+        "prop",
+        "road",
+        "sidewalk",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 74.45,
+        "y": 74.45,
+        "z": 5.81
+      }
+    },
+    {
+      "name": "SM_Prop_Sign_DeliPizza_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sign_DeliPizza_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 30.06,
+        "y": 13.95,
+        "z": 155.09
+      }
+    },
+    {
+      "name": "SM_Prop_Washingline_04",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Washingline_04",
+      "type": "StaticMesh",
+      "tags": [
+        "large",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 520.5,
+        "y": 2.75,
+        "z": 36.92
+      }
+    },
+    {
+      "name": "SM_Prop_Paper_03",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Paper_03",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 30.05,
+        "y": 45.87,
+        "z": 0.0
+      }
+    },
+    {
+      "name": "SM_Prop_Door_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Door_01",
+      "type": "StaticMesh",
+      "tags": [
+        "door",
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 142.63,
+        "y": 49.59,
+        "z": 261.85
+      }
+    },
+    {
+      "name": "SM_Prop_Paper_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Paper_01",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 30.05,
+        "y": 45.87,
+        "z": 0.0
+      }
+    },
+    {
+      "name": "SM_Prop_Sign_GiveWay_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sign_GiveWay_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 86.46,
+        "y": 12.74,
+        "z": 218.12
+      }
+    },
+    {
+      "name": "SM_Prop_Sign_Street_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sign_Street_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "outdoor",
+        "prop",
+        "road",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 127.96,
+        "y": 36.62,
+        "z": 2.34
+      }
+    },
+    {
+      "name": "SM_Prop_BusStop_01_Glass",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_BusStop_01_Glass",
+      "type": "StaticMesh",
+      "tags": [
+        "glass",
+        "medium",
+        "prop",
+        "staticmesh",
+        "station",
+        "transparent",
+        "window"
+      ],
+      "dimensions": {
+        "x": 411.67,
+        "y": 3.65,
+        "z": 203.4
+      }
+    },
+    {
+      "name": "SM_Prop_Planter_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Planter_02",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh",
+        "vegetation"
+      ],
+      "dimensions": {
+        "x": 151.13,
+        "y": 46.3,
+        "z": 78.19
+      }
+    },
+    {
+      "name": "SM_Prop_TrafficLight_03",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_TrafficLight_03",
+      "type": "StaticMesh",
+      "tags": [
+        "lighting",
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 49.64,
+        "y": 31.79,
+        "z": 111.01
+      }
+    },
+    {
+      "name": "SM_Prop_Poster_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Poster_01",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "signage",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 65.07,
+        "y": 3.78,
+        "z": 95.62
+      }
+    },
+    {
+      "name": "SM_Prop_Sign_Attachment_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sign_Attachment_02",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "signage",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 21.5,
+        "y": 34.22,
+        "z": 66.46
+      }
+    },
+    {
+      "name": "SM_Prop_Pipe_Part_Straight_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Pipe_Part_Straight_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh",
+        "straight"
+      ],
+      "dimensions": {
+        "x": 100.0,
+        "y": 31.05,
+        "z": 31.05
+      }
+    },
+    {
+      "name": "SM_Prop_Soda_03",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Soda_03",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 23.11,
+        "y": 24.57,
+        "z": 15.32
+      }
+    },
+    {
+      "name": "SM_Prop_ShopInterior_Cafe_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_ShopInterior_Cafe_01",
+      "type": "StaticMesh",
+      "tags": [
+        "indoor",
+        "large",
+        "prop",
+        "shop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 95.98,
+        "z": 157.69
+      }
+    },
+    {
+      "name": "SM_Prop_LargeSign_Beer_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_LargeSign_Beer_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "signage",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 200.46,
+        "y": 201.92,
+        "z": 333.34
+      }
+    },
+    {
+      "name": "SM_Prop_Water_Tower_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Water_Tower_01",
+      "type": "StaticMesh",
+      "tags": [
+        "large",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 241.96,
+        "y": 241.94,
+        "z": 550.89
+      }
+    },
+    {
+      "name": "SM_Prop_ShopInterior_Shelf_03",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_ShopInterior_Shelf_03",
+      "type": "StaticMesh",
+      "tags": [
+        "indoor",
+        "medium",
+        "prop",
+        "shop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 121.89,
+        "y": 26.51,
+        "z": 78.42
+      }
+    },
+    {
+      "name": "SM_Prop_PotPlant_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_PotPlant_02",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh",
+        "vegetation"
+      ],
+      "dimensions": {
+        "x": 69.37,
+        "y": 63.92,
+        "z": 155.54
+      }
+    },
+    {
+      "name": "SM_Prop_Sidewalk_Panel_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sidewalk_Panel_02",
+      "type": "StaticMesh",
+      "tags": [
+        "outdoor",
+        "prop",
+        "road",
+        "sidewalk",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 44.26,
+        "y": 46.2,
+        "z": 5.65
+      }
+    },
+    {
+      "name": "SM_Prop_Paper_05",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Paper_05",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 34.79,
+        "y": 31.47,
+        "z": 13.13
+      }
+    },
+    {
+      "name": "SM_Prop_CarboardBox_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_CarboardBox_02",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "small",
+        "staticmesh",
+        "vehicle"
+      ],
+      "dimensions": {
+        "x": 62.85,
+        "y": 59.75,
+        "z": 46.26
+      }
+    },
+    {
+      "name": "SM_Prop_Power_Cables_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Power_Cables_02",
+      "type": "StaticMesh",
+      "tags": [
+        "large",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 636.48,
+        "y": 149.22,
+        "z": 40.38
+      }
+    },
+    {
+      "name": "SM_Prop_Pipe_Present_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Pipe_Present_02",
+      "type": "StaticMesh",
+      "tags": [
+        "large",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 407.36,
+        "y": 317.09,
+        "z": 691.08
+      }
+    },
+    {
+      "name": "SM_Prop_Pipe_Small_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Pipe_Small_02",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 134.25,
+        "y": 39.47,
+        "z": 359.62
+      }
+    },
+    {
+      "name": "SM_Prop_Umbrella_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Umbrella_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "prop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 159.67,
+        "y": 159.67,
+        "z": 134.89
+      }
+    },
+    {
+      "name": "SM_Prop_Pipe_Part_Corner_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Pipe_Part_Corner_01",
+      "type": "StaticMesh",
+      "tags": [
+        "corner",
+        "prop",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 44.68,
+        "y": 44.68,
+        "z": 31.05
+      }
+    },
+    {
+      "name": "SM_Prop_Soda_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Soda_01",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 21.51,
+        "y": 20.12,
+        "z": 45.0
+      }
+    },
+    {
+      "name": "SM_Prop_ShopInterior_Chair_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_ShopInterior_Chair_01",
+      "type": "StaticMesh",
+      "tags": [
+        "furniture",
+        "indoor",
+        "medium",
+        "prop",
+        "shop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 49.33,
+        "y": 58.66,
+        "z": 104.75
+      }
+    },
+    {
+      "name": "SM_Prop_ShopInterior_Desk_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_ShopInterior_Desk_02",
+      "type": "StaticMesh",
+      "tags": [
+        "furniture",
+        "indoor",
+        "medium",
+        "prop",
+        "shop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 249.48,
+        "y": 127.85,
+        "z": 124.72
+      }
+    },
+    {
+      "name": "SM_Prop_ShopInterior_Display_02",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_ShopInterior_Display_02",
+      "type": "StaticMesh",
+      "tags": [
+        "indoor",
+        "medium",
+        "prop",
+        "shop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 63.82,
+        "y": 63.82,
+        "z": 125.71
+      }
+    },
+    {
+      "name": "SM_Prop_Sign_Barber_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Sign_Barber_01",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "signage",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 31.61,
+        "y": 47.44,
+        "z": 94.81
+      }
+    },
+    {
+      "name": "SM_Prop_ShopInterior_Shelf_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_ShopInterior_Shelf_01",
+      "type": "StaticMesh",
+      "tags": [
+        "indoor",
+        "medium",
+        "prop",
+        "shop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 152.31,
+        "y": 87.82,
+        "z": 192.61
+      }
+    },
+    {
+      "name": "SM_Prop_Newspaper_01",
+      "path": "/Game/PolygonCity/Meshes/Props/SM_Prop_Newspaper_01",
+      "type": "StaticMesh",
+      "tags": [
+        "prop",
+        "small",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 45.66,
+        "y": 38.87,
+        "z": 5.36
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeOctagon_Base_01_Glass",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeOctagon_Base_01_Glass",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "glass",
+        "large",
+        "office",
+        "staticmesh",
+        "transparent",
+        "window"
+      ],
+      "dimensions": {
+        "x": 1953.94,
+        "y": 1953.94,
+        "z": 271.46
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeRound_Base_01_Glass",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeRound_Base_01_Glass",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "glass",
+        "office",
+        "staticmesh",
+        "transparent",
+        "window",
+        "xlarge"
+      ],
+      "dimensions": {
+        "x": 2055.14,
+        "y": 2056.48,
+        "z": 437.8
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeSquare_Base_01_Glass",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeSquare_Base_01_Glass",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "glass",
+        "large",
+        "office",
+        "staticmesh",
+        "transparent",
+        "window"
+      ],
+      "dimensions": {
+        "x": 1499.14,
+        "y": 1499.14,
+        "z": 299.68
+      }
+    },
+    {
+      "name": "SM_Bld_Shop_01_Glass",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Shop_01_Glass",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "glass",
+        "indoor",
+        "medium",
+        "shop",
+        "staticmesh",
+        "transparent",
+        "window"
+      ],
+      "dimensions": {
+        "x": 489.08,
+        "y": 32.27,
+        "z": 186.25
+      }
+    },
+    {
+      "name": "SM_Bld_Shop_02_Glass",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Shop_02_Glass",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "glass",
+        "indoor",
+        "medium",
+        "shop",
+        "staticmesh",
+        "transparent",
+        "window"
+      ],
+      "dimensions": {
+        "x": 431.06,
+        "y": 0.0,
+        "z": 251.25
+      }
+    },
+    {
+      "name": "SM_Bld_Shop_03_Glass",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Shop_03_Glass",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "glass",
+        "indoor",
+        "large",
+        "shop",
+        "staticmesh",
+        "transparent",
+        "window"
+      ],
+      "dimensions": {
+        "x": 873.83,
+        "y": 29.32,
+        "z": 221.15
+      }
+    },
+    {
+      "name": "SM_Bld_Shop_04_Glass",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Shop_04_Glass",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "glass",
+        "indoor",
+        "medium",
+        "shop",
+        "staticmesh",
+        "transparent",
+        "window"
+      ],
+      "dimensions": {
+        "x": 476.53,
+        "y": 70.54,
+        "z": 244.15
+      }
+    },
+    {
+      "name": "SM_Bld_Shop_05_Glass",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Shop_05_Glass",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "glass",
+        "indoor",
+        "medium",
+        "shop",
+        "staticmesh",
+        "transparent",
+        "window"
+      ],
+      "dimensions": {
+        "x": 481.71,
+        "y": 5.4,
+        "z": 201.73
+      }
+    },
+    {
+      "name": "SM_Bld_Shop_Corner_01_Glass",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Shop_Corner_01_Glass",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "corner",
+        "glass",
+        "indoor",
+        "medium",
+        "shop",
+        "staticmesh",
+        "transparent",
+        "window"
+      ],
+      "dimensions": {
+        "x": 480.87,
+        "y": 478.71,
+        "z": 169.76
+      }
+    },
+    {
+      "name": "SM_Bld_Shop_Corner_02_Glass",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Shop_Corner_02_Glass",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "corner",
+        "glass",
+        "indoor",
+        "medium",
+        "shop",
+        "staticmesh",
+        "transparent",
+        "window"
+      ],
+      "dimensions": {
+        "x": 472.86,
+        "y": 472.86,
+        "z": 218.9
+      }
+    },
+    {
+      "name": "SM_Bld_Apartment_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Apartment_01",
+      "type": "StaticMesh",
+      "tags": [
+        "apartment",
+        "building",
+        "large",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 519.56,
+        "z": 300.0
+      }
+    },
+    {
+      "name": "SM_Bld_Apartment_02",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Apartment_02",
+      "type": "StaticMesh",
+      "tags": [
+        "apartment",
+        "building",
+        "large",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 517.0,
+        "y": 521.4,
+        "z": 300.0
+      }
+    },
+    {
+      "name": "SM_Bld_Apartment_03",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Apartment_03",
+      "type": "StaticMesh",
+      "tags": [
+        "apartment",
+        "building",
+        "large",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 528.08,
+        "y": 549.73,
+        "z": 300.0
+      }
+    },
+    {
+      "name": "SM_Bld_Apartment_Corner_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Apartment_Corner_01",
+      "type": "StaticMesh",
+      "tags": [
+        "apartment",
+        "building",
+        "corner",
+        "large",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 519.56,
+        "y": 519.56,
+        "z": 300.0
+      }
+    },
+    {
+      "name": "SM_Bld_Apartment_Corner_02",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Apartment_Corner_02",
+      "type": "StaticMesh",
+      "tags": [
+        "apartment",
+        "building",
+        "corner",
+        "large",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 521.4,
+        "y": 521.4,
+        "z": 300.0
+      }
+    },
+    {
+      "name": "SM_Bld_Apartment_Corner_03",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Apartment_Corner_03",
+      "type": "StaticMesh",
+      "tags": [
+        "apartment",
+        "building",
+        "corner",
+        "large",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 549.15,
+        "y": 549.73,
+        "z": 300.0
+      }
+    },
+    {
+      "name": "SM_Bld_Apartment_Door_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Apartment_Door_01",
+      "type": "StaticMesh",
+      "tags": [
+        "apartment",
+        "building",
+        "door",
+        "large",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 509.63,
+        "y": 557.68,
+        "z": 300.0
+      }
+    },
+    {
+      "name": "SM_Bld_Apartment_Door_02",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Apartment_Door_02",
+      "type": "StaticMesh",
+      "tags": [
+        "apartment",
+        "building",
+        "door",
+        "large",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 511.44,
+        "y": 511.53,
+        "z": 300.0
+      }
+    },
+    {
+      "name": "SM_Bld_Apartment_Door_Corner_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Apartment_Door_Corner_01",
+      "type": "StaticMesh",
+      "tags": [
+        "apartment",
+        "building",
+        "corner",
+        "door",
+        "large",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 557.73,
+        "y": 557.71,
+        "z": 300.0
+      }
+    },
+    {
+      "name": "SM_Bld_Apartment_Door_Corner_02",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Apartment_Door_Corner_02",
+      "type": "StaticMesh",
+      "tags": [
+        "apartment",
+        "building",
+        "corner",
+        "door",
+        "large",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 511.53,
+        "y": 511.53,
+        "z": 300.0
+      }
+    },
+    {
+      "name": "SM_Bld_Apartment_Roof_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Apartment_Roof_01",
+      "type": "StaticMesh",
+      "tags": [
+        "apartment",
+        "building",
+        "large",
+        "roof",
+        "rooftop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 530.97,
+        "y": 591.75,
+        "z": 49.99
+      }
+    },
+    {
+      "name": "SM_Bld_Apartment_Roof_02",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Apartment_Roof_02",
+      "type": "StaticMesh",
+      "tags": [
+        "apartment",
+        "building",
+        "large",
+        "roof",
+        "rooftop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 525.22,
+        "y": 548.81,
+        "z": 74.35
+      }
+    },
+    {
+      "name": "SM_Bld_Apartment_Roof_03",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Apartment_Roof_03",
+      "type": "StaticMesh",
+      "tags": [
+        "apartment",
+        "building",
+        "large",
+        "roof",
+        "rooftop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 530.97,
+        "y": 562.4,
+        "z": 74.35
+      }
+    },
+    {
+      "name": "SM_Bld_Apartment_Roof_Corner_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Apartment_Roof_Corner_01",
+      "type": "StaticMesh",
+      "tags": [
+        "apartment",
+        "building",
+        "corner",
+        "large",
+        "roof",
+        "rooftop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 590.42,
+        "y": 591.75,
+        "z": 49.99
+      }
+    },
+    {
+      "name": "SM_Bld_Apartment_Roof_Corner_02",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Apartment_Roof_Corner_02",
+      "type": "StaticMesh",
+      "tags": [
+        "apartment",
+        "building",
+        "corner",
+        "large",
+        "roof",
+        "rooftop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 561.06,
+        "y": 562.4,
+        "z": 74.35
+      }
+    },
+    {
+      "name": "SM_Bld_Apartment_Roof_Corner_03",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Apartment_Roof_Corner_03",
+      "type": "StaticMesh",
+      "tags": [
+        "apartment",
+        "building",
+        "corner",
+        "large",
+        "roof",
+        "rooftop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 546.21,
+        "y": 548.81,
+        "z": 74.35
+      }
+    },
+    {
+      "name": "SM_Bld_Apartment_Stack_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Apartment_Stack_01",
+      "type": "StaticMesh",
+      "tags": [
+        "apartment",
+        "building",
+        "large",
+        "stackable",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 519.56,
+        "z": 900.0
+      }
+    },
+    {
+      "name": "SM_Bld_Apartment_Stack_02",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Apartment_Stack_02",
+      "type": "StaticMesh",
+      "tags": [
+        "apartment",
+        "building",
+        "large",
+        "stackable",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 517.0,
+        "y": 521.4,
+        "z": 900.0
+      }
+    },
+    {
+      "name": "SM_Bld_Apartment_Stack_03",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Apartment_Stack_03",
+      "type": "StaticMesh",
+      "tags": [
+        "apartment",
+        "building",
+        "large",
+        "stackable",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 528.08,
+        "y": 549.73,
+        "z": 900.0
+      }
+    },
+    {
+      "name": "SM_Bld_Apartment_Stairs_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Apartment_Stairs_01",
+      "type": "StaticMesh",
+      "tags": [
+        "apartment",
+        "building",
+        "large",
+        "stairs",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 528.08,
+        "y": 1030.96,
+        "z": 405.16
+      }
+    },
+    {
+      "name": "SM_Bld_Apartment_Stairs_02",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Apartment_Stairs_02",
+      "type": "StaticMesh",
+      "tags": [
+        "apartment",
+        "building",
+        "large",
+        "stairs",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 528.08,
+        "y": 1018.28,
+        "z": 382.36
+      }
+    },
+    {
+      "name": "SM_Bld_Apartment_Stairs_03",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Apartment_Stairs_03",
+      "type": "StaticMesh",
+      "tags": [
+        "apartment",
+        "building",
+        "large",
+        "stairs",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 552.91,
+        "z": 238.68
+      }
+    },
+    {
+      "name": "SM_Bld_Apartment_Stairs_Corner_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Apartment_Stairs_Corner_01",
+      "type": "StaticMesh",
+      "tags": [
+        "apartment",
+        "building",
+        "corner",
+        "large",
+        "stairs",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 1014.04,
+        "y": 1026.31,
+        "z": 382.36
+      }
+    },
+    {
+      "name": "SM_Bld_Apartment_Stairs_Planter_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Apartment_Stairs_Planter_01",
+      "type": "StaticMesh",
+      "tags": [
+        "apartment",
+        "building",
+        "medium",
+        "stairs",
+        "staticmesh",
+        "vegetation"
+      ],
+      "dimensions": {
+        "x": 228.4,
+        "y": 450.0,
+        "z": 324.9
+      }
+    },
+    {
+      "name": "SM_Bld_Apartment_Stairs_Planter_02",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Apartment_Stairs_Planter_02",
+      "type": "StaticMesh",
+      "tags": [
+        "apartment",
+        "building",
+        "medium",
+        "stairs",
+        "staticmesh",
+        "vegetation"
+      ],
+      "dimensions": {
+        "x": 228.4,
+        "y": 232.71,
+        "z": 191.21
+      }
+    },
+    {
+      "name": "SM_Bld_CityHall_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_CityHall_01",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "cityhall",
+        "staticmesh",
+        "xlarge"
+      ],
+      "dimensions": {
+        "x": 2008.58,
+        "y": 1763.41,
+        "z": 874.53
+      }
+    },
+    {
+      "name": "SM_Bld_FireEscape_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_FireEscape_01",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "medium",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 325.1,
+        "y": 164.35,
+        "z": 149.2
+      }
+    },
+    {
+      "name": "SM_Bld_FireEscape_02",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_FireEscape_02",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "medium",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 325.1,
+        "y": 164.35,
+        "z": 360.89
+      }
+    },
+    {
+      "name": "SM_Bld_FireEscape_03",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_FireEscape_03",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "medium",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 425.23,
+        "y": 175.97,
+        "z": 380.23
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeOctagon_Base_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeOctagon_Base_01",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "office",
+        "staticmesh",
+        "xlarge"
+      ],
+      "dimensions": {
+        "x": 2078.1,
+        "y": 2078.1,
+        "z": 389.58
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeOctagon_Floor_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeOctagon_Floor_01",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "floor",
+        "office",
+        "stackable",
+        "staticmesh",
+        "xlarge"
+      ],
+      "dimensions": {
+        "x": 2046.48,
+        "y": 2046.48,
+        "z": 300.0
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeOctagon_Roof_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeOctagon_Roof_01",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "office",
+        "roof",
+        "rooftop",
+        "staticmesh",
+        "xlarge"
+      ],
+      "dimensions": {
+        "x": 2046.48,
+        "y": 2046.48,
+        "z": 538.15
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeOld_Large_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeOld_Large_01",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "office",
+        "staticmesh",
+        "xlarge"
+      ],
+      "dimensions": {
+        "x": 1608.66,
+        "y": 1612.35,
+        "z": 2525.09
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeOld_Large_02",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeOld_Large_02",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "office",
+        "staticmesh",
+        "xlarge"
+      ],
+      "dimensions": {
+        "x": 1608.66,
+        "y": 1612.35,
+        "z": 2525.09
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeOld_Large_Base_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeOld_Large_Base_01",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "large",
+        "office",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 1593.61,
+        "y": 1593.61,
+        "z": 600.0
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeOld_Large_Floor_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeOld_Large_Floor_01",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "floor",
+        "large",
+        "office",
+        "stackable",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 1500.0,
+        "y": 1500.0,
+        "z": 319.27
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeOld_Large_Roof_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeOld_Large_Roof_01",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "large",
+        "office",
+        "roof",
+        "rooftop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 1608.66,
+        "y": 1612.35,
+        "z": 422.7
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeOld_Small_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeOld_Small_01",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "office",
+        "staticmesh",
+        "xlarge"
+      ],
+      "dimensions": {
+        "x": 1112.03,
+        "y": 1119.97,
+        "z": 2523.9
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeOld_Small_Base_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeOld_Small_Base_01",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "large",
+        "office",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 1093.61,
+        "y": 1093.61,
+        "z": 600.0
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeOld_Small_Floor_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeOld_Small_Floor_01",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "floor",
+        "large",
+        "office",
+        "stackable",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 1000.0,
+        "y": 1000.0,
+        "z": 319.27
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeOld_Small_Roof_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeOld_Small_Roof_01",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "large",
+        "office",
+        "roof",
+        "rooftop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 1112.03,
+        "y": 1119.97,
+        "z": 421.5
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeRound_02",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeRound_02",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "office",
+        "staticmesh",
+        "xlarge"
+      ],
+      "dimensions": {
+        "x": 2204.26,
+        "y": 2205.15,
+        "z": 900.94
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeRound_Base_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeRound_Base_01",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "office",
+        "staticmesh",
+        "xlarge"
+      ],
+      "dimensions": {
+        "x": 2296.64,
+        "y": 2305.13,
+        "z": 618.87
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeRound_Roof_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeRound_Roof_01",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "office",
+        "roof",
+        "rooftop",
+        "staticmesh",
+        "xlarge"
+      ],
+      "dimensions": {
+        "x": 2296.64,
+        "y": 2305.13,
+        "z": 115.23
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeSquare_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeSquare_01",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "office",
+        "staticmesh",
+        "xlarge"
+      ],
+      "dimensions": {
+        "x": 1500.0,
+        "y": 1500.0,
+        "z": 3000.0
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeSquare_02",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeSquare_02",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "large",
+        "office",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 1500.0,
+        "y": 1500.0,
+        "z": 900.94
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeSquare_Base_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeSquare_Base_01",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "large",
+        "office",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 1527.6,
+        "y": 1527.6,
+        "z": 352.62
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeSquare_Roof_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeSquare_Roof_01",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "large",
+        "office",
+        "roof",
+        "rooftop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 1555.02,
+        "y": 1555.02,
+        "z": 63.62
+      }
+    },
+    {
+      "name": "SM_Bld_Roof_Access_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Roof_Access_01",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "medium",
+        "roof",
+        "rooftop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 275.77,
+        "y": 285.06,
+        "z": 274.36
+      }
+    },
+    {
+      "name": "SM_Bld_Shop_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Shop_01",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "indoor",
+        "large",
+        "shop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 553.59,
+        "z": 305.39
+      }
+    },
+    {
+      "name": "SM_Bld_Shop_02",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Shop_02",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "indoor",
+        "large",
+        "shop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 542.51,
+        "z": 330.02
+      }
+    },
+    {
+      "name": "SM_Bld_Shop_03",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Shop_03",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "indoor",
+        "large",
+        "shop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 1008.73,
+        "y": 549.31,
+        "z": 308.36
+      }
+    },
+    {
+      "name": "SM_Bld_Shop_04",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Shop_04",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "indoor",
+        "large",
+        "shop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 510.6,
+        "y": 588.55,
+        "z": 317.02
+      }
+    },
+    {
+      "name": "SM_Bld_Shop_05",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Shop_05",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "indoor",
+        "large",
+        "shop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 510.82,
+        "y": 522.37,
+        "z": 300.0
+      }
+    },
+    {
+      "name": "SM_Bld_Shop_06",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Shop_06",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "indoor",
+        "large",
+        "shop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 517.53,
+        "y": 587.67,
+        "z": 300.0
+      }
+    },
+    {
+      "name": "SM_Bld_Shop_Corner_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Shop_Corner_01",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "corner",
+        "indoor",
+        "large",
+        "shop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 537.68,
+        "y": 547.13,
+        "z": 300.0
+      }
+    },
+    {
+      "name": "SM_Bld_Shop_Corner_02",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Shop_Corner_02",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "corner",
+        "indoor",
+        "large",
+        "shop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 533.22,
+        "y": 533.22,
+        "z": 300.0
+      }
+    },
+    {
+      "name": "SM_Bld_Shop_Cover_05",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Shop_Cover_05",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "indoor",
+        "large",
+        "shop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 539.4,
+        "y": 539.4,
+        "z": 68.16
+      }
+    },
+    {
+      "name": "SM_Bld_Station_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Station_01",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "large",
+        "staticmesh",
+        "station"
+      ],
+      "dimensions": {
+        "x": 997.03,
+        "y": 997.03,
+        "z": 858.45
+      }
+    },
+    {
+      "name": "SM_Bld_Station_02",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Station_02",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "large",
+        "staticmesh",
+        "station"
+      ],
+      "dimensions": {
+        "x": 877.16,
+        "y": 937.09,
+        "z": 858.45
+      }
+    },
+    {
+      "name": "SM_Bld_Station_03",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Station_03",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "large",
+        "staticmesh",
+        "station"
+      ],
+      "dimensions": {
+        "x": 1077.66,
+        "y": 590.92,
+        "z": 574.21
+      }
+    },
+    {
+      "name": "SM_Bld_Shop_Cover_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Shop_Cover_01",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "indoor",
+        "medium",
+        "shop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 457.39,
+        "y": 281.48,
+        "z": 29.74
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeRound_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeRound_01",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "office",
+        "staticmesh",
+        "xlarge"
+      ],
+      "dimensions": {
+        "x": 2204.26,
+        "y": 2205.15,
+        "z": 3835.64
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeRound_03",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeRound_03",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "office",
+        "staticmesh",
+        "xlarge"
+      ],
+      "dimensions": {
+        "x": 2204.26,
+        "y": 2204.8,
+        "z": 3835.64
+      }
+    },
+    {
+      "name": "SM_Bld_Shop_Cover_03",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Shop_Cover_03",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "indoor",
+        "large",
+        "shop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 350.05,
+        "z": 175.82
+      }
+    },
+    {
+      "name": "SM_Bld_Cover_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Cover_01",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "medium",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 483.15,
+        "y": 100.0,
+        "z": 107.46
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeSquare_04",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeSquare_04",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "large",
+        "office",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 1500.0,
+        "y": 1500.0,
+        "z": 750.49
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeOctagon_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeOctagon_01",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "office",
+        "staticmesh",
+        "xlarge"
+      ],
+      "dimensions": {
+        "x": 2046.48,
+        "y": 2046.48,
+        "z": 1500.0
+      }
+    },
+    {
+      "name": "SM_Bld_Cover_02",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Cover_02",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "medium",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 136.55,
+        "y": 70.12,
+        "z": 97.41
+      }
+    },
+    {
+      "name": "SM_Bld_Shop_Cover_02",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Shop_Cover_02",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "indoor",
+        "medium",
+        "shop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 470.62,
+        "y": 323.53,
+        "z": 120.2
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeSquare_03",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeSquare_03",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "office",
+        "staticmesh",
+        "xlarge"
+      ],
+      "dimensions": {
+        "x": 1500.0,
+        "y": 1500.0,
+        "z": 3000.0
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeOld_Small_02",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeOld_Small_02",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "office",
+        "staticmesh",
+        "xlarge"
+      ],
+      "dimensions": {
+        "x": 1112.03,
+        "y": 1119.97,
+        "z": 2525.09
+      }
+    },
+    {
+      "name": "SM_Bld_Spire_01",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Spire_01",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "staticmesh",
+        "xlarge"
+      ],
+      "dimensions": {
+        "x": 266.0,
+        "y": 266.0,
+        "z": 2131.38
+      }
+    },
+    {
+      "name": "SM_Bld_OfficeRound_04",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_OfficeRound_04",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "office",
+        "staticmesh",
+        "xlarge"
+      ],
+      "dimensions": {
+        "x": 2204.26,
+        "y": 2204.8,
+        "z": 896.16
+      }
+    },
+    {
+      "name": "SM_Bld_Shop_Cover_04",
+      "path": "/Game/PolygonCity/Meshes/Buildings/SM_Bld_Shop_Cover_04",
+      "type": "StaticMesh",
+      "tags": [
+        "building",
+        "indoor",
+        "large",
+        "shop",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 510.37,
+        "y": 73.25,
+        "z": 66.28
+      }
+    },
+    {
+      "name": "SM_Env_Unreal_Water",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Unreal_Water",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "staticmesh",
+        "xlarge"
+      ],
+      "dimensions": {
+        "x": 18000.0,
+        "y": 18000.0,
+        "z": 0.0
+      }
+    },
+    {
+      "name": "SM_Env_Bridge_Edge_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Bridge_Edge_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "large",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 519.62,
+        "y": 500.0,
+        "z": 347.1
+      }
+    },
+    {
+      "name": "SM_Env_Bridge_Pillar_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Bridge_Pillar_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "medium",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 96.36,
+        "y": 91.94,
+        "z": 187.48
+      }
+    },
+    {
+      "name": "SM_Env_Bridge_Support_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Bridge_Support_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "staticmesh",
+        "xlarge"
+      ],
+      "dimensions": {
+        "x": 2338.41,
+        "y": 334.87,
+        "z": 359.8
+      }
+    },
+    {
+      "name": "SM_Env_Bridge_Underside_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Bridge_Underside_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "large",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 65.02
+      }
+    },
+    {
+      "name": "SM_Env_Bridge_Wall_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Bridge_Wall_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "large",
+        "staticmesh",
+        "wall"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 129.19,
+        "z": 396.27
+      }
+    },
+    {
+      "name": "SM_Env_Fence_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Fence_01",
+      "type": "StaticMesh",
+      "tags": [
+        "barrier",
+        "environment",
+        "large",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 44.46,
+        "z": 214.04
+      }
+    },
+    {
+      "name": "SM_Env_Fence_End_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Fence_End_01",
+      "type": "StaticMesh",
+      "tags": [
+        "barrier",
+        "environment",
+        "medium",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 71.07,
+        "y": 71.07,
+        "z": 288.52
+      }
+    },
+    {
+      "name": "SM_Env_Flower_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Flower_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "small",
+        "staticmesh",
+        "vegetation"
+      ],
+      "dimensions": {
+        "x": 23.43,
+        "y": 21.76,
+        "z": 30.74
+      }
+    },
+    {
+      "name": "SM_Env_Grass_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Grass_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "large",
+        "staticmesh",
+        "vegetation"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 13.84
+      }
+    },
+    {
+      "name": "SM_Env_GrassPath_Corner_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_GrassPath_Corner_01",
+      "type": "StaticMesh",
+      "tags": [
+        "corner",
+        "environment",
+        "floor",
+        "large",
+        "sidewalk",
+        "staticmesh",
+        "vegetation"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 26.17
+      }
+    },
+    {
+      "name": "SM_Env_GrassPath_Straight_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_GrassPath_Straight_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "floor",
+        "large",
+        "sidewalk",
+        "staticmesh",
+        "straight",
+        "vegetation"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 25.42
+      }
+    },
+    {
+      "name": "SM_Env_GrassPath_T_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_GrassPath_T_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "floor",
+        "large",
+        "sidewalk",
+        "staticmesh",
+        "vegetation"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 25.42
+      }
+    },
+    {
+      "name": "SM_Env_Road_02",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Road_02",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "floor",
+        "large",
+        "road",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 0.0
+      }
+    },
+    {
+      "name": "SM_Env_Road_03",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Road_03",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "floor",
+        "large",
+        "road",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 0.0
+      }
+    },
+    {
+      "name": "SM_Env_Road_Arrow_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Road_Arrow_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "floor",
+        "large",
+        "road",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 0.0
+      }
+    },
+    {
+      "name": "SM_Env_Road_Arrow_02",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Road_Arrow_02",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "floor",
+        "large",
+        "road",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 0.0
+      }
+    },
+    {
+      "name": "SM_Env_Road_Bare_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Road_Bare_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "floor",
+        "large",
+        "road",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 0.0
+      }
+    },
+    {
+      "name": "SM_Env_Road_Crossing_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Road_Crossing_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "floor",
+        "large",
+        "road",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 0.0
+      }
+    },
+    {
+      "name": "SM_Env_Road_Lines_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Road_Lines_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "floor",
+        "large",
+        "road",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 0.0
+      }
+    },
+    {
+      "name": "SM_Env_Road_Lines_02",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Road_Lines_02",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "floor",
+        "large",
+        "road",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 0.0
+      }
+    },
+    {
+      "name": "SM_Env_Road_ParkingLines_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Road_ParkingLines_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "floor",
+        "large",
+        "road",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 1000.0,
+        "y": 500.0,
+        "z": 0.0
+      }
+    },
+    {
+      "name": "SM_Env_Road_YellowLines_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Road_YellowLines_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "floor",
+        "large",
+        "road",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 0.0
+      }
+    },
+    {
+      "name": "SM_Env_Road_YellowLines_02",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Road_YellowLines_02",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "floor",
+        "large",
+        "road",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 0.0
+      }
+    },
+    {
+      "name": "SM_Env_Sidewalk_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Sidewalk_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "large",
+        "outdoor",
+        "road",
+        "sidewalk",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 3.42
+      }
+    },
+    {
+      "name": "SM_Env_Sidewalk_Construction_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Sidewalk_Construction_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "large",
+        "outdoor",
+        "road",
+        "sidewalk",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 1000.0,
+        "y": 506.02,
+        "z": 117.15
+      }
+    },
+    {
+      "name": "SM_Env_Sidewalk_Corner_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Sidewalk_Corner_01",
+      "type": "StaticMesh",
+      "tags": [
+        "corner",
+        "environment",
+        "large",
+        "outdoor",
+        "road",
+        "sidewalk",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 30.0
+      }
+    },
+    {
+      "name": "SM_Env_Sidewalk_Corner_02",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Sidewalk_Corner_02",
+      "type": "StaticMesh",
+      "tags": [
+        "corner",
+        "environment",
+        "large",
+        "outdoor",
+        "road",
+        "sidewalk",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 30.0
+      }
+    },
+    {
+      "name": "SM_Env_Sidewalk_Dip_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Sidewalk_Dip_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "large",
+        "outdoor",
+        "road",
+        "sidewalk",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 30.0
+      }
+    },
+    {
+      "name": "SM_Env_Sidewalk_Dip_Corner_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Sidewalk_Dip_Corner_01",
+      "type": "StaticMesh",
+      "tags": [
+        "corner",
+        "environment",
+        "large",
+        "outdoor",
+        "road",
+        "sidewalk",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 30.0
+      }
+    },
+    {
+      "name": "SM_Env_Sidewalk_Grate_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Sidewalk_Grate_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "large",
+        "outdoor",
+        "road",
+        "sidewalk",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 30.0
+      }
+    },
+    {
+      "name": "SM_Env_Sidewalk_Grate_02",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Sidewalk_Grate_02",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "large",
+        "outdoor",
+        "road",
+        "sidewalk",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 10.63
+      }
+    },
+    {
+      "name": "SM_Env_Sidewalk_Gutter_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Sidewalk_Gutter_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "large",
+        "outdoor",
+        "road",
+        "sidewalk",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 120.04
+      }
+    },
+    {
+      "name": "SM_Env_Sidewalk_Merger_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Sidewalk_Merger_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "large",
+        "outdoor",
+        "road",
+        "sidewalk",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 1000.0,
+        "y": 500.0,
+        "z": 30.0
+      }
+    },
+    {
+      "name": "SM_Env_Sidewalk_Panel_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Sidewalk_Panel_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "large",
+        "outdoor",
+        "road",
+        "sidewalk",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 30.0
+      }
+    },
+    {
+      "name": "SM_Env_Sidewalk_Panel_02",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Sidewalk_Panel_02",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "large",
+        "outdoor",
+        "road",
+        "sidewalk",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 9.44
+      }
+    },
+    {
+      "name": "SM_Env_Sidewalk_Straight_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Sidewalk_Straight_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "large",
+        "outdoor",
+        "road",
+        "sidewalk",
+        "staticmesh",
+        "straight"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 30.0
+      }
+    },
+    {
+      "name": "SM_Env_Street_Divider_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Street_Divider_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "large",
+        "outdoor",
+        "road",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 130.92,
+        "y": 500.0,
+        "z": 16.51
+      }
+    },
+    {
+      "name": "SM_Env_Street_Divider_02",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Street_Divider_02",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "medium",
+        "outdoor",
+        "road",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 118.27,
+        "y": 281.9,
+        "z": 16.51
+      }
+    },
+    {
+      "name": "SM_Env_SubwayEntrance_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_SubwayEntrance_01",
+      "type": "StaticMesh",
+      "tags": [
+        "door",
+        "environment",
+        "large",
+        "staticmesh",
+        "station"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 1540.03,
+        "z": 1011.19
+      }
+    },
+    {
+      "name": "SM_Env_SubwayEntrance_01_Glass",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_SubwayEntrance_01_Glass",
+      "type": "StaticMesh",
+      "tags": [
+        "door",
+        "environment",
+        "glass",
+        "large",
+        "staticmesh",
+        "station",
+        "transparent",
+        "window"
+      ],
+      "dimensions": {
+        "x": 458.78,
+        "y": 1102.45,
+        "z": 242.42
+      }
+    },
+    {
+      "name": "SM_Env_SubwayEntrance_02",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_SubwayEntrance_02",
+      "type": "StaticMesh",
+      "tags": [
+        "door",
+        "environment",
+        "large",
+        "staticmesh",
+        "station"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 825.66,
+        "z": 566.18
+      }
+    },
+    {
+      "name": "SM_Env_Tree_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Tree_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "medium",
+        "staticmesh",
+        "vegetation"
+      ],
+      "dimensions": {
+        "x": 186.59,
+        "y": 251.12,
+        "z": 420.81
+      }
+    },
+    {
+      "name": "SM_Env_Tree_02",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Tree_02",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "medium",
+        "staticmesh",
+        "vegetation"
+      ],
+      "dimensions": {
+        "x": 223.6,
+        "y": 154.03,
+        "z": 467.63
+      }
+    },
+    {
+      "name": "SM_Env_Tree_03",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Tree_03",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "medium",
+        "staticmesh",
+        "vegetation"
+      ],
+      "dimensions": {
+        "x": 221.73,
+        "y": 189.43,
+        "z": 384.53
+      }
+    },
+    {
+      "name": "SM_Env_WaterEdge_Corner_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_WaterEdge_Corner_01",
+      "type": "StaticMesh",
+      "tags": [
+        "corner",
+        "environment",
+        "large",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 524.99,
+        "y": 514.97,
+        "z": 567.18
+      }
+    },
+    {
+      "name": "SM_Env_WaterEdge_Corner_02",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_WaterEdge_Corner_02",
+      "type": "StaticMesh",
+      "tags": [
+        "corner",
+        "environment",
+        "large",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 569.76,
+        "y": 570.35,
+        "z": 552.4
+      }
+    },
+    {
+      "name": "SM_Env_WaterEdge_Pipe_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_WaterEdge_Pipe_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "medium",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 217.67,
+        "y": 99.83,
+        "z": 217.67
+      }
+    },
+    {
+      "name": "SM_Env_WaterEdge_Rock_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_WaterEdge_Rock_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "large",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 454.28,
+        "y": 600.85,
+        "z": 191.8
+      }
+    },
+    {
+      "name": "SM_Env_WaterEdge_Straight_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_WaterEdge_Straight_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "large",
+        "staticmesh",
+        "straight"
+      ],
+      "dimensions": {
+        "x": 635.75,
+        "y": 472.22,
+        "z": 649.72
+      }
+    },
+    {
+      "name": "SM_Env_WaterEdge_Straight_02",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_WaterEdge_Straight_02",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "large",
+        "staticmesh",
+        "straight"
+      ],
+      "dimensions": {
+        "x": 564.52,
+        "y": 401.69,
+        "z": 552.4
+      }
+    },
+    {
+      "name": "SM_Env_WaterEdge_Straight_03",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_WaterEdge_Straight_03",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "large",
+        "staticmesh",
+        "straight"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 150.74,
+        "z": 543.26
+      }
+    },
+    {
+      "name": "SM_Env_Skyline_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Skyline_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "staticmesh",
+        "xlarge"
+      ],
+      "dimensions": {
+        "x": 36327.13,
+        "y": 36327.14,
+        "z": 2496.52
+      }
+    },
+    {
+      "name": "SM_Env_Skyline_02",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Skyline_02",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "staticmesh",
+        "xlarge"
+      ],
+      "dimensions": {
+        "x": 43529.67,
+        "y": 43529.66,
+        "z": 4228.74
+      }
+    },
+    {
+      "name": "SM_Env_Skyline_03",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Skyline_03",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "staticmesh",
+        "xlarge"
+      ],
+      "dimensions": {
+        "x": 39904.79,
+        "y": 39904.78,
+        "z": 3411.87
+      }
+    },
+    {
+      "name": "SM_Env_Skyline_04",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Skyline_04",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "staticmesh",
+        "xlarge"
+      ],
+      "dimensions": {
+        "x": 47616.3,
+        "y": 47616.29,
+        "z": 2965.38
+      }
+    },
+    {
+      "name": "SM_Env_Path_Corner_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Path_Corner_01",
+      "type": "StaticMesh",
+      "tags": [
+        "corner",
+        "environment",
+        "floor",
+        "medium",
+        "sidewalk",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 375.0,
+        "y": 375.0,
+        "z": 17.05
+      }
+    },
+    {
+      "name": "SM_Diagnostic_Plane_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Diagnostic_Plane_01",
+      "type": "StaticMesh",
+      "tags": [
+        "medium",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 100.0,
+        "y": 100.0,
+        "z": 0.0
+      }
+    },
+    {
+      "name": "SM_Env_GrassPath_Junction_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_GrassPath_Junction_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "floor",
+        "large",
+        "sidewalk",
+        "staticmesh",
+        "vegetation"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 25.42
+      }
+    },
+    {
+      "name": "SM_Env_Sidewalk_Straight_02",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Sidewalk_Straight_02",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "large",
+        "outdoor",
+        "road",
+        "sidewalk",
+        "staticmesh",
+        "straight"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 30.0
+      }
+    },
+    {
+      "name": "SM_Env_Road_Median_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Road_Median_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "floor",
+        "large",
+        "road",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 0.0
+      }
+    },
+    {
+      "name": "SM_Env_Path_Junction_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Path_Junction_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "floor",
+        "large",
+        "sidewalk",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 17.05
+      }
+    },
+    {
+      "name": "SM_Env_Path_Straight_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Path_Straight_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "floor",
+        "large",
+        "sidewalk",
+        "staticmesh",
+        "straight"
+      ],
+      "dimensions": {
+        "x": 250.0,
+        "y": 500.0,
+        "z": 17.05
+      }
+    },
+    {
+      "name": "SM_Env_Cloud_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Cloud_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "staticmesh",
+        "xlarge"
+      ],
+      "dimensions": {
+        "x": 3339.24,
+        "y": 804.2,
+        "z": 825.65
+      }
+    },
+    {
+      "name": "SM_Env_Road_Patch_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Road_Patch_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "floor",
+        "medium",
+        "road",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 178.53,
+        "y": 182.18,
+        "z": 6.9
+      }
+    },
+    {
+      "name": "SM_Env_Road_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Road_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "floor",
+        "large",
+        "road",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 0.0
+      }
+    },
+    {
+      "name": "SM_Env_Road_Median_02",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Road_Median_02",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "floor",
+        "large",
+        "road",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 0.0
+      }
+    },
+    {
+      "name": "SM_Env_Path_T_01",
+      "path": "/Game/PolygonCity/Meshes/Environments/SM_Env_Path_T_01",
+      "type": "StaticMesh",
+      "tags": [
+        "environment",
+        "floor",
+        "large",
+        "sidewalk",
+        "staticmesh"
+      ],
+      "dimensions": {
+        "x": 500.0,
+        "y": 375.0,
+        "z": 17.05
+      }
+    },
+    {
+      "name": "PHYS_Veh_Car_Medium_01",
+      "path": "/Game/PolygonCity/Meshes/VehiclesRigged/PHYS_Veh_Car_Medium_01",
+      "type": "PhysicsAsset",
+      "tags": [
+        "physicsasset",
+        "small",
+        "vehicle"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "SKEL_Veh_Car_Medium_01",
+      "path": "/Game/PolygonCity/Meshes/VehiclesRigged/SKEL_Veh_Car_Medium_01",
+      "type": "Skeleton",
+      "tags": [
+        "skeleton",
+        "small",
+        "vehicle"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "SK_Veh_Car_Medium_01",
+      "path": "/Game/PolygonCity/Meshes/VehiclesRigged/SK_Veh_Car_Medium_01",
+      "type": "SkeletalMesh",
+      "tags": [
+        "skeletal",
+        "skeletalmesh",
+        "small",
+        "vehicle"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "PHYS_Veh_Car_Muscle_01",
+      "path": "/Game/PolygonCity/Meshes/VehiclesRigged/PHYS_Veh_Car_Muscle_01",
+      "type": "PhysicsAsset",
+      "tags": [
+        "physicsasset",
+        "small",
+        "vehicle"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "SKEL_Veh_Car_Muscle_01",
+      "path": "/Game/PolygonCity/Meshes/VehiclesRigged/SKEL_Veh_Car_Muscle_01",
+      "type": "Skeleton",
+      "tags": [
+        "skeleton",
+        "small",
+        "vehicle"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "SK_Veh_Car_Muscle_01",
+      "path": "/Game/PolygonCity/Meshes/VehiclesRigged/SK_Veh_Car_Muscle_01",
+      "type": "SkeletalMesh",
+      "tags": [
+        "skeletal",
+        "skeletalmesh",
+        "small",
+        "vehicle"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "PHYS_Veh_Car_Police_01",
+      "path": "/Game/PolygonCity/Meshes/VehiclesRigged/PHYS_Veh_Car_Police_01",
+      "type": "PhysicsAsset",
+      "tags": [
+        "physicsasset",
+        "small",
+        "vehicle"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "SKEL_Veh_Car_Police_01",
+      "path": "/Game/PolygonCity/Meshes/VehiclesRigged/SKEL_Veh_Car_Police_01",
+      "type": "Skeleton",
+      "tags": [
+        "skeleton",
+        "small",
+        "vehicle"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "SK_Veh_Car_Police_01",
+      "path": "/Game/PolygonCity/Meshes/VehiclesRigged/SK_Veh_Car_Police_01",
+      "type": "SkeletalMesh",
+      "tags": [
+        "skeletal",
+        "skeletalmesh",
+        "small",
+        "vehicle"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "PHYS_Veh_Car_Sedan_01",
+      "path": "/Game/PolygonCity/Meshes/VehiclesRigged/PHYS_Veh_Car_Sedan_01",
+      "type": "PhysicsAsset",
+      "tags": [
+        "physicsasset",
+        "small",
+        "vehicle"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "SKEL_Veh_Car_Sedan_01",
+      "path": "/Game/PolygonCity/Meshes/VehiclesRigged/SKEL_Veh_Car_Sedan_01",
+      "type": "Skeleton",
+      "tags": [
+        "skeleton",
+        "small",
+        "vehicle"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "SK_Veh_Car_Sedan_01",
+      "path": "/Game/PolygonCity/Meshes/VehiclesRigged/SK_Veh_Car_Sedan_01",
+      "type": "SkeletalMesh",
+      "tags": [
+        "skeletal",
+        "skeletalmesh",
+        "small",
+        "vehicle"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "PHYS_Veh_Car_Small_01",
+      "path": "/Game/PolygonCity/Meshes/VehiclesRigged/PHYS_Veh_Car_Small_01",
+      "type": "PhysicsAsset",
+      "tags": [
+        "physicsasset",
+        "small",
+        "vehicle"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "SKEL_Veh_Car_SmalL_01",
+      "path": "/Game/PolygonCity/Meshes/VehiclesRigged/SKEL_Veh_Car_SmalL_01",
+      "type": "Skeleton",
+      "tags": [
+        "skeleton",
+        "small",
+        "vehicle"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "SK_Veh_Car_Small_01",
+      "path": "/Game/PolygonCity/Meshes/VehiclesRigged/SK_Veh_Car_Small_01",
+      "type": "SkeletalMesh",
+      "tags": [
+        "skeletal",
+        "skeletalmesh",
+        "small",
+        "vehicle"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "PHYS_Veh_Car_Taxi_01",
+      "path": "/Game/PolygonCity/Meshes/VehiclesRigged/PHYS_Veh_Car_Taxi_01",
+      "type": "PhysicsAsset",
+      "tags": [
+        "physicsasset",
+        "small",
+        "vehicle"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "SKEL_Veh_Car_Taxi_01",
+      "path": "/Game/PolygonCity/Meshes/VehiclesRigged/SKEL_Veh_Car_Taxi_01",
+      "type": "Skeleton",
+      "tags": [
+        "skeleton",
+        "small",
+        "vehicle"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "SK_Veh_Car_Taxi_01",
+      "path": "/Game/PolygonCity/Meshes/VehiclesRigged/SK_Veh_Car_Taxi_01",
+      "type": "SkeletalMesh",
+      "tags": [
+        "skeletal",
+        "skeletalmesh",
+        "small",
+        "vehicle"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "PHYS_Veh_Car_Van_01",
+      "path": "/Game/PolygonCity/Meshes/VehiclesRigged/PHYS_Veh_Car_Van_01",
+      "type": "PhysicsAsset",
+      "tags": [
+        "physicsasset",
+        "small",
+        "vehicle"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "SKEL_Veh_Car_Van_01",
+      "path": "/Game/PolygonCity/Meshes/VehiclesRigged/SKEL_Veh_Car_Van_01",
+      "type": "Skeleton",
+      "tags": [
+        "skeleton",
+        "small",
+        "vehicle"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "SK_Veh_Car_Van_01",
+      "path": "/Game/PolygonCity/Meshes/VehiclesRigged/SK_Veh_Car_Van_01",
+      "type": "SkeletalMesh",
+      "tags": [
+        "skeletal",
+        "skeletalmesh",
+        "small",
+        "vehicle"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "SKEL_Veh_Car_Ambo_01",
+      "path": "/Game/PolygonCity/Meshes/VehiclesRigged/SKEL_Veh_Car_Ambo_01",
+      "type": "Skeleton",
+      "tags": [
+        "skeleton",
+        "small",
+        "vehicle"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "PHYS_Veh_Car_Ambo_01",
+      "path": "/Game/PolygonCity/Meshes/VehiclesRigged/PHYS_Veh_Car_Ambo_01",
+      "type": "PhysicsAsset",
+      "tags": [
+        "physicsasset",
+        "small",
+        "vehicle"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "SK_Veh_Car_Ambo_01",
+      "path": "/Game/PolygonCity/Meshes/VehiclesRigged/SK_Veh_Car_Ambo_01",
+      "type": "SkeletalMesh",
+      "tags": [
+        "skeletal",
+        "skeletalmesh",
+        "small",
+        "vehicle"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "PHYS_Character_Female_Police",
+      "path": "/Game/PolygonCity/Meshes/Characters/PHYS_Character_Female_Police",
+      "type": "PhysicsAsset",
+      "tags": [
+        "character",
+        "physicsasset",
+        "small",
+        "vehicle"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "SKEL_Character_City",
+      "path": "/Game/PolygonCity/Meshes/Characters/SKEL_Character_City",
+      "type": "Skeleton",
+      "tags": [
+        "character",
+        "skeleton",
+        "small"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "PHYS_Character_BusinessMan_Suit",
+      "path": "/Game/PolygonCity/Meshes/Characters/PHYS_Character_BusinessMan_Suit",
+      "type": "PhysicsAsset",
+      "tags": [
+        "character",
+        "physicsasset",
+        "small"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "PHYS_Character_Male_Hoodie",
+      "path": "/Game/PolygonCity/Meshes/Characters/PHYS_Character_Male_Hoodie",
+      "type": "PhysicsAsset",
+      "tags": [
+        "character",
+        "physicsasset",
+        "small"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "PHYS_Character_Male_Police",
+      "path": "/Game/PolygonCity/Meshes/Characters/PHYS_Character_Male_Police",
+      "type": "PhysicsAsset",
+      "tags": [
+        "character",
+        "physicsasset",
+        "small",
+        "vehicle"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "PHYS_Character_Female_Coat",
+      "path": "/Game/PolygonCity/Meshes/Characters/PHYS_Character_Female_Coat",
+      "type": "PhysicsAsset",
+      "tags": [
+        "character",
+        "physicsasset",
+        "small"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "PHYS_Character_Female_Jacket",
+      "path": "/Game/PolygonCity/Meshes/Characters/PHYS_Character_Female_Jacket",
+      "type": "PhysicsAsset",
+      "tags": [
+        "character",
+        "physicsasset",
+        "small"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "PHYS_Character_BusinessMan_Shirt",
+      "path": "/Game/PolygonCity/Meshes/Characters/PHYS_Character_BusinessMan_Shirt",
+      "type": "PhysicsAsset",
+      "tags": [
+        "character",
+        "physicsasset",
+        "small"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "PHYS_Character_BusinessWoman",
+      "path": "/Game/PolygonCity/Meshes/Characters/PHYS_Character_BusinessWoman",
+      "type": "PhysicsAsset",
+      "tags": [
+        "character",
+        "physicsasset",
+        "small"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "PHYS_Character_Male_Jacket",
+      "path": "/Game/PolygonCity/Meshes/Characters/PHYS_Character_Male_Jacket",
+      "type": "PhysicsAsset",
+      "tags": [
+        "character",
+        "physicsasset",
+        "small"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "SK_Character_BusinessWoman",
+      "path": "/Game/PolygonCity/Meshes/Characters/SK_Character_BusinessWoman",
+      "type": "SkeletalMesh",
+      "tags": [
+        "character",
+        "skeletal",
+        "skeletalmesh",
+        "small"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "SK_Character_BusinessMan_Suit",
+      "path": "/Game/PolygonCity/Meshes/Characters/SK_Character_BusinessMan_Suit",
+      "type": "SkeletalMesh",
+      "tags": [
+        "character",
+        "skeletal",
+        "skeletalmesh",
+        "small"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "SK_Character_Female_Coat",
+      "path": "/Game/PolygonCity/Meshes/Characters/SK_Character_Female_Coat",
+      "type": "SkeletalMesh",
+      "tags": [
+        "character",
+        "skeletal",
+        "skeletalmesh",
+        "small"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "SK_Character_Female_Jacket",
+      "path": "/Game/PolygonCity/Meshes/Characters/SK_Character_Female_Jacket",
+      "type": "SkeletalMesh",
+      "tags": [
+        "character",
+        "skeletal",
+        "skeletalmesh",
+        "small"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "SK_Character_BusinessMan_Shirt",
+      "path": "/Game/PolygonCity/Meshes/Characters/SK_Character_BusinessMan_Shirt",
+      "type": "SkeletalMesh",
+      "tags": [
+        "character",
+        "skeletal",
+        "skeletalmesh",
+        "small"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "SK_Character_Male_Jacket",
+      "path": "/Game/PolygonCity/Meshes/Characters/SK_Character_Male_Jacket",
+      "type": "SkeletalMesh",
+      "tags": [
+        "character",
+        "skeletal",
+        "skeletalmesh",
+        "small"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "SK_Character_Male_Hoodie",
+      "path": "/Game/PolygonCity/Meshes/Characters/SK_Character_Male_Hoodie",
+      "type": "SkeletalMesh",
+      "tags": [
+        "character",
+        "skeletal",
+        "skeletalmesh",
+        "small"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "SK_Character_Male_Police",
+      "path": "/Game/PolygonCity/Meshes/Characters/SK_Character_Male_Police",
+      "type": "SkeletalMesh",
+      "tags": [
+        "character",
+        "skeletal",
+        "skeletalmesh",
+        "small",
+        "vehicle"
+      ],
+      "dimensions": null
+    },
+    {
+      "name": "SK_Character_Female_Police",
+      "path": "/Game/PolygonCity/Meshes/Characters/SK_Character_Female_Police",
+      "type": "SkeletalMesh",
+      "tags": [
+        "character",
+        "skeletal",
+        "skeletalmesh",
+        "small",
+        "vehicle"
+      ],
+      "dimensions": null
+    }
+  ]
+}

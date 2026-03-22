@@ -1,0 +1,198 @@
+# 建筑-道路关联规则
+# 文件: rules/cross_module_rules/building_road.yaml
+
+id: building_road_relation_001
+name: "建筑与道路关联规则"
+type: cross_module
+modules: [building, road]
+version: 1.0
+created: 2026-03-21
+
+description: |
+  定义建筑模块与道路模块之间的关联约束，
+  包括入口朝向、街道道具放置等规则。
+
+# ========== 规则1: 建筑入口对路 ==========
+rules:
+  - id: entrance_facing_road
+    name: "建筑入口面向道路"
+    priority: high
+
+    trigger:
+      event: "place_building"
+      condition: "建筑有 entrance 标记点"
+
+    applies_to:
+      - asset_type: "building"
+        has_socket: "entrance"
+
+    actions:
+      # 步骤1: 查找最近的道路
+      - step: 1
+        action: find_nearest
+        target:
+          type: "road"
+          max_distance: 50.0
+        store_as: "nearest_road"
+
+      # 步骤2: 旋转建筑使入口面向道路
+      - step: 2
+        action: rotate_to_face
+        params:
+          source: "entrance_socket"
+          target: "nearest_road"
+          smooth: true
+
+      # 步骤3: 验证
+      - step: 3
+        action: validate
+        conditions:
+          - "entrance 到 road 距离 < 20.0"
+          - "entrance 与 road 之间无遮挡"
+        on_fail: "warn"
+
+    exceptions:
+      - condition: "背街建筑"
+        action: "skip_rotation"
+      - condition: "角落建筑"
+        action: "face_corner_road"
+
+# ========== 规则2: 街灯沿路放置 ==========
+  - id: streetlight_along_road
+    name: "街灯沿道路放置"
+    priority: medium
+
+    trigger:
+      event: "place_road"
+      condition: "道路长度 > 10米"
+
+    applies_to:
+      - asset_type: "road"
+
+    actions:
+      - step: 1
+        action: calculate_road_length
+        store_as: "road_length"
+
+      - step: 2
+        action: calculate_count
+        params:
+          interval: 15.0  # 每15米一个
+          asset: "SM_Prop_StreetLight_01"
+        store_as: "light_count"
+
+      - step: 3
+        action: place_along_path
+        params:
+          asset: "SM_Prop_StreetLight_01"
+          interval: 15.0
+          offset: 2.0  # 距离道路边缘2米
+          side: "both"  # 双侧放置
+          align_to_road: true
+
+    params:
+      min_interval: 10.0
+      max_interval: 20.0
+      distance_from_edge: 2.0
+
+# ========== 规则3: 垃圾桶放置 ==========
+  - id: trash_bin_placement
+    name: "垃圾桶放置规则"
+    priority: low
+
+    trigger:
+      event: "complete_street"
+
+    applies_to:
+      - location: "street_corner"
+      - location: "building_entrance"
+
+    actions:
+      - action: place_near
+        asset: "SM_Prop_Trash_01"
+        target: "building_entrance"
+        offset: [-1.5, 0, 0]
+        random_offset: 0.3
+
+# ========== 规则4: 公交站台 ==========
+  - id: bus_stop_placement
+    name: "公交站台位置规则"
+    priority: medium
+
+    trigger:
+      event: "place_road"
+
+    conditions:
+      - "道路类型 = main_road"
+      - "道路长度 > 100米"
+
+    actions:
+      - action: place_at_interval
+        asset: "SM_Prop_BusStop_01"
+        interval: 200.0
+        side: "right"
+        align_to_road: true
+
+# ========== 规则5: 交通标志 ==========
+  - id: traffic_signs
+    name: "交通标志放置规则"
+    priority: low
+
+    trigger:
+      event: "place_intersection"
+
+    actions:
+      - condition: "has_traffic_light"
+        action: place
+        asset: "SM_Prop_TrafficLight_01"
+        position: "corner"
+
+      - condition: "is_crosswalk"
+        action: place
+        asset: "SM_Sign_Crosswalk_01"
+        position: "both_sides"
+
+# ========== 距离约束 ==========
+distance_constraints:
+  - from: "building_entrance"
+    to: "road_edge"
+    min: 1.0
+    max: 10.0
+    preferred: 3.0
+
+  - from: "street_light"
+    to: "building_wall"
+    min: 1.0
+
+  - from: "trash_bin"
+    to: "building_entrance"
+    max: 5.0
+
+# ========== 角度约束 ==========
+angle_constraints:
+  - for: "building_entrance"
+    align_to: "road_tangent"
+    tolerance: 15.0  # 允许偏差15度
+
+# ========== 质检规则 ==========
+quality_checks:
+  - id: check_entrance_access
+    description: "检查入口可达性"
+    check: "raycast"
+    from: "entrance_point"
+    to: "road_center"
+    max_obstacles: 0
+
+  - id: check_light_coverage
+    description: "检查路灯覆盖"
+    check: "coverage"
+    asset_type: "street_light"
+    interval: 15.0
+    tolerance: 2.0
+
+# ========== 备注 ==========
+notes: |
+  - 入口朝向是最重要的关联规则
+  - 街道道具（灯、垃圾桶）次之
+  - 所有距离单位为米
+  - 角度单位为度

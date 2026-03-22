@@ -1,0 +1,97 @@
+# 资产标签系统配置
+# 定义标签分类和自动匹配规则
+
+# ========== 标签分类 ==========
+categories:
+  - name: "功能类型"
+    id: "function"
+    description: "资产的功能用途"
+    tags:
+      - { id: "door", name: "门", keywords: ["Door", "Entrance", "Gate"] }
+      - { id: "window", name: "窗户", keywords: ["Window", "Glass"] }
+      - { id: "stairs", name: "楼梯", keywords: ["Stairs", "Stair"] }
+      - { id: "roof", name: "屋顶", keywords: ["Roof"] }
+      - { id: "wall", name: "墙体", keywords: ["Wall"] }
+      - { id: "floor", name: "地板/地面", keywords: ["Floor", "Ground", "Path", "Road"] }
+      - { id: "furniture", name: "家具", keywords: ["Chair", "Table", "Desk", "Sofa", "Couch", "Bench", "Bed"] }
+      - { id: "lighting", name: "照明", keywords: ["Light", "Lamp", "Skylight"] }
+      - { id: "signage", name: "标识牌", keywords: ["Sign", "Billboard", "Poster"] }
+      - { id: "vegetation", name: "植被", keywords: ["_Tree", "_Bush", "_Grass", "_Flower", "Plant_", "Planter"] }
+      - { id: "vehicle", name: "车辆", keywords: ["Car", "Veh", "Van", "Taxi", "Police", "Ambo"] }
+      - { id: "character", name: "角色", keywords: ["Character"] }
+      - { id: "utility", name: "公共设施", keywords: ["Hydrant", "Mailbox", "Trash", "Bin", "Bench", "Phone", "ATM", "Vending"] }
+      - { id: "barrier", name: "障碍物", keywords: ["Barrier", "Fence", "Cone", "Skip"] }
+      - { id: "building", name: "建筑", keywords: ["Bld_", "Building"] }
+      - { id: "road", name: "道路", keywords: ["Road", "Sidewalk", "Street"] }
+
+  - name: "位置区域"
+    id: "location"
+    description: "资产适合放置的位置"
+    tags:
+      - { id: "indoor", name: "室内", keywords: ["Interior", "Shop", "Cafe"] }
+      - { id: "outdoor", name: "室外", keywords: ["Outdoor", "Street", "Sidewalk"] }
+      - { id: "rooftop", name: "屋顶", keywords: ["Roof"] }
+      - { id: "sidewalk", name: "人行道", keywords: ["Sidewalk", "Path"] }
+
+  - name: "建筑类型"
+    id: "building_type"
+    description: "建筑相关资产的类型"
+    tags:
+      - { id: "apartment", name: "公寓", keywords: ["Apartment"] }
+      - { id: "shop", name: "商店", keywords: ["Shop"] }
+      - { id: "office", name: "办公楼", keywords: ["Office"] }
+      - { id: "station", name: "车站", keywords: ["Station", "Subway", "BusStop"] }
+      - { id: "cityhall", name: "市政厅", keywords: ["CityHall"] }
+
+  - name: "尺寸类别"
+    id: "size"
+    description: "按尺寸分类"
+    rules:
+      - { id: "small", name: "小型", condition: "max_dim < 100" }
+      - { id: "medium", name: "中型", condition: "max_dim >= 100 and max_dim < 500" }
+      - { id: "large", name: "大型", condition: "max_dim >= 500 and max_dim < 2000" }
+      - { id: "xlarge", name: "超大型", condition: "max_dim >= 2000" }
+
+  - name: "模块化"
+    id: "modular"
+    description: "是否可模块化组合"
+    tags:
+      - { id: "stackable", name: "可堆叠", keywords: ["Stack", "Floor"] }
+      - { id: "corner", name: "转角件", keywords: ["Corner"] }
+      - { id: "straight", name: "直段", keywords: ["Straight"] }
+
+# ========== 自动标签规则 ==========
+auto_rules:
+  # 基于资产名称前缀
+  - prefix: "SM_Prop_"
+    tags: ["prop"]
+
+  - prefix: "SM_Bld_"
+    tags: ["building"]
+
+  - prefix: "SM_Env_"
+    tags: ["environment"]
+
+  - prefix: "SK_Veh_"
+    tags: ["vehicle", "skeletal"]
+
+  - prefix: "SK_Character_"
+    tags: ["character", "skeletal"]
+
+  # 基于后缀
+  - suffix: "_Glass"
+    tags: ["glass", "transparent"]
+
+  # 特殊资产
+  - name_pattern: "*_Door_*"
+    tags: ["door"]
+
+  - name_pattern: "*_Stairs_*"
+    tags: ["stairs"]
+
+# ========== 手动标签 ==========
+# 用于无法自动识别的特殊资产
+manual_tags: []
+  # 示例:
+  # - asset: "SM_Prop_Special_01"
+  #   tags: ["special", "landmark"]

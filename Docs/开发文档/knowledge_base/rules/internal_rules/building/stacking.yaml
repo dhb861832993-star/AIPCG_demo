@@ -1,0 +1,247 @@
+# 建筑模块规则 - 层叠规则
+# 文件: rules/internal_rules/building/stacking.yaml
+
+id: building_stacking_001
+name: "建筑层叠规则"
+type: internal
+module: building
+version: 1.0
+created: 2026-03-21
+
+description: |
+  POLYGON City Pack 的建筑模块支持堆叠组合，
+  通过叠加不同的楼层模块来构建完整建筑。
+
+applies_to:
+  - asset_type: "building"
+    keywords:
+      - "Apartment"
+      - "Office"
+      - "Shop"
+
+# ========== 层叠规则详情 ==========
+rules:
+  # ========== 基础层 ==========
+  - id: base_floor
+    name: "基础层放置"
+    order: 1
+
+    applies_to:
+      - pattern: "SM_Bld_*_Base_*"
+      - pattern: "SM_Bld_*_01"  # 一楼模块
+
+    placement:
+      snap_to_ground: true
+      align_to_grid: true
+      grid_size: 10.0  # 10米网格对齐
+
+    constraints:
+      - "必须在地面或基础上"
+      - "Y轴旋转必须是90度的倍数"
+
+  # ========== 中间层 ==========
+  - id: middle_floor
+    name: "中间层堆叠"
+    order: 2
+
+    applies_to:
+      - pattern: "SM_Bld_Apartment_Stack_*"
+      - pattern: "SM_Bld_OfficeSquare_*"
+      - pattern: "SM_Bld_OfficeRound_*"
+      - pattern: "SM_Bld_OfficeOctagon_*"
+
+    stacking:
+      method: "snap_to_top"
+      # 自动对齐到下层顶部
+
+      max_floors:
+        Apartment: 5
+        OfficeSquare: 10
+        OfficeRound: 8
+        OfficeOctagon: 6
+
+      floor_height:
+        Apartment: 4.0      # 每层4米
+        OfficeSquare: 3.5
+        OfficeRound: 3.5
+        OfficeOctagon: 3.5
+
+    alignment:
+      - "必须与下层 X/Y 坐标对齐"
+      - "旋转角度必须一致"
+      - "检查支撑点是否匹配"
+
+  # ========== 屋顶层 ==========
+  - id: roof_floor
+    name: "屋顶层放置"
+    order: 3
+
+    applies_to:
+      - pattern: "SM_Bld_*_Roof_*"
+
+    placement:
+      snap_to: "top_of_last_floor"
+      required: true  # 建筑必须有屋顶
+
+    variants:
+      - pattern: "SM_Bld_*_Roof_01"
+        description: "标准平顶"
+      - pattern: "SM_Bld_*_Roof_Corner_*"
+        description: "角落屋顶变体"
+
+  # ========== 楼梯模块 ==========
+  - id: stairs_module
+    name: "楼梯模块放置"
+    order: 4
+
+    applies_to:
+      - pattern: "SM_Bld_*_Stairs_*"
+      - pattern: "SM_Bld_*_FireEscape_*"
+
+    placement:
+      attach_to: "building_side"
+      snap_points: ["stairs_socket"]
+
+    rules:
+      - "楼梯通常在建筑侧面"
+      - "FireEscape（消防梯）需要特定高度"
+      - "楼梯底部需要接地"
+
+  # ========== 门模块 ==========
+  - id: door_module
+    name: "门模块放置"
+    order: 5
+
+    applies_to:
+      - pattern: "SM_Bld_*_Door_*"
+      - pattern: "SM_Bld_*_Door_Corner_*"
+
+    placement:
+      attach_to: "building_front"
+      height: 0.0  # 地面高度
+
+    rules:
+      - "门必须在一楼"
+      - "门需要面向道路（如果有）"
+      - "角落门有特殊定位规则"
+
+  # ========== 玻璃模块 ==========
+  - id: glass_module
+    name: "玻璃模块放置"
+    order: 6
+
+    applies_to:
+      - pattern: "SM_Bld_*_Glass"
+
+    placement:
+      parent: "corresponding_building"
+      offset: [0, 0, 0]  # 玻璃与建筑主体位置一致
+
+    rules:
+      - "玻璃模块通常与主体模型位置相同"
+      - "需要特殊材质处理（透明）"
+      - "放在主体模型之后放置"
+
+# ========== 建筑类型模板 ==========
+building_templates:
+  # 公寓模板
+  - type: "Apartment"
+    structure:
+      - base: "SM_Bld_Apartment_01"
+      - stack: "SM_Bld_Apartment_Stack_01" (1-3层)
+      - stairs: "SM_Bld_Apartment_Stairs_01"
+      - roof: "SM_Bld_Apartment_Roof_01"
+
+    max_height: 20.0  # 最大高度20米
+
+  # 商店模板
+  - type: "Shop"
+    structure:
+      - base: "SM_Bld_Shop_01"
+      - glass: "SM_Bld_Shop_01_Glass"
+      - cover: "SM_Bld_Shop_Cover_01" (可选)
+
+    max_height: 6.0
+
+  # 办公楼模板
+  - type: "OfficeSquare"
+    structure:
+      - base: "SM_Bld_OfficeSquare_Base_01"
+      - floors: "SM_Bld_OfficeSquare_01-04" (可堆叠)
+      - glass: "SM_Bld_OfficeSquare_Base_01_Glass"
+      - roof: "SM_Bld_OfficeSquare_Roof_01"
+
+    max_height: 35.0
+
+# ========== 组合规则 ==========
+combination_rules:
+  # 相邻建筑
+  - rule: "adjacent_buildings"
+    description: "相邻建筑最小间距"
+    min_distance: 0.5
+    max_distance: null
+
+  # 角落连接
+  - rule: "corner_connection"
+    description: "角落建筑模块连接"
+    requires: "SM_Bld_*_Corner_*"
+    connects_to: "SM_Bld_*_01"
+
+  # 类型一致性
+  - rule: "type_consistency"
+    description: "同一建筑各层类型一致"
+    validation:
+      - "Apartment 模块不能与 Office 模块混搭"
+      - "Round 和 Square 不能混搭"
+
+# ========== 质检规则 ==========
+quality_checks:
+  - id: check_stacking_alignment
+    description: "检查层叠对齐"
+    check: "alignment"
+    tolerance: 0.01
+
+  - id: check_has_roof
+    description: "检查是否有屋顶"
+    check: "required_component"
+    component: "roof"
+
+  - id: check_height_limit
+    description: "检查高度限制"
+    check: "height"
+    reference: "building_templates"
+
+  - id: check_ground_contact
+    description: "检查接地"
+    check: "raycast_down"
+    max_distance: 0.1
+
+# ========== 执行示例 ==========
+example:
+  request: "建造一个4层公寓"
+
+  plan:
+    - step: 1
+      action: "place"
+      asset: "SM_Bld_Apartment_01"
+      location: [0, 0, 0]
+
+    - step: 2
+      action: "stack"
+      asset: "SM_Bld_Apartment_Stack_01"
+      on_top_of: "SM_Bld_Apartment_01"
+      count: 3
+
+    - step: 3
+      action: "place"
+      asset: "SM_Bld_Apartment_Stairs_01"
+      attach_to: "building_side"
+
+    - step: 4
+      action: "place"
+      asset: "SM_Bld_Apartment_Roof_01"
+      on_top_of: "last_floor"
+
+  result:
+    total_height: 16.0  # 4层 × 4米
+    components: 5

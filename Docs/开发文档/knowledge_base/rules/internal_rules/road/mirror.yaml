@@ -1,0 +1,143 @@
+# 道路模块规则 - 镜像规则
+# 文件: rules/internal_rules/road/mirror.yaml
+
+id: road_mirror_001
+name: "道路镜像规则"
+type: internal
+module: road
+version: 1.0
+created: 2026-03-21
+
+description: |
+  POLYGON City Pack 的道路模型只制作一半，
+  完整道路需要通过复制+旋转+位移的方式生成。
+
+applies_to:
+  - asset_type: "road"
+  - keywords:
+      - "Road"
+      - "Path"
+      - "Sidewalk"
+    exclude:
+      - "Corner"      # 弯道不需要镜像
+      - "Intersection" # 路口不需要镜像
+      - "T_01"        # T字路口不需要镜像
+
+  # 具体匹配的资产名称模式
+  patterns:
+    - "SM_Env_Road_*"
+    - "SM_Env_Path_*"
+    - "SM_Env_Sidewalk_*"
+
+# ========== 镜像规则详情 ==========
+rules:
+  # 步骤1: 放置原始模型
+  - step: 1
+    action: place_original
+    description: "先放置原始道路模型"
+
+    params:
+      snap_to_ground: true
+      align_to_surface: true
+
+  # 步骤2: 复制模型
+  - step: 2
+    action: duplicate
+    description: "复制道路模型"
+
+    params:
+      copy_materials: true
+      copy_transform: true
+
+  # 步骤3: 旋转复制品
+  - step: 3
+    action: rotate
+    description: "将复制品绕Z轴旋转180度"
+
+    params:
+      axis: "Z"           # 绕垂直轴旋转
+      angle: 180          # 旋转180度
+      pivot: "edge_center" # 以边缘中点为旋转中心
+
+  # 步骤4: 横向偏移
+  - step: 4
+    action: offset
+    description: "将复制品横向偏移，拼接成完整道路"
+
+    params:
+      direction: "perpendicular"  # 垂直于道路朝向
+      distance: "auto"            # 自动计算 = 模型宽度
+      distance_source: "bounding_box_width"
+
+# ========== 自动计算说明 ==========
+auto_calculations:
+  - name: "bounding_box_width"
+    description: "从模型边界框获取宽度"
+    ue_api: "GetBounds().BoxExtent.X * 2"
+
+  - name: "edge_center"
+    description: "模型边缘中点位置"
+    calculation: "origin + (forward * half_length)"
+
+# ========== 执行示例 ==========
+example:
+  input:
+    asset: "SM_Env_Road_01"
+    location: [0, 0, 0]
+    rotation: [0, 0, 0]
+
+  execution:
+    - step: 1
+      action: "place SM_Env_Road_01 at [0, 0, 0]"
+
+    - step: 2
+      action: "duplicate → SM_Env_Road_01_1"
+
+    - step: 3
+      action: "rotate SM_Env_Road_01_1 by 180° around Z"
+
+    - step: 4
+      action: "offset SM_Env_Road_01_1 by 10 units (auto-detected width)"
+
+  output:
+    actors:
+      - name: "SM_Env_Road_01"
+        location: [0, 0, 0]
+      - name: "SM_Env_Road_01_1"
+        location: [0, 10, 0]
+        rotation: [0, 180, 0]
+
+# ========== 排除情况 ==========
+exclusions:
+  - reason: "弯道已经是完整模型"
+    patterns:
+      - "*Corner*"
+      - "*Curve*"
+
+  - reason: "路口已经是完整模型"
+    patterns:
+      - "*Intersection*"
+      - "*T_01*"
+
+  - reason: "道路标线不需要镜像"
+    patterns:
+      - "*Lines*"
+
+# ========== 质检要点 ==========
+quality_checks:
+  - check: "seam_alignment"
+    description: "检查两半道路拼接处是否对齐"
+    tolerance: 0.01
+
+  - check: "no_gap"
+    description: "检查拼接处是否有缝隙"
+    max_gap: 0.05
+
+  - check: "material_match"
+    description: "检查两半道路材质是否一致"
+
+# ========== 备注 ==========
+notes: |
+  - 此规则适用于 POLYGON City Pack 资产包
+  - 其他项目可能不需要镜像，需要根据资产实际情况调整
+  - 弯道和路口通常是完整模型，不需要镜像

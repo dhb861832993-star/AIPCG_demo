@@ -1,0 +1,293 @@
+# 道路模块规则 - 双向直道
+# 文件: rules/internal_rules/road/two_way_road.yaml
+
+id: road_two_way_001
+name: "双向直道规则"
+type: internal
+module: road
+version: 1.1
+created: 2026-03-22
+updated: 2026-03-22
+
+description: |
+  使用 SM_Env_Road_02 模块构建双向直行道路。
+  该模型只包含道路的一半，需要通过旋转+位移生成完整双向道路。
+
+  【重要】禁止使用负缩放实现镜像，必须使用旋转。
+
+# ========== 核心资产 ==========
+primary_asset:
+  name: "SM_Env_Road_02"
+  path: "/Game/PolygonCity/Meshes/Environments/SM_Env_Road_02"
+  description: "双向直道基础模块 (半宽)"
+
+  bounding_box:
+    min: [0.0, -500.0, 0.0]
+    max: [500.0, 0.0, 0.0]
+
+  dimensions:
+    width: 500     # X轴，半宽 (5米)
+    length: 500    # Y轴，长度 (5米)
+    height: 0      # Z轴
+
+  unit_scale: "cm"  # 厘米
+
+# ========== 组装规则 ==========
+assembly:
+  description: "将单个模型组装成完整双向道路"
+
+  # 禁止事项
+  forbidden:
+    - action: "scale_negative"
+      reason: "禁止使用负缩放(如Scale.X=-1)实现镜像"
+      correct_method: "使用旋转代替"
+
+  steps:
+    - step: 1
+      name: "放置原始模型"
+      action: place
+      params:
+        asset: "SM_Env_Road_02"
+        location: [0, 0, 0]      # 相对坐标
+        rotation: [0, 0, 0]       # Pitch, Yaw, Roll
+        scale: [1, 1, 1]
+      label: "{asset}_L"
+
+    - step: 2
+      name: "放置镜像模型"
+      action: place
+      params:
+        asset: "SM_Env_Road_02"
+        location: [1000, -500, 0] # X+1000, Y-500
+        rotation: [0, 180, 0]     # Yaw=180度 (绕Z轴旋转)
+        scale: [1, 1, 1]
+      label: "{asset}_L2"
+
+# ========== 验证数据 (从场景实测) ==========
+verified_example:
+  source: "场景实测 2026-03-22"
+
+  actor_left:
+    label: "Road_02_L"
+    location: [-8000.0, 47140.0, 1550.0]
+    rotation: {pitch: 0.0, yaw: 0.0, roll: 0.0}
+    scale: [1.0, 1.0, 1.0]
+
+  actor_right:
+    label: "Road_02_L2"
+    location: [-7000.0, 46640.0, 1550.0]
+    rotation: {pitch: 0.0, yaw: 180.0, roll: 0.0}
+    scale: [1.0, 1.0, 1.0]
+
+  transform:
+    delta_location: [1000, -500, 0]  # X+1000, Y-500, Z不变
+    delta_rotation: {pitch: 0, yaw: 180, roll: 0}
+
+# ========== Python代码实现 ==========
+python_implementation: |
+  # 生成镜像模型的正确方法
+  loc_l2 = unreal.Vector(base_x + 1000, base_y - 500, base_z)
+  actor_l2 = unreal.EditorLevelLibrary.spawn_actor_from_object(asset, loc_l2, unreal.Rotator(0, 0, 0))
+
+  # 必须单独设置Rotator属性才能得到正确的旋转值
+  rot = unreal.Rotator()
+  rot.pitch = 0.0
+  rot.yaw = 180.0
+  rot.roll = 0.0
+  actor_l2.set_actor_rotation(rot, False)
+
+# ========== 结果规格 ==========
+result:
+  name: "双向直道路段"
+  dimensions:
+    width: 1000    # 10米宽 (双向各5米)
+    length: 500    # 5米长
+  road_type: "two_way"
+  lane_count: 2
+  lane_width: 500  # 每车道5米
+
+# ========== 连接规则 ==========
+connection:
+  # 多段道路如何连接
+  extension:
+    method: "沿Y轴延伸"
+    direction: "-Y"  # 沿Y轴负方向延伸
+    spacing: 500     # 每段间隔500cm (5米)
+
+  # 道路单元命名
+  naming:
+    left_half: "{name}_Seg{N}_L"    # 第N段左半边
+    right_half: "{name}_Seg{N}_L2"  # 第N段右半边 (镜像)
+
+  # 延伸公式
+  formula:
+    segment_y: "base_y - (segment_index * 500)"
+    left_location: "(base_x, segment_y, base_z)"
+    right_location: "(base_x + 1000, segment_y - 500, base_z)"
+
+# ========== 延伸道路Python实现 ==========
+extension_implementation: |
+  # 生成指定长度的双向道路
+  def generate_road(base_x, base_y, base_z, length_meters):
+      segment_count = length_meters // 5  # 每段5米
+      segment_length = 500  # cm
+
+      for i in range(segment_count):
+          current_y = base_y - (i * segment_length)
+
+          # 左半边
+          loc_l = unreal.Vector(base_x, current_y, base_z)
+          actor_l = unreal.EditorLevelLibrary.spawn_actor_from_object(asset, loc_l, unreal.Rotator(0, 0, 0))
+          actor_l.set_actor_label(f"Road_02_Seg{i+1}_L")
+
+          # 右半边 (镜像)
+          loc_l2 = unreal.Vector(base_x + 1000, current_y - segment_length, base_z)
+          actor_l2 = unreal.EditorLevelLibrary.spawn_actor_from_object(asset, loc_l2, unreal.Rotator(0, 0, 0))
+          actor_l2.set_actor_label(f"Road_02_Seg{i+1}_L2")
+
+          rot = unreal.Rotator()
+          rot.pitch = 0.0
+          rot.yaw = 180.0
+          rot.roll = 0.0
+          actor_l2.set_actor_rotation(rot, False)
+
+  # 示例: 生成30米道路
+  generate_road(-8000, 50000, 1550, 30)  # 6段, 共30米
+
+# ========== 可视化示意 ==========
+diagram: |
+  原始模型 (L):              镜像模型 (L2):
+  ┌─────────┐                ┌─────────┐
+  │         │                │         │
+  │ SM_Road │   旋转Yaw=180° │ SM_Road │
+  │  _02    │ ────────────→ │  _02    │
+  │  (L)    │   +X:1000     │  (L2)   │
+  └─────────┘   +Y:-500     └─────────┘
+       ↓                           ↓
+  位置: (0, 0, 0)           位置: (1000, -500, 0)
+  旋转: (0, 0, 0)           旋转: (0, 180, 0)
+
+  最终结果 (俯视图):
+  ┌─────────────────────────┐
+  │         →→→→→           │  右车道 (L2, 旋转180°)
+  ├─────────────────────────┤  中线
+  │         ←←←←←           │  左车道 (L, 原始)
+  └─────────────────────────┘
+       宽1000cm × 长500cm
+
+# ========== 质检要点 ==========
+quality_checks:
+  - id: "scale_check"
+    description: "检查缩放值是否为正值"
+    rule: "scale.x > 0 AND scale.y > 0 AND scale.z > 0"
+    on_fail: "禁止使用负缩放"
+
+  - id: "seam_check"
+    description: "检查两半道路拼接处是否有缝隙"
+    tolerance: 1.0  # 1cm容差
+
+  - id: "alignment_check"
+    description: "检查道路边缘是否对齐"
+
+# ========== 人行道规则 ==========
+sidewalk:
+  description: "双向道路两侧的人行道"
+
+  # 重要规则
+  important_rules:
+    - rule: "only_on_request"
+      description: "只有用户明确要求带人行道时才添加"
+      default: "不带人行道"
+
+  # 人行道资产
+  assets:
+    normal:
+      name: "SM_Env_Sidewalk_01"
+      path: "/Game/PolygonCity/Meshes/Environments/SM_Env_Sidewalk_01"
+      description: "普通人行道"
+
+    gutter:
+      name: "SM_Env_Sidewalk_Gutter_01"
+      path: "/Game/PolygonCity/Meshes/Environments/SM_Env_Sidewalk_Gutter_01"
+      description: "带下水道的人行道"
+
+  # 人行道放置规则
+  placement:
+    left_sidewalk:
+      label: "Sidewalk_L"
+      location: "同Road_L"
+      rotation: {pitch: 0, yaw: -90, roll: 0}
+      description: "左侧人行道，Yaw=-90°"
+
+    right_sidewalk:
+      label: "Sidewalk_R"
+      location: "同Road_L2"
+      rotation: {pitch: 0, yaw: 90, roll: 0}
+      description: "右侧人行道，Yaw=90°"
+
+  # 下水道规则
+  gutter_rules:
+    interval: 25  # 每25米为一个区间
+    probability: 0.75  # 每个区间75%概率出现下水道
+    constraints:
+      - "每个区间最多一个下水道"
+      - "左右两侧不能同时出现下水道（不并排）"
+      - "随机选择放置在左侧或右侧"
+
+  # Python实现
+  implementation: |
+    # 只在用户明确要求时添加人行道
+    if add_sidewalk:
+        # 计算下水道位置
+        left_gutters = set()
+        right_gutters = set()
+
+        if add_gutter:  # 用户要求带下水道
+            interval_segments = 5  # 每25米=5段
+            for group in range(segment_count // interval_segments + 1):
+                start = group * interval_segments
+                end = min(start + interval_segments, segment_count)
+                if start >= segment_count:
+                    break
+                # 75%概率出现下水道
+                if random.random() < 0.75:
+                    seg = random.randint(start, end - 1)
+                    # 随机放左或右，不并排
+                    if random.random() < 0.5:
+                        left_gutters.add(seg)
+                    else:
+                        right_gutters.add(seg)
+
+        for i in range(segment_count):
+            # 左侧人行道
+            use_gutter_l = i in left_gutters
+            sw_asset_l = gutter_asset if use_gutter_l else sidewalk_asset
+            loc_sw_l = unreal.Vector(base_x, current_y, base_z)
+            sw_l = unreal.EditorLevelLibrary.spawn_actor_from_object(sw_asset_l, loc_sw_l, unreal.Rotator(0, 0, 0))
+            sw_l.set_actor_label(f"Sidewalk_Seg{i+1}_L" + ("_G" if use_gutter_l else ""))
+            rot_sw_l = unreal.Rotator()
+            rot_sw_l.pitch = 0.0
+            rot_sw_l.yaw = -90.0
+            rot_sw_l.roll = 0.0
+            sw_l.set_actor_rotation(rot_sw_l, False)
+
+            # 右侧人行道
+            use_gutter_r = i in right_gutters
+            sw_asset_r = gutter_asset if use_gutter_r else sidewalk_asset
+            loc_sw_r = unreal.Vector(base_x + 1000, current_y - segment_length, base_z)
+            sw_r = unreal.EditorLevelLibrary.spawn_actor_from_object(sw_asset_r, loc_sw_r, unreal.Rotator(0, 0, 0))
+            sw_r.set_actor_label(f"Sidewalk_Seg{i+1}_R" + ("_G" if use_gutter_r else ""))
+            rot_sw_r = unreal.Rotator()
+            rot_sw_r.pitch = 0.0
+            rot_sw_r.yaw = 90.0
+            rot_sw_r.roll = 0.0
+            sw_r.set_actor_rotation(rot_sw_r, False)
+
+# ========== 备注 ==========
+notes: |
+  - 此规则适用于 POLYGON City Pack 的 SM_Env_Road_02
+  - 每段道路长度为5米 (500cm)
+  - 双向道路总宽度为10米 (1000cm)
+  - 延伸道路时，沿Y轴方向每隔500cm放置一组
+  - 【重要】必须使用旋转而非负缩放实现镜像
+  - 【重要】人行道只在用户明确要求时才添加

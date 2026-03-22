@@ -1,0 +1,111 @@
+project: POLYGON City Pack
+scan_date: '2026-03-22'
+total_assets: 374
+statistics:
+  by_type:
+    StaticMesh: 331
+    PhysicsAsset: 17
+    Skeleton: 9
+    SkeletalMesh: 17
+  by_folder:
+    Props: 178
+    Buildings: 85
+    Environments: 68
+    VehiclesRigged: 24
+    Characters: 19
+categories:
+- name: Props
+  count: 178
+  subcategories:
+  - prefix: SM_Prop
+    count: 178
+    types:
+    - StaticMesh
+    size_range:
+      x:
+      - 4.2
+      - 1244.6
+      y:
+      - 2.8
+      - 1348.7
+      z:
+      - 0.0
+      - 704.6
+- name: Buildings
+  count: 85
+  subcategories:
+  - prefix: SM_Bld
+    count: 85
+    types:
+    - StaticMesh
+    size_range:
+      x:
+      - 136.6
+      - 2296.6
+      y:
+      - 0.0
+      - 2305.1
+      z:
+      - 29.7
+      - 3835.6
+- name: Environments
+  count: 68
+  subcategories:
+  - prefix: SM_Diagnostic
+    count: 1
+    types:
+    - StaticMesh
+    size_range:
+      x:
+      - 100.0
+      - 100.0
+      y:
+      - 100.0
+      - 100.0
+      z:
+      - 0.0
+      - 0.0
+  - prefix: SM_Env
+    count: 67
+    types:
+    - StaticMesh
+    size_range:
+      x:
+      - 23.4
+      - 47616.3
+      y:
+      - 21.8
+      - 47616.3
+      z:
+      - 0.0
+      - 4228.7
+- name: VehiclesRigged
+  count: 24
+  subcategories:
+  - prefix: PHYS_Veh
+    count: 8
+    types:
+    - PhysicsAsset
+  - prefix: SKEL_Veh
+    count: 8
+    types:
+    - Skeleton
+  - prefix: SK_Veh
+    count: 8
+    types:
+    - SkeletalMesh
+- name: Characters
+  count: 19
+  subcategories:
+  - prefix: PHYS_Character
+    count: 9
+    types:
+    - PhysicsAsset
+  - prefix: SKEL_Character
+    count: 1
+    types:
+    - Skeleton
+  - prefix: SK_Character
+    count: 9
+    types:
+    - SkeletalMesh

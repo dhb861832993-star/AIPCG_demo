@@ -1,0 +1,355 @@
+# 道路模块规则 - 十字路口
+# 文件: rules/internal_rules/road/intersection.yaml
+
+id: road_intersection_001
+name: "十字路口规则"
+type: internal
+module: road
+version: 1.0
+created: 2026-03-22
+updated: 2026-03-22
+
+description: |
+  使用 SM_Env_Road_Bare_01, SM_Env_Road_Crossing_01, SM_Env_Sidewalk_Dip_Corner_01
+  构建十字路口，并连接四向主路。
+
+  【重要】所有道路相关资产统一尺寸: 500 x 500 cm
+
+# ========== 核心资产 ==========
+assets:
+  bare:
+    name: "SM_Env_Road_Bare_01"
+    path: "/Game/PolygonCity/Meshes/Environments/SM_Env_Road_Bare_01"
+    description: "十字路口中心区域"
+
+  crossing:
+    name: "SM_Env_Road_Crossing_01"
+    path: "/Game/PolygonCity/Meshes/Environments/SM_Env_Road_Crossing_01"
+    description: "斑马线"
+
+  corner:
+    name: "SM_Env_Sidewalk_Dip_Corner_01"
+    path: "/Game/PolygonCity/Meshes/Environments/SM_Env_Sidewalk_Dip_Corner_01"
+    description: "人行道拐角"
+
+  road:
+    name: "SM_Env_Road_02"
+    path: "/Game/PolygonCity/Meshes/Environments/SM_Env_Road_02"
+    description: "主路模块"
+
+  sidewalk:
+    name: "SM_Env_Sidewalk_01"
+    path: "/Game/PolygonCity/Meshes/Environments/SM_Env_Sidewalk_01"
+    description: "普通人行道"
+
+  gutter:
+    name: "SM_Env_Sidewalk_Gutter_01"
+    path: "/Game/PolygonCity/Meshes/Environments/SM_Env_Sidewalk_Gutter_01"
+    description: "带下水道的人行道"
+
+  material:
+    name: "MI_PolygonCity_04_A"
+    path: "/Game/PolygonCity/Materials/MI_PolygonCity_04_A"
+    description: "道路材质"
+
+# ========== 尺寸规格 ==========
+dimensions:
+  module_size: [500, 500, 0]  # 统一模块尺寸 5m x 5m
+  intersection_size: [1000, 1000, 0]  # 十字路口中心 10m x 10m
+  total_width: 2000  # 总宽度 20m (含人行道)
+
+# ========== 十字路口组成 ==========
+intersection:
+  # 中心区域 (4块 Bare)
+  bare:
+    offsets:
+      - [-250, -250]
+      - [-250, 250]
+      - [250, -250]
+      - [250, 250]
+    yaw: 0
+
+  # 斑马线 (8块 Crossing)
+  crossing:
+    - direction: "南 (Y-)"
+      offsets: [[-250, -1250], [250, -1250]]
+      yaw: 90
+    - direction: "西 (X-)"
+      offsets: [[-250, -750], [-250, -250]]
+      yaw: -180
+    - direction: "北 (Y+)"
+      offsets: [[250, 750], [750, 750]]
+      yaw: -90
+    - direction: "东 (X+)"
+      offsets: [[1250, -750], [1250, -250]]
+      yaw: -180
+
+  # 人行道拐角 (4块)
+  corners:
+    - position: "左下"
+      offset: [-750, -750]
+      yaw: 0
+    - position: "左上"
+      offset: [-250, 750]
+      yaw: -90
+    - position: "右下"
+      offset: [750, -1250]
+      yaw: 90
+    - position: "右上"
+      offset: [1250, 250]
+      yaw: 180
+
+# ========== 主路连接规则 ==========
+road_connections:
+  # 北向主路 (Y+)
+  north:
+    description: "北向主路，沿Y轴正方向延伸"
+    left_half:
+      start_offset: [-250, 1250]
+      yaw: 0
+      y_increment: 500  # 每段Y增加500
+    right_half:
+      start_offset: [750, 750]
+      yaw: 180
+      y_increment: 500
+    sidewalk_yaw:
+      left: -90
+      right: 90
+
+  # 南向主路 (Y-)
+  south:
+    description: "南向主路，沿Y轴负方向延伸"
+    left_half:
+      start_offset: [750, -1750]
+      yaw: 180
+      y_increment: -500  # 每段Y减少500
+    right_half:
+      start_offset: [-250, -1250]
+      yaw: 0
+      y_increment: -500
+    sidewalk_yaw:
+      left: 90
+      right: -90
+
+  # 西向主路 (X-)
+  west:
+    description: "西向主路，沿X轴负方向延伸"
+    left_half:
+      start_offset: [-1250, -750]
+      yaw: 90
+      x_increment: -500  # 每段X减少500
+    right_half:
+      start_offset: [-750, 250]
+      yaw: -90
+      x_increment: -500
+    sidewalk_yaw:
+      left: 0
+      right: 180
+
+  # 东向主路 (X+)
+  east:
+    description: "东向主路，沿X轴正方向延伸"
+    left_half:
+      start_offset: [1750, 250]
+      yaw: -90
+      x_increment: 500  # 每段X增加500
+    right_half:
+      start_offset: [1250, -750]
+      yaw: 90
+      x_increment: 500
+    sidewalk_yaw:
+      left: 180
+      right: 0
+
+# ========== 下水道规则 ==========
+gutter_rules:
+  interval: 25  # 每25米为一个区间
+  probability: 0.75  # 每个区间75%概率出现下水道
+  constraints:
+    - "每个区间最多一个下水道"
+    - "左右两侧不能同时出现下水道（不并排）"
+    - "随机选择放置在左侧或右侧"
+  naming:
+    suffix: "_G"  # 下水道人行道标签后缀
+
+# ========== Python实现 ==========
+python_implementation: |
+  import unreal
+  import random
+
+  # 生成十字路口
+  def generate_intersection(center_x, center_y, base_z, assets, mat):
+      def set_material(actor):
+          mesh_comps = actor.get_components_by_class(unreal.StaticMeshComponent)
+          for comp in mesh_comps:
+              comp.set_material(0, mat)
+
+      # Bare (4块)
+      for dx, dy in [(-250, -250), (-250, 250), (250, -250), (250, 250)]:
+          loc = unreal.Vector(center_x + dx, center_y + dy, base_z)
+          actor = unreal.EditorLevelLibrary.spawn_actor_from_object(assets['bare'], loc, unreal.Rotator(0, 0, 0))
+          set_material(actor)
+
+      # Crossing (8块)
+      crossing_data = [
+          (-250, -1250, 90), (250, -1250, 90),
+          (-250, -750, -180), (-250, -250, -180),
+          (250, 750, -90), (750, 750, -90),
+          (1250, -750, -180), (1250, -250, -180)
+      ]
+      for dx, dy, yaw in crossing_data:
+          loc = unreal.Vector(center_x + dx, center_y + dy, base_z)
+          actor = unreal.EditorLevelLibrary.spawn_actor_from_object(assets['crossing'], loc, unreal.Rotator(0, 0, 0))
+          rot = unreal.Rotator()
+          rot.pitch = 0.0
+          rot.yaw = float(yaw)
+          rot.roll = 0.0
+          actor.set_actor_rotation(rot, False)
+          set_material(actor)
+
+      # Corner (4块)
+      corners = [(-750, -750, 0), (-250, 750, -90), (750, -1250, 90), (1250, 250, 180)]
+      for dx, dy, yaw in corners:
+          loc = unreal.Vector(center_x + dx, center_y + dy, base_z)
+          actor = unreal.EditorLevelLibrary.spawn_actor_from_object(assets['corner'], loc, unreal.Rotator(0, 0, 0))
+          rot = unreal.Rotator()
+          rot.pitch = 0.0
+          rot.yaw = float(yaw)
+          rot.roll = 0.0
+          actor.set_actor_rotation(rot, False)
+          set_material(actor)
+
+  # 生成下水道位置
+  def generate_gutter_positions(segment_count, seed):
+      left = set()
+      right = set()
+      random.seed(seed)
+      for group in range(segment_count // 5 + 1):
+          start = group * 5
+          end = min(start + 5, segment_count)
+          if start >= segment_count:
+              break
+          if random.random() < 0.75:
+              seg = random.randint(start, end - 1)
+              if random.random() < 0.5:
+                  left.add(seg)
+              else:
+                  right.add(seg)
+      return left, right
+
+  # 生成四向主路
+  def generate_roads(center_x, center_y, base_z, assets, mat, length_m=30, add_sidewalk=True, add_gutter=True):
+      segment_count = length_m // 5
+
+      def set_material(actor):
+          mesh_comps = actor.get_components_by_class(unreal.StaticMeshComponent)
+          for comp in mesh_comps:
+              comp.set_material(0, mat)
+
+      def spawn_actor(asset, x, y, yaw, label, is_gutter=False):
+          loc = unreal.Vector(center_x + x, center_y + y, base_z)
+          actor = unreal.EditorLevelLibrary.spawn_actor_from_object(asset, loc, unreal.Rotator(0, 0, 0))
+          actor.set_actor_label(label + ("_G" if is_gutter else ""))
+          rot = unreal.Rotator()
+          rot.pitch = 0.0
+          rot.yaw = float(yaw)
+          rot.roll = 0.0
+          actor.set_actor_rotation(rot, False)
+          set_material(actor)
+          return actor
+
+      # 北向
+      if add_gutter:
+          left_g, right_g = generate_gutter_positions(segment_count, 1)
+      for i in range(segment_count):
+          y = 1250 + i * 500
+          spawn_actor(assets['road'], -250, y, 0, f"North_Road_Seg{i+1}_L")
+          spawn_actor(assets['road'], 750, y - 500, 180, f"North_Road_Seg{i+1}_R")
+          if add_sidewalk:
+              sw_l = assets['gutter'] if add_gutter and i in left_g else assets['sidewalk']
+              sw_r = assets['gutter'] if add_gutter and i in right_g else assets['sidewalk']
+              spawn_actor(sw_l, -250, y, -90, f"North_SW_Seg{i+1}_L", i in left_g)
+              spawn_actor(sw_r, 750, y - 500, 90, f"North_SW_Seg{i+1}_R", i in right_g)
+
+      # 南向
+      if add_gutter:
+          left_g, right_g = generate_gutter_positions(segment_count, 2)
+      for i in range(segment_count):
+          y = -1250 - i * 500
+          spawn_actor(assets['road'], 750, y - 500, 180, f"South_Road_Seg{i+1}_L")
+          spawn_actor(assets['road'], -250, y, 0, f"South_Road_Seg{i+1}_R")
+          if add_sidewalk:
+              sw_l = assets['gutter'] if add_gutter and i in left_g else assets['sidewalk']
+              sw_r = assets['gutter'] if add_gutter and i in right_g else assets['sidewalk']
+              spawn_actor(sw_l, 750, y - 500, 90, f"South_SW_Seg{i+1}_L", i in left_g)
+              spawn_actor(sw_r, -250, y, -90, f"South_SW_Seg{i+1}_R", i in right_g)
+
+      # 西向
+      if add_gutter:
+          left_g, right_g = generate_gutter_positions(segment_count, 3)
+      for i in range(segment_count):
+          x = -1250 - i * 500
+          spawn_actor(assets['road'], x, -750, 90, f"West_Road_Seg{i+1}_L")
+          spawn_actor(assets['road'], x + 500, 250, -90, f"West_Road_Seg{i+1}_R")
+          if add_sidewalk:
+              sw_l = assets['gutter'] if add_gutter and i in left_g else assets['sidewalk']
+              sw_r = assets['gutter'] if add_gutter and i in right_g else assets['sidewalk']
+              spawn_actor(sw_l, x, -750, 0, f"West_SW_Seg{i+1}_L", i in left_g)
+              spawn_actor(sw_r, x + 500, 250, 180, f"West_SW_Seg{i+1}_R", i in right_g)
+
+      # 东向
+      if add_gutter:
+          left_g, right_g = generate_gutter_positions(segment_count, 4)
+      for i in range(segment_count):
+          x = 1750 + i * 500
+          spawn_actor(assets['road'], x, 250, -90, f"East_Road_Seg{i+1}_L")
+          spawn_actor(assets['road'], x - 500, -750, 90, f"East_Road_Seg{i+1}_R")
+          if add_sidewalk:
+              sw_l = assets['gutter'] if add_gutter and i in left_g else assets['sidewalk']
+              sw_r = assets['gutter'] if add_gutter and i in right_g else assets['sidewalk']
+              spawn_actor(sw_l, x, 250, 180, f"East_SW_Seg{i+1}_L", i in left_g)
+              spawn_actor(sw_r, x - 500, -750, 0, f"East_SW_Seg{i+1}_R", i in right_g)
+
+# ========== 可视化示意 ==========
+diagram: |
+  十字路口俯视图 (中心在坐标原点):
+
+                    北 (Y+)
+                     │
+         ┌───────────┼───────────┐
+         │    Crossing  Crossing │
+         │    (750,750) (250,750)│
+         ├───────────┼───────────┤
+         │ Bare  Bare│ Bare  Bare│
+  ───────┼─────┼─────┼─────┼─────┼─────── 东 (X+)
+         │ Bare  Bare│ Bare  Bare│
+         ├───────────┼───────────┤
+         │ Corner    │    Corner │
+         │(-750,-750)│(1250,250) │
+         └───────────┼───────────┘
+                     │
+                    南 (Y-)
+
+  主路连接示意:
+
+  北向主路: 左半边 X=-250, Y从1250开始, Yaw=0°
+            右半边 X=750, Y从750开始, Yaw=180°
+
+  南向主路: 左半边 X=750, Y从-1750开始, Yaw=180°
+            右半边 X=-250, Y从-1250开始, Yaw=0°
+
+  西向主路: 左半边 X从-1250开始, Y=-750, Yaw=90°
+            右半边 X从-750开始, Y=250, Yaw=-90°
+
+  东向主路: 左半边 X从1750开始, Y=250, Yaw=-90°
+            右半边 X从1250开始, Y=-750, Yaw=90°
+
+# ========== 备注 ==========
+notes: |
+  - 所有道路资产统一尺寸: 500 x 500 cm
+  - 十字路口中心: 4块 Bare 组成 10m x 10m 区域
+  - 斑马线: 每方向2块，连接主路
+  - 人行道拐角: 4个角落
+  - 主路连接: 需注意各方向的起始位置和旋转角度
+  - 下水道: 每25米区间75%概率，不并排
+  - 材质: 使用 MI_PolygonCity_04_A

@@ -1,0 +1,165 @@
+# 基础物理约束规则
+# 文件: rules/base_rules.yaml
+
+id: base_physics_001
+name: "基础物理约束"
+type: base
+version: 1.0
+created: 2026-03-21
+
+description: |
+  所有资产摆放必须遵守的基础物理约束规则。
+  这些规则是全局性的，适用于所有模块和资产类型。
+
+rules:
+  # ========== 禁止使用缩放镜像 ==========
+  - id: no_scale_mirror
+    name: "禁止缩放镜像"
+    description: "不允许通过设置负缩放值(如Scale.X=-1)来实现模型镜像效果"
+
+    reason: |
+      使用负缩放会导致以下问题：
+      - 物理碰撞体可能异常
+      - 材质渲染可能出现错误
+      - 导出/烘焙时可能产生不可预期结果
+      - 与其他工具/流程不兼容
+
+    check:
+      type: scale_check
+      allowed_range:
+        min: [0.01, 0.01, 0.01]
+        max: [10.0, 10.0, 10.0]
+
+    on_fail:
+      action: block
+      message: "资产 {actor_name} 使用了负缩放值，请使用旋转代替"
+
+    correct_method: |
+      正确做法：使用旋转(Rotation)而非缩放
+      - 绕Y轴旋转180度实现左右镜像
+      - 或绕X轴旋转180度实现前后镜像
+
+  # ========== 禁止浮空 ==========
+  - id: no_floating
+    name: "禁止浮空"
+    description: "资产必须有地面支撑，不能悬空"
+
+    check:
+      type: raycast_down
+      max_distance: 0.1
+      layer: "Ground"
+
+    on_fail:
+      action: block
+      message: "资产 {actor_name} 浮空，距离地面 {distance} 米"
+
+    auto_fix:
+      enabled: true
+      method: "snap_to_ground"
+      max_snap_distance: 5.0
+
+  # ========== 禁止穿插 ==========
+  - id: no_overlap
+    name: "禁止穿插"
+    description: "资产之间不能互相穿插碰撞"
+
+    check:
+      type: collision_detect
+      tolerance: 0.05
+      exclude_self: true
+
+    on_fail:
+      action: block
+      message: "资产 {actor_name} 与 {other_actor} 穿插"
+
+    auto_fix:
+      enabled: false
+      # 穿插情况复杂，不建议自动修复
+
+  # ========== 贴合地面 ==========
+  - id: ground_aligned
+    name: "贴合地面"
+    description: "资产底部应贴合地面法线"
+
+    check:
+      type: align_to_surface
+      max_angle_deviation: 5.0  # 最大角度偏差5度
+
+    on_fail:
+      action: warn
+      message: "资产 {actor_name} 与地面角度偏差 {angle} 度"
+
+    auto_fix:
+      enabled: true
+      method: "align_to_surface_normal"
+
+  # ========== 边界检查 ==========
+  - id: within_bounds
+    name: "边界检查"
+    description: "资产应在场景有效范围内"
+
+    check:
+      type: bounds_check
+      bounds:
+        min: [-10000, -10000, -1000]
+        max: [10000, 10000, 5000]
+
+    on_fail:
+      action: warn
+      message: "资产 {actor_name} 超出场景边界"
+
+  # ========== 最小尺寸检查 ==========
+  - id: min_scale
+    name: "最小尺寸检查"
+    description: "资产缩放不应过小"
+
+    check:
+      type: scale_check
+      min_scale: 0.1
+
+    on_fail:
+      action: warn
+      message: "资产 {actor_name} 缩放过小: {scale}"
+
+  # ========== 最大尺寸检查 ==========
+  - id: max_scale
+    name: "最大尺寸检查"
+    description: "资产缩放不应过大"
+
+    check:
+      type: scale_check
+      max_scale: 10.0
+
+    on_fail:
+      action: warn
+      message: "资产 {actor_name} 缩放过大量: {scale}"
+
+# ========== 检查优先级 ==========
+execution:
+  order:
+    - no_floating
+    - no_overlap
+    - ground_aligned
+    - within_bounds
+    - min_scale
+    - max_scale
+
+  stop_on_critical: true  # 关键错误时停止后续检查
+
+# ========== 统计信息 ==========
+stats:
+  total_rules: 6
+  critical_rules: 2  # no_floating, no_overlap
+  warning_rules: 4
+
+# ========== 模块化尺寸规则 ==========
+modular_units:
+  road_module:
+    size: [500, 500, 0]  # cm
+    description: "道路相关资产的统一基础尺寸 5m x 5m"
+    applies_to:
+      - "SM_Env_Road_*"
+      - "SM_Env_Sidewalk_*"
+      - "SM_Env_Road_Bare_*"
+      - "SM_Env_Road_Crossing_*"
+    benefit: "网格对齐，坐标计算简化为500的整数倍"
